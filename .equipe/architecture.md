@@ -8,7 +8,7 @@ Le nom « Carnet Vital CI » reste provisoire (hypothèse H1 du contexte). Les c
 
 La plateforme sert d'abord une urgence : un secouriste doit savoir en quelques secondes ce qu'il ne faut pas faire. Tout le reste (historique complet, statistiques, interconnexions) passe après ce chemin et ne doit jamais le ralentir ni le faire tomber. Ce principe explique la plupart des choix ci-dessous, en particulier la fiche d'urgence précalculée et servie par un service à part.
 
-Le deuxième principe est la sobriété. La plateforme est découpée en modules dans une application principale, et seuls cinq services sont séparés parce que leur disponibilité, leur sécurité ou leur cycle de vie diffèrent vraiment : identité, dossier clinique, fiche d'urgence, audit, interconnexions. Le reste ne justifie pas le coût d'exploitation de services indépendants.
+Le deuxième principe est la sobriété. La plateforme est découpée en modules dans une application principale, et seuls cinq services sont séparés parce que leur disponibilité, leur sécurité ou leur cycle de vie diffèrent vraiment : identité, dossier partagé, fiche d'urgence, audit, interconnexions. Le reste ne justifie pas le coût d'exploitation de services indépendants.
 
 Le troisième est la souveraineté : hébergement en Côte d'Ivoire, logiciels open source sans licence propriétaire bloquante, formats ouverts (HL7 FHIR), et une équipe ivoirienne capable d'exploiter la pile sans dépendre d'un éditeur unique.
 
@@ -121,8 +121,8 @@ Rôle de chaque service :
 
 | Service | Responsabilité | Pourquoi séparé |
 |---|---|---|
-| Fiche d'urgence | Sert la fiche de synthèse (quoi faire, quoi éviter), gère le bris de glace, produit les QR signés | Disponibilité visée plus haute que le reste, doit tenir même si le dossier clinique est en panne |
-| Identité | Index patient maître, identifiant santé interne, liens CMU et NNI, doublons, fusions | Données d'identité séparées des données médicales, accès très restreint |
+| Fiche d'urgence | Sert la fiche de synthèse (quoi faire, quoi éviter), gère le bris de glace, produit les QR signés | Disponibilité visée plus haute que le reste, doit tenir même si le dossier partagé ou le DPI est en panne |
+| Identité | Index patient maître, numéro CMU en clé principale, NNI en clé secondaire, clé technique interne, doublons, fusions | Données d'identité séparées des données médicales, accès très restreint |
 | Dossier partagé | Synthèse nationale en ressources FHIR (allergies, antécédents, traitements, analyses, résumés de rencontres, documents), alimentée par les DPI et les partenaires ; le dossier de travail complet reste dans le DPI | Volume et charge propres, standard FHIR, montée de version indépendante |
 | Audit | Journal de chaque accès, inaltérable, consultable par le patient et les contrôleurs | Ne doit pas pouvoir être modifié par les équipes qui exploitent les autres services |
 | Interconnexions | Traduction, contrôle, files d'attente, quotas vers les partenaires | Isole la plateforme des pannes et des changements des partenaires |
@@ -255,7 +255,7 @@ Le serveur FHIR présente au client un dossier complet : le service dossier part
 | Entité | Contenu principal | Remarques |
 |---|---|---|
 | Patient | sexe, date de naissance, nom, prénoms, statut vital | Base identité |
-| Identifiant | type (CMU, NNI, identifiant santé interne, provisoire), valeur, source, date de vérification | Un patient a plusieurs identifiants |
+| Identifiant | type (CMU, NNI, provisoire), valeur, source, date de vérification | Le numéro CMU est l'identifiant de santé légal ; la clé technique interne n'est jamais montrée aux utilisateurs |
 | Contact d'urgence | nom, lien, téléphone | Base identité |
 | Fiche d'urgence | projection : alertes, groupe sanguin, traitements à risque, date de calcul | Recalculée à chaque événement clinique |
 | Allergie ou intolérance | substance codée, gravité, réaction, source, statut de vérification | Source et date obligatoires (H5) |
@@ -379,7 +379,7 @@ erDiagram
 
 | Entité | Ressource FHIR | Note |
 |---|---|---|
-| Patient, identifiants | Patient, Patient.identifier | Un « system » par type d'identifiant (CMU, NNI, santé interne, provisoire), à enregistrer comme URI nationales |
+| Patient, identifiants | Patient, Patient.identifier | Un « system » par type d'identifiant (CMU avec use « official », NNI en secondaire, provisoire), à enregistrer comme URI nationales avec la DISD |
 | Contact d'urgence | Patient.contact ou RelatedPerson | |
 | Fiche d'urgence | Composition (sur le modèle du résumé patient international IPS) ; projection propre au service urgence | La projection est un dérivé, la source reste les ressources |
 | Allergie | AllergyIntolerance | verificationStatus pour distinguer déclaratif et confirmé |
@@ -414,13 +414,14 @@ Un module de terminologie (au sein de la plateforme modulaire, ou le module term
 
 ### 4.7 Identifiant de santé et rapprochement des identités
 
-Le rapprochement est le point le plus délicat du projet. Le NNI est l'identifiant de l'État, mais selon un entretien du directeur général de l'ONECI rapporté en juin 2026, environ 11 millions de personnes seulement en disposaient, pour une population estimée à 30 millions (chiffres à vérifier, source primaire non consultée). La CMU comptait 22 747 908 enrôlés au 2 décembre 2025, et près de 10 millions de cartes distribuées fin septembre 2025. Aucun des deux ne couvre donc toute la population, et les enfants n'ont souvent ni l'un ni l'autre.
+Le rapprochement est le point le plus délicat du projet. Le décret du 10 juillet 2024 fait du numéro d'immatriculation CMU l'identifiant de santé unique, en remplacement de tout autre numéro de dossier patient, avec un délai de mise en conformité de 24 mois. La CMU comptait 22 747 908 enrôlés au 2 décembre 2025, et près de 10 millions de cartes distribuées fin septembre 2025 : une partie de la population n'est pas encore enrôlée, et beaucoup d'enrôlés n'ont pas leur carte sur eux. Le NNI est l'identifiant civil de l'État ; selon un entretien du directeur général de l'ONECI rapporté en juin 2026, environ 11 millions de personnes en disposaient pour une population estimée à 30 millions (chiffres à vérifier, source primaire non consultée).
 
-Décision (voir D04) : la plateforme attribue à chaque personne un identifiant santé interne, qui ne sort jamais en clair vers l'extérieur. Le numéro CMU et le NNI sont des identifiants rattachés, vérifiés auprès de leur source. Une personne peut être enregistrée avec l'un, l'autre, les deux, ou aucun (identité provisoire).
+Décision (voir D04) : le numéro CMU est la clé principale du dossier, et le seul identifiant de santé affiché et échangé avec les DPI et les partenaires. Le NNI est une clé de recherche secondaire, utile quand le patient a sa CNI mais pas sa carte CMU ; il est traduit en numéro CMU par une correspondance NNI et CMU fournie par la CNAM ou l'ONECI (existence et conditions de ce service à vérifier). En interne, chaque personne a aussi une clé technique qui n'est pas un identifiant de santé et n'est jamais montrée : elle sert à rattacher les identités provisoires (inconnus, nouveau-nés, personnes non encore enrôlées) jusqu'à l'attribution de leur numéro CMU, et à absorber les fusions sans réécrire le dossier.
 
 L'index patient maître gère :
 
-- la vérification : un NNI ou un numéro CMU n'est marqué « vérifié » qu'après réponse positive de l'ONECI ou de la CNAM ;
+- la vérification : un numéro CMU ou un NNI n'est marqué « vérifié » qu'après réponse positive de la CNAM ou de l'ONECI ;
+- l'orientation vers l'enrôlement : une personne connue sans numéro CMU est signalée à la CNAM (circuit à définir avec elle) ;
 - les doublons : un algorithme de rapprochement probabiliste (nom, prénoms, date de naissance, sexe, lieu, téléphone) propose des paires suspectes ; au-dessus d'un seuil haut et avec un identifiant officiel commun, la liaison est automatique ; entre deux seuils, un agent d'identitovigilance tranche ; seuils à calibrer sur un échantillon réel au pilote ;
 - les fusions et défusions : chaque fusion est réversible et tracée, et la fiche d'urgence est recalculée ;
 - les identités provisoires des inconnus et des nouveau-nés.
@@ -450,7 +451,7 @@ Fréquence : sauvegarde complète hebdomadaire, différentielle quotidienne, arc
 | Fiche d'urgence | 0 sur le site, 5 min en cas de perte du site | 15 min | Secondaire synchrone, bascule automatique, mode dégradé QR pendant la bascule |
 | Identité | 0 sur le site, 5 min en cas de perte du site | 30 min | Idem |
 | Journal d'audit | 0 | 1 h | Écriture synchrone, tampon local sur les appareils |
-| Dossier clinique | 5 min | 1 h | Réplication et journaux archivés |
+| Dossier partagé | 5 min | 1 h | Réplication et journaux archivés |
 | Documents | 1 h | 4 h | Réplication Ceph |
 | Entrepôt anonymisé | 24 h | 72 h | Reconstructible depuis les sources |
 
@@ -474,17 +475,18 @@ Règle générale : la plateforme lit chez les partenaires et ne modifie jamais 
 
 | Partenaire | Qui appelle qui | Données | Fréquence | Format proposé | Si le partenaire est indisponible |
 |---|---|---|---|---|---|
-| CNAM (CMU) | La plateforme appelle la CNAM | Vérification d'un numéro CMU : identité minimale, statut des droits | À la demande (enrôlement, première venue) ; fichier des enrôlés en différentiel quotidien pour alimenter l'index | API REST ou FHIR Patient et Coverage via médiateur, ou fichier sécurisé ; API de la CNAM à vérifier | L'index garde les identités déjà vérifiées et répond. Les nouvelles identités restent « non vérifiées » et sont revérifiées plus tard. La fiche d'urgence n'en dépend jamais |
+| DPI national (DISD) | Dans les deux sens, à l'initiative du DPI | Le DPI pousse les éléments de synthèse (allergies, antécédents, traitements, résultats, résumés de consultation et de séjour, groupe sanguin déterminé) ; il lit la fiche d'urgence et la synthèse nationale pour les afficher dans son interface | Au fil de l'eau par événement, avec un lot de rattrapage quotidien | FHIR R4 et profils IHE (PDQm, PIXm, MHD) si le DPI les gère ; sinon médiateur adapté au format du DPI, à définir avec la DISD. Identifiant échangé : numéro CMU | Le DPI continue de fonctionner seul ; les envois sont rejoués. La fiche d'urgence garde la dernière version connue, avec sa date |
+| CNAM (CMU) | La plateforme appelle la CNAM | Vérification d'un numéro CMU : identité minimale, statut des droits ; correspondance NNI et CMU si la CNAM la fournit | À la demande (enrôlement, première venue) ; fichier des enrôlés en différentiel quotidien pour alimenter l'index | API REST ou FHIR Patient et Coverage via médiateur, ou fichier sécurisé ; API de la CNAM à vérifier | L'index garde les identités déjà vérifiées et répond. Les nouvelles identités restent « non vérifiées » et sont revérifiées plus tard. La fiche d'urgence n'en dépend jamais |
 | ONECI (NNI, RNPP) | La plateforme appelle l'ONECI | Vérification d'un NNI : nom, date de naissance, sexe | À la demande, avec quotas | API de l'ONECI (existence d'API annoncée par l'ONECI, contrat à vérifier) | Idem : identité « non vérifiée » et nouvelle tentative différée |
 | CNTS | Le CNTS pousse ; la plateforme peut interroger | Groupage ABO Rh certifié, phénotypes, transfusions et numéros de poche, réactions | Quasi temps réel par événement, ou lot quotidien au départ | FHIR Observation et BiologicallyDerivedProduct, ou fichier ; à rapprocher de l'application CNTSCI Mobile existante (2025) | La fiche affiche le dernier groupe connu avec sa source et sa date. Le CNTS reste la référence pour toute transfusion (H4) |
 | Laboratoires (logiciels de laboratoire) | Le laboratoire pousse | Résultats et comptes rendus | Au fil de l'eau | FHIR Observation et DiagnosticReport ; HL7 v2 ORU converti par médiateur pour les anciens logiciels | File d'attente côté médiateur, rejouée. Le laboratoire garde l'original |
 | Pharmacies | La pharmacie appelle la plateforme | Lecture des prescriptions ; écriture des dispensations | À chaque délivrance | FHIR MedicationRequest et MedicationDispense ; portail web pour les officines sans logiciel | Ordonnance papier avec QR signé, dispensation saisie plus tard |
-| Logiciels hospitaliers | Dans les deux sens, à l'initiative de l'hôpital | Recherche d'identité, lecture de la fiche et du résumé, envoi des comptes rendus de consultation et de séjour | Au fil de l'eau | Profils IHE PDQm, PIXm, MHD sur FHIR R4 | Chaque hôpital continue sur son logiciel ; l'envoi est rejoué |
+| Autres logiciels hospitaliers (cliniques privées) | Dans les deux sens, à l'initiative de l'établissement | Recherche d'identité, lecture de la fiche et du résumé, envoi des comptes rendus de consultation et de séjour | Au fil de l'eau | Profils IHE PDQm, PIXm, MHD sur FHIR R4 | Chaque hôpital continue sur son logiciel ; l'envoi est rejoué |
 | DHIS2 national | La plateforme pousse | Indicateurs agrégés anonymes, jamais de données nominatives | Hebdomadaire ou mensuel selon l'indicateur | API Web DHIS2 (dataValueSets), version installée à vérifier | Envoi rejoué, sans effet sur les soins |
 | SAMU et GSPM (régulation) | La régulation appelle la plateforme | Fiche d'urgence d'un patient identifié à l'appel | À chaque intervention | API du service urgence | Repli sur l'application mobile des équipes |
 | Opérateurs télécoms | La plateforme appelle l'agrégateur | SMS et sessions USSD | À la demande | Protocole de l'agrégateur, à choisir | Le mode dégradé QR reste disponible |
 
-La direction ministérielle chargée de l'information sanitaire apparaît selon les sources sous les noms DIIS ou DSNISI ; l'intitulé actuel est à vérifier.
+La direction ministérielle compétente est désignée dans la presse récente comme la Direction de l'informatique et de la santé digitale (DISD) ; les documents de 2022 parlent de DIIS. L'intitulé exact est à vérifier. La DISD est l'interlocuteur technique de l'interconnexion avec le DPI, des URI nationales d'identifiants et du guide d'implémentation FHIR : le contrat d'échange avec le DPI est le premier à négocier, avant ceux des laboratoires et des pharmacies, parce que le DPI couvre déjà la plupart des données de soins des établissements publics équipés.
 
 ---
 
@@ -611,7 +613,9 @@ Chaque incident est consigné (qui, quoi, quand, actions, décision). Les rappor
 | Risque | Probabilité | Effet | Mesure |
 |---|---|---|---|
 | Doublons et erreurs d'identité : une fiche d'urgence attachée à la mauvaise personne | Élevée sans identitovigilance | Grave (soin dangereux) | Index patient maître, seuils prudents, cellule d'identitovigilance, affichage de la photo ou de la date de naissance pour confirmation |
-| Couverture partielle du NNI et des cartes CMU | Certaine au démarrage | Patients introuvables | Identifiant santé interne, identités provisoires, enrôlement progressif |
+| Couverture partielle de l'enrôlement CMU et des cartes distribuées | Certaine au démarrage | Patients introuvables | Recherche secondaire par NNI, identités provisoires sur clé technique, signalement à la CNAM pour enrôlement |
+| Chevauchement avec le DPI de la DISD, ou refus de la DISD | Moyenne | Projet perçu comme concurrent, double saisie, blocage institutionnel | Positionnement en couche d'agrégation, aucune saisie clinique dans un établissement équipé du DPI, conception commune des échanges avec la DISD, alignement sur le plan stratégique de santé digitale 2026-2030 |
+| DPI sans interface d'échange standard ou hétérogène selon les établissements | Moyenne à élevée | Synthèse incomplète | Médiateur spécifique, lot quotidien en attendant, mention claire des données manquantes sur la fiche |
 | Données anciennes ou fausses présentées comme fiables | Moyenne | Grave | Source et date obligatoires, statut déclaratif visible, groupe sanguin jamais suffisant pour transfuser |
 | API des partenaires inexistantes, lentes ou non documentées | Élevée | Retard du pilote | Médiateurs, échanges par fichiers en attendant, accords d'échange signés tôt |
 | Indisponibilité réseau en zone rurale | Élevée | Pas d'accès à la fiche | QR signé, repli SMS et USSD à évaluer, transmission par la régulation |
@@ -633,7 +637,7 @@ Chaque incident est consigné (qui, quoi, quand, actions, décision). Les rappor
 - `decisions/D01-decoupage-services.md` : monolithe modulaire et cinq services séparés.
 - `decisions/D02-fhir-r4-hapi.md` : FHIR R4 avec HAPI FHIR sur PostgreSQL.
 - `decisions/D03-fiche-urgence-mode-degrade.md` : fiche d'urgence précalculée et QR signé.
-- `decisions/D04-identifiant-sante-index-maitre.md` : identifiant santé interne et index patient maître.
+- `decisions/D04-identifiant-sante-index-maitre.md` : numéro CMU clé principale, NNI clé secondaire, index patient maître.
 - `decisions/D05-hebergement-deux-sites.md` : deux sites souverains, Kubernetes pour l'applicatif, bases hors Kubernetes.
 - `decisions/D06-stockage-objet-ceph.md` : stockage objet Ceph.
 
@@ -645,6 +649,10 @@ Population et identification
 - CMU, bilan de décembre 2025 : https://fr.allafrica.com/stories/202512150302.html
 - NNI comme référence des démarches : https://www.koaci.com/article/2025/09/10/cote-divoire/societe/cote-divoire-le-numero-national-didentification-nni-servira-de-reference-pour-toutes-les-demarches-administratives-a-venir_190043.html
 - NNI, format (documentation tierce) : https://docs.trinsic.id/docs/côte-divoire-nni
+- Numéro CMU identifiant de santé unique, décret du 10 juillet 2024 (repris de `.projet/etat-des-lieux.md`) : https://www.aip.ci/cote-divoire-aip-le-numero-dimmatriculation-de-la-cmu-reconnu-desormais-comme-unique-identifiant-de-sante-gouvernement/ et https://www.koaci.com/index.php/article/2024/07/10/cote-divoire/sante/cote-divoire-le-numero-dimmatriculation-de-la-cmu-desormais-utilise-comme-identifiant-de-sante-dans-les-etablissements-publics-et-prives_179335.html
+
+DPI et DISD (repris de `.projet/etat-des-lieux.md`)
+- DPI dans 258 établissements, DISD : https://digitalmag.ci/sante-numerique-vers-une-interoperabilite-dans-le-systeme-de-sante-en-cote-divoire/ et https://www.sikafinance.com/marches/cote-divoire-sante-le-dossier-patient-informatise-interconnecte-258-hopitaux_64481
 
 Réglementation
 - Loi n° 2013-450 : https://www.afapdp.org/wp-content/uploads/2018/05/Cote-Ivoire-LOI-SUR-LA-PROTECTION-DES-DONNEES-A-CARACTERE-PERSONNEL.pdf
