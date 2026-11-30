@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche d'urgence mobile</title>
+<style>
+  :root {
+    --vert: #0B5F36;
+    --vert-fond: #E4F1EA;
+    --orange: #D9770A;
+    --orange-texte: #6B3000;
+    --orange-fond: #FFF0DD;
+    --rouge: #A4161A;
+    --rouge-fond: #FDEDED;
+    --texte: #161616;
+    --texte-2: #3F3F3F;
+    --bord: #C9CED3;
+    --fond: #FFFFFF;
+    --fond-page: #E9ECEF;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--fond-page);
+    color: var(--texte);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.4;
+  }
+  .note-maquette {
+    max-width: 360px; margin: 0 auto; padding: 8px 16px;
+    background: #1F2933; color: #FFFFFF; font-size: 14px; font-weight: 600; text-align: center;
+  }
+  .ecran {
+    max-width: 360px; margin: 0 auto; background: var(--fond);
+    min-height: 100vh; position: relative; box-shadow: 0 0 0 1px var(--bord);
+  }
+  header.app {
+    background: var(--vert); color: #FFFFFF; padding: 10px 16px;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  header.app .titre { font-weight: 700; font-size: 17px; }
+  header.app .retour {
+    color: #FFFFFF; text-decoration: none; min-height: 44px; min-width: 44px;
+    display: inline-flex; align-items: center; font-size: 16px; font-weight: 600;
+    border: 2px solid rgba(255,255,255,.7); border-radius: 8px; padding: 0 10px;
+  }
+  .acces {
+    background: var(--orange-fond); color: var(--orange-texte);
+    border-left: 6px solid var(--orange); padding: 8px 16px; font-size: 15px; font-weight: 600;
+  }
+  .recherche { padding: 6px 16px 0; font-size: 15px; color: var(--texte-2); }
+  .identite { display: flex; gap: 12px; align-items: center; padding: 10px 16px 12px; border-bottom: 1px solid var(--bord); }
+  .photo {
+    width: 56px; height: 56px; border-radius: 8px; flex: none;
+    background: #D5DBE0; color: #2B3640; display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 20px;
+  }
+  .identite h1 { margin: 0; font-size: 21px; line-height: 1.2; }
+  .identite p { margin: 2px 0 0; font-size: 17px; }
+  .fictif { color: var(--texte-2); font-size: 14px; font-weight: 600; }
+
+  section { padding: 12px 16px; border-bottom: 1px solid var(--bord); }
+  section h2 { margin: 0 0 8px; font-size: 15px; letter-spacing: .04em; text-transform: uppercase; color: var(--texte-2); }
+
+  .alertes { background: var(--rouge); color: #FFFFFF; border-bottom: none; }
+  .alertes h2 { color: #FFFFFF; }
+  .alertes ul { list-style: none; margin: 0; padding: 0; }
+  .alertes li {
+    background: #FFFFFF; color: var(--texte); border-radius: 8px; padding: 8px 10px; margin-bottom: 6px;
+    font-size: 17px; font-weight: 600; border-left: 6px solid #5E0B0E;
+  }
+  .alertes li .mot { color: var(--rouge); font-weight: 800; }
+  .alertes .pied { font-size: 14px; margin: 6px 0 0; font-weight: 600; }
+
+  .ligne { margin: 0 0 10px; }
+  .ligne:last-child { margin-bottom: 0; }
+  .valeur { font-size: 20px; font-weight: 700; line-height: 1.25; }
+  .detail { font-size: 15px; color: var(--texte-2); }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 700; padding: 1px 8px; border-radius: 99px;
+    vertical-align: 2px; margin-left: 4px;
+  }
+  .valide { background: var(--vert-fond); color: var(--vert); border: 1px solid var(--vert); }
+  .declaratif { background: var(--orange-fond); color: var(--orange-texte); border: 1px solid var(--orange); }
+
+  .sang .valeur { font-size: 26px; }
+  .avert {
+    margin-top: 8px; background: var(--orange-fond); color: var(--orange-texte);
+    border: 2px solid var(--orange); border-radius: 8px; padding: 8px 10px; font-weight: 700; font-size: 16px;
+  }
+  .absent { color: var(--texte-2); font-size: 17px; }
+
+  .contact { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .btn {
+    min-height: 48px; border-radius: 10px; font: inherit; font-weight: 700; font-size: 17px;
+    display: inline-flex; align-items: center; justify-content: center; padding: 0 14px;
+    text-decoration: none; cursor: pointer; border: 2px solid var(--vert);
+  }
+  .btn-secondaire { background: #FFFFFF; color: var(--vert); }
+  .btn-principal { background: var(--vert); color: #FFFFFF; flex: 1; }
+  .btn:focus-visible, .retour:focus-visible { outline: 3px solid #1F2933; outline-offset: 2px; }
+
+  .maj { font-size: 14px; color: var(--texte-2); padding: 10px 16px 96px; }
+
+  .barre {
+    position: sticky; bottom: 0; background: #FFFFFF; border-top: 1px solid var(--bord);
+    padding: 10px 16px; display: flex; gap: 8px;
+  }
+</style>
+</head>
+<body>
+<p class="note-maquette" role="note">Maquette, données fictives. Ce n'est pas le produit.</p>
+
+<div class="ecran">
+  <header class="app">
+    <a class="retour" href="#" aria-label="Retour à la recherche">‹ Recherche</a>
+    <span class="titre">Fiche d'urgence</span>
+  </header>
+
+  <div class="acces" role="status">Accès d'urgence tracé · Motif : patient inconscient · 14 h 32</div>
+  <p class="recherche">Trouvé par numéro CMU : 0000 •••• 0001 (fictif)</p>
+
+  <div class="identite">
+    <div class="photo" aria-hidden="true">PD</div>
+    <div>
+      <h1>DÉMO Paul</h1>
+      <p>Homme · 58 ans</p>
+      <p class="fictif">Patient fictif de démonstration</p>
+    </div>
+  </div>
+
+  <section class="alertes" aria-labelledby="t-alertes">
+    <h2 id="t-alertes">Alertes vitales (4)</h2>
+    <ul>
+      <li><span class="mot">À ÉVITER :</span> pénicillines et dérivés. Allergie grave validée.</li>
+      <li><span class="mot">ATTENTION :</span> anticoagulant en cours. Risque hémorragique, demander l'INR.</li>
+      <li><span class="mot">ATTENTION :</span> diabète sous insuline. Glycémie capillaire avant tout soluté.</li>
+      <li><span class="mot">ATTENTION :</span> insuffisance rénale. Prudence sur le remplissage.</li>
+    </ul>
+    <p class="pied">Aide à la décision. Ne remplace pas l'examen clinique.</p>
+  </section>
+
+  <section aria-labelledby="t-allergies">
+    <h2 id="t-allergies">Allergies</h2>
+    <p class="ligne"><span class="valeur">Pénicillines</span> <span class="badge valide">Validé</span><br>
+      <span class="detail">Choc anaphylactique · Dr Démo A., hôpital fictif · 12 mars 2025</span></p>
+    <p class="ligne"><span class="valeur">Ibuprofène</span> <span class="badge declaratif">Déclaratif</span><br>
+      <span class="detail">Éruption cutanée · déclaré par le patient · 3 juin 2026</span></p>
+  </section>
+
+  <section class="sang" aria-labelledby="t-sang">
+    <h2 id="t-sang">Groupe sanguin</h2>
+    <p class="ligne"><span class="valeur">O Rh+ (positif)</span> <span class="badge valide">Validé</span><br>
+      <span class="detail">CNTS, antenne de démonstration · 14 févr. 2024</span></p>
+    <p class="avert" role="note">⚠ Groupage de contrôle obligatoire avant transfusion.</p>
+  </section>
+
+  <section aria-labelledby="t-trait">
+    <h2 id="t-trait">Traitements en cours</h2>
+    <p class="ligne"><span class="valeur">Acénocoumarol (anticoagulant)</span> <span class="badge valide">Validé</span><br>
+      <span class="detail">4 mg le soir · délivré le 18 nov. 2026</span></p>
+    <p class="ligne"><span class="valeur">Insuline glargine</span> <span class="badge valide">Validé</span><br>
+      <span class="detail">20 unités le soir · délivré le 18 nov. 2026</span></p>
+    <p class="ligne"><span class="valeur">Insuline rapide</span> <span class="badge valide">Validé</span><br>
+      <span class="detail">Avant les repas, selon glycémie · délivré le 18 nov. 2026</span></p>
+    <p class="ligne"><span class="valeur">Bisoprolol (bêtabloquant)</span> <span class="badge valide">Validé</span><br>
+      <span class="detail">5 mg le matin · délivré le 18 nov. 2026</span></p>
+  </section>
+
+  <section aria-labelledby="t-chron">
+    <h2 id="t-chron">Maladies chroniques</h2>
+    <p class="ligne"><span class="valeur">Diabète de type 2</span> <span class="badge valide">Validé</span><br>
+      <span class="detail">Dr Démo B., médecin traitant · 9 janv. 2026</span></p>
+    <p class="ligne"><span class="valeur">Insuffisance rénale chronique</span> <span class="badge valide">Validé</span><br>
+      <span class="detail">Stade 3 · Dr Démo C., néphrologie fictive · 2 sept. 2026</span></p>
+    <p class="ligne"><span class="valeur">Fibrillation atriale</span> <span class="badge valide">Validé</span><br>
+      <span class="detail">Dr Démo D., cardiologie fictive · 15 mai 2025</span></p>
+  </section>
+
+  <section aria-labelledby="t-impl">
+    <h2 id="t-impl">Implants et dispositifs</h2>
+    <p class="ligne"><span class="valeur">Stimulateur cardiaque</span> <span class="badge valide">Validé</span><br>
+      <span class="detail">Boîtier sous la clavicule gauche · posé le 15 mai 2025</span></p>
+  </section>
+
+  <section aria-labelledby="t-contacts">
+    <h2 id="t-contacts">Contacts d'urgence</h2>
+    <div class="contact">
+      <p class="ligne"><span class="valeur">Marie DÉMO</span><br><span class="detail">Épouse · 00 00 00 00 01 (fictif)</span></p>
+      <a class="btn btn-secondaire" href="#" aria-label="Appeler Marie DÉMO, épouse">Appeler</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-ref">
+    <h2 id="t-ref">Suivi habituel</h2>
+    <p class="ligne"><span class="valeur">Dr Démo B.</span><br><span class="detail">Médecin traitant · Centre de santé fictif · 00 00 00 00 02</span></p>
+    <p class="ligne"><span class="valeur">Hôpital fictif de démonstration</span><br><span class="detail">Cardiologie · structure de suivi</span></p>
+  </section>
+
+  <p class="maj">Fiche mise à jour le 18 nov. 2026 · Grossesse : sans objet (homme).</p>
+
+  <div class="barre">
+    <a class="btn btn-principal" href="#">Envoyer la fiche à l'hôpital</a>
+    <a class="btn btn-secondaire" href="#" aria-label="Appeler l'épouse, Marie DÉMO">Appeler</a>
+  </div>
+</div>
+</body>
+</html>

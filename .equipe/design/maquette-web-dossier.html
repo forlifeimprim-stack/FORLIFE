@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dossier patient web</title>
+<style>
+  :root {
+    --vert: #0B5F36;
+    --vert-2: #0E7343;
+    --vert-fond: #E4F1EA;
+    --orange: #D9770A;
+    --orange-texte: #6B3000;
+    --orange-fond: #FFF0DD;
+    --rouge: #A4161A;
+    --rouge-fond: #FDEDED;
+    --texte: #161616;
+    --texte-2: #444B52;
+    --bord: #CDD3D8;
+    --fond: #FFFFFF;
+    --fond-page: #F2F4F5;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--fond-page); color: var(--texte);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 15px; line-height: 1.45;
+  }
+  .page { width: 1280px; margin: 0 auto; background: var(--fond); min-height: 100vh; box-shadow: 0 0 0 1px var(--bord); }
+  .note-maquette { margin: 0; padding: 6px 24px; background: #1F2933; color: #FFFFFF; font-weight: 600; font-size: 14px; text-align: center; }
+
+  header.app { display: flex; align-items: center; justify-content: space-between; background: var(--vert); color: #FFFFFF; padding: 0 24px; height: 56px; }
+  header.app .marque { font-weight: 700; font-size: 18px; }
+  header.app .marque span { color: #FFD9A8; font-weight: 600; font-size: 14px; margin-left: 8px; }
+  header.app nav a { color: #FFFFFF; text-decoration: none; margin-left: 20px; font-weight: 600; padding: 12px 0; display: inline-block; }
+  header.app nav a[aria-current] { border-bottom: 3px solid #F5A623; }
+  header.app .agent { font-size: 14px; text-align: right; }
+
+  .patient { display: flex; align-items: center; gap: 16px; padding: 14px 24px; border-bottom: 1px solid var(--bord); }
+  .photo { width: 56px; height: 56px; border-radius: 8px; background: #D5DBE0; color: #2B3640; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px; flex: none; }
+  .patient h1 { margin: 0; font-size: 22px; }
+  .patient .ids { color: var(--texte-2); font-size: 14px; }
+  .patient .venue { margin-left: auto; text-align: right; font-size: 14px; }
+  .patient .venue strong { display: block; font-size: 15px; color: var(--vert); }
+  .fictif { display: inline-block; background: #EEF0F2; color: #2B3640; border: 1px solid #9AA4AE; font-size: 12px; font-weight: 700; padding: 0 6px; border-radius: 4px; margin-left: 6px; vertical-align: 3px; }
+
+  .alertes { background: var(--rouge); color: #FFFFFF; padding: 10px 24px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .alertes h2 { margin: 0; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; }
+  .alertes ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; flex-wrap: wrap; }
+  .alertes li { background: #FFFFFF; color: var(--texte); padding: 4px 10px; border-radius: 6px; font-weight: 600; }
+  .alertes li b { color: var(--rouge); }
+  .alertes .pied { margin-left: auto; font-size: 13px; font-weight: 600; }
+
+  .corps { display: grid; grid-template-columns: 340px 1fr; }
+  aside.synthese { border-right: 1px solid var(--bord); padding: 16px 20px 32px; background: #FAFBFB; }
+  aside h2 { font-size: 17px; margin: 0 0 12px; }
+  .bloc { margin-bottom: 16px; }
+  .bloc h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--texte-2); margin: 0 0 6px; }
+  .bloc p { margin: 0 0 6px; }
+  .val { font-weight: 700; }
+  .src { display: block; color: var(--texte-2); font-size: 13px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 0 7px; border-radius: 99px; margin-left: 4px; vertical-align: 1px; }
+  .valide { background: var(--vert-fond); color: var(--vert); border: 1px solid var(--vert); }
+  .declaratif { background: var(--orange-fond); color: var(--orange-texte); border: 1px solid var(--orange); }
+  .ancien { background: #EEF0F2; color: #2B3640; border: 1px solid #9AA4AE; }
+  .avert { background: var(--orange-fond); color: var(--orange-texte); border: 2px solid var(--orange); border-radius: 6px; padding: 6px 8px; font-weight: 700; font-size: 14px; margin-top: 6px; }
+
+  main { padding: 0 24px 32px; }
+  [role="tablist"] { display: flex; gap: 4px; border-bottom: 2px solid var(--bord); margin: 0 -24px 16px; padding: 12px 24px 0; }
+  [role="tab"] {
+    font: inherit; font-weight: 600; color: var(--texte-2); background: none; border: none;
+    border-bottom: 4px solid transparent; padding: 10px 14px; min-height: 44px; cursor: pointer; margin-bottom: -2px;
+  }
+  [role="tab"][aria-selected="true"] { color: var(--vert); border-bottom-color: var(--vert); }
+  [role="tab"]:focus-visible, .btn:focus-visible, a:focus-visible { outline: 3px solid #1F2933; outline-offset: 2px; }
+  .compte { display: inline-block; background: #E6E9EC; color: #2B3640; border-radius: 99px; font-size: 12px; padding: 0 7px; margin-left: 4px; }
+  [role="tabpanel"] h2 { font-size: 18px; margin: 0 0 12px; }
+
+  .outils { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 12px; }
+  .filtres { display: flex; gap: 8px; align-items: center; }
+  .filtres label { font-weight: 600; font-size: 14px; }
+  select { font: inherit; min-height: 40px; padding: 0 8px; border: 1px solid #8A949D; border-radius: 6px; background: #FFFFFF; color: var(--texte); }
+  .btn { font: inherit; font-weight: 700; min-height: 44px; padding: 0 16px; border-radius: 8px; border: 2px solid var(--vert); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+  .btn-principal { background: var(--vert); color: #FFFFFF; }
+  .btn-secondaire { background: #FFFFFF; color: var(--vert); }
+
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 10px 10px; border-bottom: 1px solid var(--bord); vertical-align: top; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--texte-2); background: #F7F8F9; }
+  td .src { margin-top: 2px; }
+  .anormal { color: var(--rouge); font-weight: 700; }
+
+  .chrono { list-style: none; margin: 0; padding: 0; border-left: 3px solid var(--vert-fond); }
+  .chrono li { position: relative; padding: 0 0 16px 20px; }
+  .chrono li::before { content: ""; position: absolute; left: -8px; top: 4px; width: 13px; height: 13px; border-radius: 50%; background: var(--vert); border: 2px solid #FFFFFF; }
+  .chrono li.terrain::before { background: var(--orange); }
+  .chrono .quand { font-weight: 700; }
+  .chrono .type { display: inline-block; font-size: 12px; font-weight: 700; color: var(--texte-2); text-transform: uppercase; letter-spacing: .04em; margin-left: 6px; }
+  .chrono p { margin: 2px 0 0; }
+
+  .tag-urgence { display: inline-block; background: var(--orange-fond); color: var(--orange-texte); border: 1px solid var(--orange); font-size: 12px; font-weight: 700; padding: 0 7px; border-radius: 99px; }
+  .encart { background: var(--vert-fond); border: 1px solid #A9CDB9; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; color: #0B3F25; }
+</style>
+</head>
+<body>
+<div class="page">
+  <p class="note-maquette" role="note">Maquette, données fictives. Ce n'est pas le produit. Aucun patient réel.</p>
+
+  <header class="app">
+    <div class="marque">Carnet Vital CI <span>nom provisoire</span></div>
+    <nav aria-label="Navigation principale">
+      <a href="#">Rechercher un patient</a>
+      <a href="#" aria-current="page">Dossier en cours</a>
+      <a href="#">Mes patients du jour</a>
+    </nav>
+    <div class="agent">Dr Démo E. · Urgences<br>Hôpital fictif de démonstration</div>
+  </header>
+
+  <div class="patient">
+    <div class="photo" aria-hidden="true">PD</div>
+    <div>
+      <h1>DÉMO Paul <span class="fictif">FICTIF</span></h1>
+      <div class="ids">Homme · 58 ans · né le 1er janv. 1968 · CMU 0000 0000 0001 (fictif) · NNI 00000000000 (fictif)</div>
+    </div>
+    <div class="venue">
+      <strong>Urgences, arrivé à 15 h 10</strong>
+      Amené par le GSPM (compagnie fictive) · fiche d'urgence ouverte sur la route à 14 h 32
+    </div>
+  </div>
+
+  <section class="alertes" aria-labelledby="t-alertes">
+    <h2 id="t-alertes">Alertes vitales</h2>
+    <ul>
+      <li><b>À éviter :</b> pénicillines (anaphylaxie, validé)</li>
+      <li><b>Anticoagulant :</b> acénocoumarol</li>
+      <li><b>Insuline</b> en cours</li>
+      <li><b>Insuffisance rénale</b> stade 3</li>
+      <li>Stimulateur cardiaque</li>
+    </ul>
+    <span class="pied">Aide à la décision, ne remplace pas l'examen clinique.</span>
+  </section>
+
+  <div class="corps">
+    <aside class="synthese" aria-labelledby="t-synth">
+      <h2 id="t-synth">Synthèse</h2>
+
+      <div class="bloc">
+        <h3>Allergies</h3>
+        <p><span class="val">Pénicillines</span> <span class="badge valide">Validé</span><span class="src">Choc anaphylactique · Dr Démo A. · 12 mars 2025</span></p>
+        <p><span class="val">Ibuprofène</span> <span class="badge declaratif">Déclaratif</span><span class="src">Éruption · déclaré par le patient · 3 juin 2026</span></p>
+      </div>
+
+      <div class="bloc">
+        <h3>Groupe sanguin</h3>
+        <p><span class="val" style="font-size:20px">O Rh+</span> <span class="badge valide">Validé</span><span class="src">CNTS, antenne de démonstration · 14 févr. 2024</span></p>
+        <p class="avert">⚠ Groupage de contrôle obligatoire avant transfusion.</p>
+      </div>
+
+      <div class="bloc">
+        <h3>Traitements en cours</h3>
+        <p><span class="val">Acénocoumarol 4 mg</span> <span class="badge valide">Validé</span><span class="src">Anticoagulant · délivré le 18 nov. 2026</span></p>
+        <p><span class="val">Insuline glargine 20 UI</span> <span class="badge valide">Validé</span><span class="src">Le soir · délivré le 18 nov. 2026</span></p>
+        <p><span class="val">Insuline rapide</span> <span class="badge valide">Validé</span><span class="src">Selon glycémie · délivré le 18 nov. 2026</span></p>
+        <p><span class="val">Bisoprolol 5 mg</span> <span class="badge valide">Validé</span><span class="src">Le matin · délivré le 18 nov. 2026</span></p>
+      </div>
+
+      <div class="bloc">
+        <h3>Maladies chroniques</h3>
+        <p><span class="val">Diabète de type 2</span><span class="src">Depuis 2014 · Dr Démo B.</span></p>
+        <p><span class="val">Insuffisance rénale chronique, stade 3</span><span class="src">Dr Démo C. · 2 sept. 2026</span></p>
+        <p><span class="val">Fibrillation atriale</span><span class="src">Dr Démo D. · 15 mai 2025</span></p>
+      </div>
+
+      <div class="bloc">
+        <h3>Implants</h3>
+        <p><span class="val">Stimulateur cardiaque</span><span class="src">Posé le 15 mai 2025 · carte porteur au dossier</span></p>
+      </div>
+
+      <div class="bloc">
+        <h3>Contacts et suivi</h3>
+        <p><span class="val">Marie DÉMO, épouse</span><span class="src">00 00 00 00 01 (fictif)</span></p>
+        <p><span class="val">Dr Démo B., médecin traitant</span><span class="src">Centre de santé fictif · 00 00 00 00 02</span></p>
+      </div>
+    </aside>
+
+    <main>
+      <div role="tablist" aria-label="Sections du dossier">
+        <button role="tab" id="tab-chrono" aria-controls="p-chrono" aria-selected="true">Chronologie des soins</button>
+        <button role="tab" id="tab-presc" aria-controls="p-presc" aria-selected="false">Prescriptions et médicaments</button>
+        <button role="tab" id="tab-analyses" aria-controls="p-analyses" aria-selected="false">Analyses <span class="compte">1 anormale</span></button>
+        <button role="tab" id="tab-docs" aria-controls="p-docs" aria-selected="false">Documents</button>
+        <button role="tab" id="tab-acces" aria-controls="p-acces" aria-selected="false">Qui a consulté</button>
+      </div>
+
+      <section role="tabpanel" id="p-chrono" aria-labelledby="tab-chrono">
+        <div class="outils">
+          <h2>Chronologie des soins</h2>
+          <div class="filtres">
+            <label for="f-type">Type</label>
+            <select id="f-type"><option>Tous</option><option>Consultations</option><option>Hospitalisations</option><option>Interventions de terrain</option></select>
+            <label for="f-periode">Période</label>
+            <select id="f-periode"><option>2 dernières années</option><option>Tout</option></select>
+          </div>
+        </div>
+        <ol class="chrono">
+          <li class="terrain"><span class="quand">30 nov. 2026, 14 h 32</span><span class="type">Intervention de terrain</span>
+            <p>GSPM, compagnie fictive. Patient inconscient après accident de la route. Fiche d'urgence ouverte (accès d'urgence tracé).</p>
+            <p>Administré : sérum salé isotonique 500 ml à 14 h 40. Glycémie capillaire 0,62 g/l à 14 h 36.</p>
+            <span class="src">Note saisie par Sgt Démo F. à 14 h 58</span></li>
+          <li><span class="quand">18 nov. 2026</span><span class="type">Délivrance</span>
+            <p>Renouvellement du traitement habituel, pharmacie fictive.</p><span class="src">Pharmacien Démo G.</span></li>
+          <li><span class="quand">2 sept. 2026</span><span class="type">Consultation</span>
+            <p>Néphrologie. Insuffisance rénale stade 3, adaptation des doses.</p><span class="src">Dr Démo C. · hôpital fictif</span></li>
+          <li><span class="quand">9 janv. 2026</span><span class="type">Consultation</span>
+            <p>Suivi du diabète, passage à l'insuline.</p><span class="src">Dr Démo B. · centre de santé fictif</span></li>
+          <li><span class="quand">15 mai 2025</span><span class="type">Hospitalisation</span>
+            <p>Cardiologie, 4 jours. Pose d'un stimulateur cardiaque, début de l'anticoagulant.</p><span class="src">Dr Démo D. · hôpital fictif</span></li>
+        </ol>
+      </section>
+
+      <section role="tabpanel" id="p-presc" aria-labelledby="tab-presc">
+        <div class="outils">
+          <h2>Prescriptions et médicaments</h2>
+          <a class="btn btn-principal" href="#">Rédiger une ordonnance</a>
+        </div>
+        <table>
+          <thead><tr><th scope="col">Médicament (DCI)</th><th scope="col">Posologie</th><th scope="col">Prescrit</th><th scope="col">Dernière délivrance</th><th scope="col">Statut</th></tr></thead>
+          <tbody>
+            <tr><td><span class="val">Acénocoumarol 4 mg</span><span class="src">Anticoagulant</span></td><td>1 cp le soir, selon INR</td><td>Dr Démo D.<span class="src">15 mai 2025</span></td><td>18 nov. 2026<span class="src">Pharmacie fictive</span></td><td><span class="badge valide">En cours</span></td></tr>
+            <tr><td><span class="val">Insuline glargine</span><span class="src">Insuline lente</span></td><td>20 UI le soir</td><td>Dr Démo B.<span class="src">9 janv. 2026</span></td><td>18 nov. 2026<span class="src">Pharmacie fictive</span></td><td><span class="badge valide">En cours</span></td></tr>
+            <tr><td><span class="val">Insuline rapide</span><span class="src">Insuline d'action rapide</span></td><td>Avant les repas, selon glycémie</td><td>Dr Démo B.<span class="src">9 janv. 2026</span></td><td>18 nov. 2026<span class="src">Pharmacie fictive</span></td><td><span class="badge valide">En cours</span></td></tr>
+            <tr><td><span class="val">Bisoprolol 5 mg</span><span class="src">Bêtabloquant</span></td><td>1 cp le matin</td><td>Dr Démo D.<span class="src">15 mai 2025</span></td><td>18 nov. 2026<span class="src">Pharmacie fictive</span></td><td><span class="badge valide">En cours</span></td></tr>
+            <tr><td><span class="val">Metformine 850 mg</span><span class="src">Antidiabétique oral</span></td><td>Arrêtée</td><td>Dr Démo B.<span class="src">2019</span></td><td>3 août 2026</td><td><span class="badge ancien">Arrêté le 2 sept. 2026</span></td></tr>
+            <tr><td><span class="val">Paracétamol 1 g</span><span class="src">Automédication</span></td><td>Si douleur</td><td>Déclaré par le patient<span class="src">3 juin 2026</span></td><td>Non tracée</td><td><span class="badge declaratif">Déclaratif</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section role="tabpanel" id="p-analyses" aria-labelledby="tab-analyses">
+        <div class="outils"><h2>Analyses</h2></div>
+        <table>
+          <thead><tr><th scope="col">Examen</th><th scope="col">Résultat</th><th scope="col">Valeurs de référence</th><th scope="col">Date et laboratoire</th></tr></thead>
+          <tbody>
+            <tr><td>INR</td><td class="anormal">4,1 (au-dessus de la cible)</td><td>Cible 2 à 3 sous AVK</td><td>30 nov. 2026, 15 h 40<span class="src">Laboratoire fictif des urgences · validé</span></td></tr>
+            <tr><td>Créatinine</td><td>18 mg/l</td><td>7 à 13 mg/l</td><td>2 sept. 2026<span class="src">Laboratoire fictif · validé</span></td></tr>
+            <tr><td>Hémoglobine glyquée</td><td>7,9 %</td><td>Objectif fixé par le médecin</td><td>2 sept. 2026<span class="src">Laboratoire fictif · validé</span></td></tr>
+            <tr><td>Groupe ABO Rhésus</td><td>O Rh+</td><td>Sans objet</td><td>14 févr. 2024<span class="src">CNTS, antenne de démonstration · validé</span></td></tr>
+          </tbody>
+        </table>
+        <p class="avert" style="max-width:520px">⚠ Groupage de contrôle obligatoire avant transfusion.</p>
+      </section>
+
+      <section role="tabpanel" id="p-docs" aria-labelledby="tab-docs">
+        <div class="outils"><h2>Documents</h2><a class="btn btn-secondaire" href="#">Ajouter un document</a></div>
+        <table>
+          <thead><tr><th scope="col">Document</th><th scope="col">Auteur</th><th scope="col">Date</th><th scope="col"><span class="visually-hidden">Action</span></th></tr></thead>
+          <tbody>
+            <tr><td>Compte rendu d'hospitalisation, cardiologie</td><td>Dr Démo D.</td><td>19 mai 2025</td><td><a href="#">Ouvrir le compte rendu</a></td></tr>
+            <tr><td>Carte de porteur de stimulateur cardiaque (scan)</td><td>Hôpital fictif</td><td>19 mai 2025</td><td><a href="#">Ouvrir la carte</a></td></tr>
+            <tr><td>Courrier de néphrologie</td><td>Dr Démo C.</td><td>2 sept. 2026</td><td><a href="#">Ouvrir le courrier</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section role="tabpanel" id="p-acces" aria-labelledby="tab-acces">
+        <div class="outils"><h2>Qui a consulté ce dossier</h2></div>
+        <p class="encart">Le patient voit la même liste dans son espace et peut signaler un accès qu'il ne reconnaît pas.</p>
+        <table>
+          <thead><tr><th scope="col">Date et heure</th><th scope="col">Personne</th><th scope="col">Structure</th><th scope="col">Partie consultée</th><th scope="col">Motif</th></tr></thead>
+          <tbody>
+            <tr><td>30 nov. 2026, 15 h 12</td><td>Dr Démo E., urgentiste</td><td>Hôpital fictif, urgences</td><td>Dossier complet</td><td>Prise en charge aux urgences</td></tr>
+            <tr><td>30 nov. 2026, 15 h 05</td><td>Agent Démo H., accueil</td><td>Hôpital fictif</td><td>Identité et couverture CMU</td><td>Ouverture de la venue</td></tr>
+            <tr><td>30 nov. 2026, 14 h 32</td><td>Sgt Démo F., sapeur-pompier</td><td>GSPM, compagnie fictive</td><td>Fiche d'urgence</td><td><span class="tag-urgence">Accès d'urgence</span> Patient inconscient</td></tr>
+            <tr><td>18 nov. 2026, 10 h 20</td><td>Pharmacien Démo G.</td><td>Pharmacie fictive</td><td>Ordonnance et allergies</td><td>Délivrance</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</div>
+
+<style>.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}</style>
+<script>
+  (function () {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t, false); });
+      t.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') select(tabs[(i + 1) % tabs.length], true);
+        if (e.key === 'ArrowLeft') select(tabs[(i - 1 + tabs.length) % tabs.length], true);
+      });
+    });
+    select(tabs[0], false);
+  })();
+</script>
+</body>
+</html>
