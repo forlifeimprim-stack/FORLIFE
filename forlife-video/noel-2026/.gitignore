@@ -7,3 +7,6 @@ audio/*.wav
 sub_full.log
 assets/
 audio/
+vo/
+sub_v2/
+sub_v2.log

@@ -9,9 +9,10 @@ from pathlib import Path
 import numpy as np
 from playwright.async_api import async_playwright
 HERE = Path(__file__).parent
-URL = "http://localhost:8771/noel.html"
-FPS, T, SUB, SHUTTER = 30, 32.0, 3, 0.5
-CUTS = [2.0, 4.5, 6.5, 7.3, 14.0, 19.5]
+URL = "http://localhost:8771/" + os.environ.get("PAGE", "noel.html")
+FPS, SUB, SHUTTER = 30, 3, 0.5
+T = float(os.environ.get("DUR", "32"))
+CUTS = [float(x) for x in os.environ.get("CUTS", "2.0,4.5,6.5,7.3,14.0,19.5").split(",")]
 W, H = 1080, 1920
 ARGS = ["--deterministic-mode", "--run-all-compositor-stages-before-draw", "--disable-threaded-animation",
         "--disable-checker-imaging", "--font-render-hinting=none", "--force-color-profile=srgb"]
@@ -43,7 +44,7 @@ async def probe(times):
 
 async def part(i, n):
     N = int(round(T * FPS)); a, z = N * i // n, N * (i + 1) // n
-    sub = HERE / f"sub/p{i}"; shutil.rmtree(sub, ignore_errors=True); sub.mkdir(parents=True)
+    sub = HERE / os.environ.get("SUBDIR", "sub") / f"p{i}"; shutil.rmtree(sub, ignore_errors=True); sub.mkdir(parents=True)
     offs = [(j - (SUB - 1) / 2) * SHUTTER / (FPS * SUB) for j in range(SUB)]
     k = 0
     async with async_playwright() as p:
@@ -60,14 +61,14 @@ async def part(i, n):
     if errs: print("ERREURS:", errs[:5])
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS * SUB), "-i", str(sub / "s_%05d.jpg"),
                     "-vf", f"tmix=frames={SUB},select='eq(mod(n\\,{SUB})\\,{SUB - 1})',setpts=N/{FPS}/TB", "-r", str(FPS),
-                    "-c:v", "libx264", "-crf", "12", "-preset", "medium", "-pix_fmt", "yuv420p", str(HERE / f"sub/part_{i}.mp4")], check=True)
+                    "-c:v", "libx264", "-crf", "12", "-preset", "medium", "-pix_fmt", "yuv420p", str(HERE / os.environ.get("SUBDIR", "sub") / f"part_{i}.mp4")], check=True)
 
 def full(n=3):
     ps = [subprocess.Popen([sys.executable, __file__, "part", str(i), str(n)]) for i in range(n)]
     for p in ps: p.wait()
-    lst = HERE / "sub/list.txt"; lst.write_text("".join(f"file 'part_{i}.mp4'\n" for i in range(n)))
+    lst = HERE / os.environ.get("SUBDIR", "sub") / "list.txt"; lst.write_text("".join(f"file 'part_{i}.mp4'\n" for i in range(n)))
     (HERE / "out").mkdir(exist_ok=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(HERE / "out/video.mp4")], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(HERE / os.environ.get("OUTV", "out/video.mp4"))], check=True)
     print("-> out/video.mp4")
 
 def pops(path=None):
