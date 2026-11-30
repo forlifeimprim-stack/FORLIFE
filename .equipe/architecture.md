@@ -12,18 +12,22 @@ Le deuxième principe est la sobriété. La plateforme est découpée en modules
 
 Le troisième est la souveraineté : hébergement en Côte d'Ivoire, logiciels open source sans licence propriétaire bloquante, formats ouverts (HL7 FHIR), et une équipe ivoirienne capable d'exploiter la pile sans dépendre d'un éditeur unique.
 
+Le quatrième fixe le positionnement. Le ministère, par la Direction de l'informatique et de la santé digitale (DISD), déploie déjà un dossier patient informatisé (DPI), utilisé dans environ 258 établissements selon la presse (voir `.projet/etat-des-lieux.md`). Carnet Vital CI n'est pas un DPI de plus. C'est une couche nationale qui agrège les données utiles venues des DPI, des laboratoires, des pharmacies et du CNTS, et qui produit la fiche d'urgence accessible partout, y compris aux secouristes hors de tout établissement. Le DPI reste le dossier de travail de l'établissement et la source des données de soins ; Carnet Vital CI en garde une copie de synthèse, datée et sourcée. L'application web de Carnet Vital CI ne sert que là où il n'y a pas de DPI (petits centres, officines, régulation), et dans un établissement équipé, la fiche d'urgence s'affiche depuis le DPI.
+
+Enfin, l'identifiant suit le droit : un décret adopté le 10 juillet 2024 (numéro 2024-623 selon une source, à vérifier au Journal officiel) fait du numéro d'immatriculation CMU l'identifiant de santé unique des établissements publics et privés. Le numéro CMU est donc la clé principale du dossier, le NNI une clé de recherche secondaire.
+
 ---
 
 ## 1. Vue d'ensemble
 
-Quatre canaux d'accès se partagent une même plateforme centrale. L'application web sert les structures de santé (accueil, médecins, infirmiers, laboratoires, pharmacies sans logiciel). L'application mobile Android sert les secouristes (GSPM, SAMU) et fonctionne en partie hors ligne. Le portail patient (web et mobile) permet de consulter son dossier, gérer ses consentements et voir qui a consulté sa fiche. Le mode dégradé (QR code signé, USSD, SMS) couvre l'absence de réseau de données ; son volet USSD/SMS reste à évaluer avec Caporal et les opérateurs.
+Quatre canaux d'accès se partagent une même plateforme centrale, à quoi s'ajoute l'accès depuis le DPI de la DISD dans les établissements qui en sont équipés. L'application web sert les structures de santé sans DPI (centres de santé de premier contact, laboratoires et pharmacies sans logiciel, régulation). L'application mobile Android sert les secouristes (GSPM, SAMU) et fonctionne en partie hors ligne. Le portail patient (web et mobile) permet de consulter son dossier, gérer ses consentements et voir qui a consulté sa fiche. Le mode dégradé (QR code signé, USSD, SMS) couvre l'absence de réseau de données ; son volet USSD/SMS reste à évaluer avec Caporal et les opérateurs.
 
 Les partenaires (CNAM, ONECI, CNTS, laboratoires, pharmacies, logiciels hospitaliers, DHIS2) ne parlent jamais directement aux services internes. Ils passent par le service d'interconnexions, qui traduit, contrôle et met en file d'attente.
 
 ```mermaid
 flowchart TB
     subgraph canaux["Canaux"]
-        WEB["Application web<br/>structures de santé<br/>React"]
+        WEB["Application web<br/>structures sans DPI<br/>React"]
         MOB["Application mobile secouristes<br/>Android, Flutter, hors ligne partiel"]
         PAT["Portail et application patient"]
         DEG["Mode dégradé<br/>QR signé, USSD, SMS<br/>à évaluer"]
@@ -38,8 +42,8 @@ flowchart TB
 
     subgraph coeur["Services de la plateforme"]
         URG["Service fiche d'urgence<br/>projection précalculée<br/>bris de glace"]
-        IDN["Service identité<br/>index patient maître<br/>identifiant santé"]
-        DOS["Service dossier clinique<br/>serveur FHIR HAPI"]
+        IDN["Service identité<br/>index patient maître<br/>clé CMU, NNI secondaire"]
+        DOS["Service dossier partagé<br/>synthèse agrégée<br/>serveur FHIR HAPI"]
         PLA["Plateforme modulaire<br/>référentiels, consentements,<br/>portail, notifications, admin"]
         AUD["Service audit<br/>journal inaltérable"]
         INT["Service interconnexions<br/>médiateurs, files, quotas"]
@@ -66,7 +70,8 @@ flowchart TB
         CNTS["CNTS"]
         LAB["Laboratoires"]
         PHA["Pharmacies"]
-        SIH["Logiciels hospitaliers"]
+        DPI["DPI national<br/>DISD, environ 258 établissements"]
+        SIH["Autres logiciels hospitaliers<br/>secteur privé"]
         DHIS["DHIS2 national"]
     end
 
@@ -101,6 +106,7 @@ flowchart TB
     CNTS <--> INT
     LAB --> INT
     PHA <--> INT
+    DPI <--> INT
     SIH <--> INT
     EDW --> INT
     INT --> DHIS
