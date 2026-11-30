@@ -1,0 +1,9 @@
+assets/clips/
+sub/
+out/
+probe/
+audio/*.f32
+audio/*.wav
+sub_full.log
+assets/
+audio/

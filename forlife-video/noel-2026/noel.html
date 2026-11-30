@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Spot Noël 2026</title>
+<link rel="stylesheet" href="brand/fonts/local.css">
+<style>
+:root{--brun:#2D1C14;--blanc:#F7F2EA;--orange:#E2742A}
+html,body{margin:0;background:#111;}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--brun);font-family:'Poppins',sans-serif;color:var(--blanc)}
+.layer{position:absolute;inset:0;visibility:hidden;overflow:hidden}
+.abs{position:absolute}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.m{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .04em}
+.m>span{display:inline-block;will-change:transform}
+.center{left:0;right:0;text-align:center}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+.pill{border-radius:999px}
+#hud{position:fixed;left:8px;top:8px;color:#fff;font:14px monospace;z-index:99}
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- H : accroche -->
+  <div class="layer" id="sH" style="z-index:1;background:radial-gradient(120% 70% at 50% 45%,#4a2e20 0%,#2D1C14 60%)">
+    <div id="hCam" class="abs" style="inset:0">
+      <img id="hLogo" class="abs" src="brand/logo_dark.png" style="left:340px;top:230px;width:400px">
+      <div class="abs center" id="h1" style="top:640px;font-size:96px;font-weight:800;line-height:1.15" data-split>Offrez la magie</div>
+      <div class="abs center script" id="h2" style="top:760px;font-size:250px;line-height:1.25;color:var(--orange)" data-split>de Noël</div>
+      <div class="abs center" id="h3" style="top:1110px;font-size:72px;font-weight:700;line-height:1.2" data-split>à vos enfants</div>
+      <div class="abs pill" id="hBar" style="left:440px;top:1260px;width:200px;height:14px;background:var(--orange)"></div>
+    </div>
+  </div>
+
+  <!-- A : pelage plein cadre -->
+  <div class="layer" id="sA" style="z-index:2">
+    <img id="aClip" class="full">
+    <div class="abs" style="left:0;right:0;top:880px;bottom:0;background:linear-gradient(rgba(45,28,20,0),rgba(45,28,20,.92) 50%)"></div>
+    <div class="abs center" id="aTagW" style="top:1250px"><span id="aTag" class="pill" style="display:inline-block;background:var(--orange);color:var(--blanc);font-weight:800;font-size:40px;letter-spacing:.12em;padding:10px 34px">NOËL 2026</span></div>
+    <div class="abs center" id="a1" style="top:1330px;font-size:118px;font-weight:800;line-height:1.1" data-split>T-shirts</div>
+    <div class="abs center" id="a2" style="top:1460px;font-size:104px;font-weight:800;line-height:1.1;color:var(--orange)" data-split>personnalisés</div>
+  </div>
+
+  <!-- B/C/D : les étapes -->
+  <div class="layer" id="sB" style="z-index:3;background:var(--brun)">
+    <div id="bCard" class="abs" style="overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)">
+      <img id="bClip" class="abs" style="width:100%;height:100%;object-fit:cover">
+    </div>
+  </div>
+  <div class="layer" id="sC" style="z-index:4">
+    <img id="cClip" class="full">
+  </div>
+  <div class="layer" id="sD" style="z-index:5">
+    <img id="dClip" class="full">
+  </div>
+  <!-- étiquette d'étape partagée -->
+  <div class="layer" id="lab" style="z-index:9">
+    <div id="labBox" class="abs pill" style="left:70px;top:120px;height:130px;background:rgba(45,28,20,.9);display:flex;align-items:center;padding:0 46px 0 14px;box-shadow:0 14px 40px rgba(0,0,0,.35)">
+      <div class="pill" style="width:102px;height:102px;background:var(--orange);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative">
+        <div id="labNum" style="position:absolute;left:0;top:0;width:102px;font-size:62px;font-weight:900;text-align:center;line-height:102px">
+          <div>1</div><div>2</div><div>3</div>
+        </div>
+      </div>
+      <div style="position:relative;height:130px;overflow:hidden;margin-left:30px" id="labTxtW">
+        <div id="labTxt" style="font-size:58px;font-weight:800;line-height:130px;white-space:nowrap">
+          <div>On crée votre visuel</div><div>On presse à chaud</div><div>Prêt pour Noël&#8239;!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- E : galerie -->
+  <div class="layer" id="sE" style="z-index:6;background:var(--brun)">
+    <div class="abs" id="e1" style="left:90px;top:150px;font-size:100px;font-weight:800;line-height:1.15" data-split>Son <span style="color:var(--orange)">prénom.</span></div>
+    <div class="abs" id="e2" style="left:90px;top:270px;font-size:100px;font-weight:800;line-height:1.15" data-split>Son <span style="color:var(--orange)">style.</span></div>
+    <div class="abs" id="e3" style="left:90px;top:390px;font-size:100px;font-weight:800;line-height:1.15" data-split>Son <span style="color:var(--orange)">Noël.</span></div>
+    <div id="eCards"></div>
+  </div>
+
+  <!-- F : offre -->
+  <div class="layer" id="sF" style="z-index:7;background:var(--blanc);color:var(--brun)">
+    <div id="fCam" class="abs" style="inset:0">
+      <div class="abs center" id="fTagW" style="top:150px"><span id="fTag" class="pill" style="display:inline-block;background:var(--brun);color:var(--blanc);font-weight:800;font-size:40px;letter-spacing:.12em;padding:12px 38px">OFFRE SPÉCIALE NOËL</span></div>
+      <div id="fCard" class="abs" style="left:230px;top:270px;width:620px;height:720px;border-radius:40px;overflow:hidden;box-shadow:0 30px 70px rgba(45,28,20,.3)">
+        <img src="assets/photos/sapins1.jpg" class="abs" id="fImg" style="width:100%;height:100%;object-fit:cover;object-position:50% 45%">
+      </div>
+      <div class="abs center" id="fPrice" style="top:1030px;white-space:nowrap">
+        <span style="font-size:230px;font-weight:900;line-height:1;letter-spacing:-.02em">
+          <span class="m" style="padding:0"><span id="d0">2</span></span><span style="display:inline-block;width:.22em"></span><span class="m dg" style="padding:0;position:relative"><span id="dRoll" style="display:inline-block"><span style="display:block">5</span><span style="display:block;position:absolute;top:100%">0</span></span></span><span class="m" style="padding:0"><span id="d2">0</span></span><span class="m" style="padding:0"><span id="d3">0</span></span>
+        </span>
+        <span class="m" style="margin-left:18px"><span id="fFcfa" style="font-size:88px;font-weight:800;color:var(--orange)">FCFA</span></span>
+      </div>
+      <div class="abs center" style="top:1290px;height:110px;overflow:hidden">
+        <div id="fSub" style="font-size:74px;font-weight:700;line-height:110px">
+          <div>le t-shirt</div><div style="color:var(--orange)">dès 10 t-shirts</div>
+        </div>
+      </div>
+      <div class="abs center" id="f3" style="top:1430px;font-size:56px;font-weight:700;line-height:1.2" data-split>Famille, classe, amis : groupez&#8239;!</div>
+    </div>
+  </div>
+
+  <!-- G : contact -->
+  <div class="layer" id="sG" style="z-index:8;background:radial-gradient(120% 70% at 50% 40%,#4a2e20 0%,#2D1C14 62%)">
+    <div id="gCam" class="abs" style="inset:0">
+      <img id="gLogo" class="abs" src="brand/logo_dark.png" style="left:150px;top:190px;width:780px">
+      <div class="abs center" id="g1" style="top:560px;font-size:62px;font-weight:700;line-height:1.2" data-split>Commandez dès maintenant</div>
+      <div class="abs center" id="gIcons" style="top:690px;display:flex;justify-content:center;gap:36px">
+        <div id="gI1" class="pill" style="width:124px;height:124px;background:var(--orange);display:flex;align-items:center;justify-content:center">
+          <svg viewBox="0 0 24 24" width="70" height="70"><path id="waPath" fill="#F7F2EA"/></svg></div>
+        <div id="gI2" class="pill" style="width:124px;height:124px;background:var(--orange);display:flex;align-items:center;justify-content:center">
+          <svg viewBox="0 0 24 24" width="62" height="62"><path fill="#F7F2EA" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></div>
+      </div>
+      <div class="abs center" id="gNum" style="top:850px;font-size:112px;font-weight:800;color:var(--orange);line-height:1.2;white-space:nowrap"></div>
+      <div class="abs center" id="g2" style="top:1000px;font-size:46px;font-weight:500;line-height:1.2;color:rgba(247,242,234,.8)" data-split>Appel ou WhatsApp</div>
+      <div class="abs pill" id="gLine" style="left:390px;top:1110px;width:300px;height:10px;background:rgba(247,242,234,.25)"></div>
+      <div class="abs center" id="g3" style="top:1165px;font-size:66px;font-weight:800;line-height:1.2"><span id="gPin" style="display:inline-block;vertical-align:-6px;margin-right:14px"><svg viewBox="0 0 24 24" width="58" height="58"><path fill="#E2742A" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z"/></svg></span><span data-split id="g3t">Bingerville</span></div>
+      <div class="abs center" id="g4" style="top:1260px;font-size:48px;font-weight:500;line-height:1.2" data-split>près de Morning Glory School</div>
+      <div class="abs center" id="gRapW" style="top:1640px"><span id="gRap" class="pill" style="display:inline-block;border:4px solid var(--orange);color:var(--blanc);font-weight:700;font-size:37px;padding:10px 32px;background:rgba(45,28,20,.6)">2 500 FCFA <span style="color:var(--orange)">·</span> 2 000 FCFA dès 10 t-shirts</span></div>
+      <div class="abs center script" id="g5" style="top:1360px;font-size:180px;line-height:1.3;color:var(--orange)" data-split>Joyeux Noël&#8239;!</div>
+    </div>
+  </div>
+
+  <!-- vagues (formes du logo) -->
+  <div id="wipes" class="abs" style="inset:0;z-index:20;pointer-events:none">
+    <div id="w1" class="abs pill" style="width:3600px;height:520px;background:var(--blanc);left:-1260px;top:700px;visibility:hidden"></div>
+    <div id="w2" class="abs pill" style="width:3800px;height:2900px;background:var(--orange);left:-1360px;top:-490px;visibility:hidden"></div>
+    <div id="w3" class="abs pill" style="width:3600px;height:620px;background:var(--brun);left:-1260px;top:650px;visibility:hidden"></div>
+  </div>
+</div>
+<div id="hud"></div>
+<script>
+const T = 32, FPS = 30;
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lin = (t, a, b) => clamp((t - a) / (b - a));
+const io = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = x => 1 - Math.pow(1 - clamp(x), 3);
+const o5 = x => 1 - Math.pow(1 - clamp(x), 5);
+const inn = x => Math.pow(clamp(x), 3);
+const expo = x => { x = clamp(x); return x >= 1 ? 1 : 1 - Math.pow(2, -10 * x); };
+function step(tau, f = 2, z = .8) { // réponse indicielle d'un ressort
+  if (tau <= 0) return 0;
+  const w = 2 * Math.PI * f, wd = w * Math.sqrt(1 - z * z);
+  return 1 - Math.exp(-z * w * tau) * (Math.cos(wd * tau) + z * w / wd * Math.sin(wd * tau));
+}
+const lerp = (a, b, k) => a + (b - a) * k;
+const logLerp = (a, b, k) => Math.exp(lerp(Math.log(a), Math.log(b), k));
+const vis = (el, on) => { el.style.visibility = on ? 'visible' : 'hidden'; };
+
+// découpe des textes en mots masqués
+document.querySelectorAll('[data-split]').forEach(el => {
+  const walk = node => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(p => {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p.replace(/ /g, ' '))); return; }
+          const m = document.createElement('span'); m.className = 'm';
+          const i = document.createElement('span'); i.textContent = p; m.appendChild(i); frag.appendChild(m);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1 && !n.classList.contains('m')) walk(n);
+    });
+  };
+  walk(el);
+});
+function rise(el, t, t0, { dur = .7, st = .055, tout = null, dout = .45 } = {}) {
+  el.querySelectorAll('.m>span').forEach((s, i) => {
+    const k = o5(lin(t, t0 + i * st, t0 + i * st + dur));
+    let y = (1 - k) * 110, r = (1 - k) * 6;
+    if (tout !== null) { const q = inn(lin(t, tout + i * st * .6, tout + i * st * .6 + dout)); y -= q * 110; }
+    s.style.transform = `translateY(${y}%) rotate(${r}deg)`;
+  });
+}
+
+// numéro de téléphone : un masque par chiffre
+const NUM = '07 79 59 05 62';
+$('gNum').innerHTML = [...NUM].map(c => c === ' ' ? '<span style="display:inline-block;width:.26em"></span>' : `<span class="m" style="padding:0"><span>${c}</span></span>`).join('');
+fetch('brand/whatsapp.path').then(r => r.text()).then(d => $('waPath').setAttribute('d', d.trim()));
+
+// cartes de la galerie
+const CARDS = [['shelumielle1', -5, 11.0, '50% 55%'], ['kendra', 4, 12.0, '50% 50%'], ['sapins2', -2, 13.0, '50% 40%']];
+CARDS.forEach(([n, r], i) => {
+  const d = document.createElement('div'); d.className = 'abs'; d.id = 'card' + i;
+  d.style.cssText = `left:150px;top:600px;width:780px;height:1040px;border-radius:36px;overflow:hidden;background:#fff;box-shadow:0 30px 80px rgba(0,0,0,.5);z-index:${i + 1}`;
+  d.innerHTML = `<img src="assets/photos/${n}.jpg" style="width:100%;height:100%;object-fit:cover;object-position:${CARDS[i][3]}"><div class="shade" style="position:absolute;inset:0;background:#000;opacity:0"></div>`;
+  $('eCards').appendChild(d);
+});
+
+// images des rushes
+const CLIPS = { peel: 82, design: 69, press: 26, keran: 66, precieuse: 69 };
+const pending = [];
+function clip(img, name, t, t0, rate = 1) {
+  const n = CLIPS[name];
+  const i = clamp(Math.floor((t - t0) * FPS * rate + 1e-6), 0, n - 1);
+  const src = `assets/clips/${name}/${String(i).padStart(3, '0')}.jpg`;
+  if (img.dataset.src !== src) { img.dataset.src = src; img.src = src; pending.push(img.decode().catch(() => {})); }
+}
+
+// vague : formes du logo qui balaient l'écran de droite à gauche, couvrant à tc
+function wipe(t, tc) {
+  const P = [[$('w1'), -0.07], [$('w2'), 0], [$('w3'), 0.07]];
+  let any = false;
+  P.forEach(([el, off]) => {
+    const k = lin(t, tc + off - .38, tc + off + .38);
+    const on = k > 0 && k < 1; if (on) any = true;
+    const x = lerp(3300, -3300, io(k));
+    if (on) { el.style.visibility = 'visible'; el.style.transform = `translate(${x}px,0) rotate(-22deg)`; }
+    return on;
+  });
+  return any;
+}
+
+const ready = Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode().catch(() => {}))]);
+
+window.seek = async (t) => {
+  pending.length = 0;
+  // ---------- H accroche 0–2
+  vis($('sH'), t < 2.2);
+  if (t < 2.2) {
+    $('hCam').style.transform = `scale(${logLerp(1, 1.07, io(lin(t, 0, 2.2)))})`;
+    const lk = step(t - .1, 1.6, .85);
+    $('hLogo').style.opacity = clamp(lk * 1.4); $('hLogo').style.transform = `translateY(${(1 - lk) * 40}px)`;
+    rise($('h1'), t, .25);
+    rise($('h2'), t, .62, { dur: .9 });
+    rise($('h3'), t, 1.05);
+    $('hBar').style.transform = `scaleX(${out(lin(t, 1.3, 1.8))})`;
+  }
+  // ---------- A pelage 2–4.5
+  vis($('sA'), t >= 2.0 && t < 4.5);
+  if (t >= 2.0 && t < 4.5) {
+    clip($('aClip'), 'peel', t, 1.95);
+    $('aClip').style.transform = `scale(${logLerp(1.16, 1.03, o5(lin(t, 2, 4.5)))})`;
+    const tk = step(t - 2.35, 2.4, .8);
+    $('aTag').style.transform = `scale(${tk})`; $('aTag').style.opacity = clamp(tk * 2);
+    rise($('a1'), t, 2.45); rise($('a2'), t, 2.62);
+  }
+  // ---------- B conception 4.5–6.5 (carte qui s'ouvre plein cadre)
+  vis($('sB'), t >= 4.5 && t < 6.55);
+  if (t >= 4.5 && t < 6.55) {
+    clip($('bClip'), 'design', t, 4.5);
+    const s = step(t - 4.5, 2.1, .82), e = io(lin(t, 6.15, 6.5));
+    const y0 = 340 + (1 - s) * 900;
+    const L = lerp(130, 0, e), Tp = lerp(y0, 0, e), W = lerp(820, 1080, e), H = lerp(1458, 1920, e);
+    Object.assign($('bCard').style, { left: L + 'px', top: Tp + 'px', width: W + 'px', height: H + 'px', borderRadius: lerp(44, 0, e) + 'px', transform: `rotate(${(1 - s) * 5}deg)` });
+    $('bClip').style.transform = `scale(${logLerp(1.12, 1.0, out(lin(t, 4.5, 6.5)))})`;
+  }
+  // ---------- C presse + « Keran » 6.5–9.15
+  vis($('sC'), t >= 6.5 && t < 9.2);
+  if (t >= 6.5 && t < 9.2) {
+    if (t < 7.3) clip($('cClip'), 'press', t, 6.5); else clip($('cClip'), 'keran', t, 7.3);
+    const pu = io(lin(t, 8.85, 9.18));
+    $('cClip').style.transform = `translateY(${-pu * 1920}px) scale(${logLerp(1.08, 1.0, out(lin(t, t < 7.3 ? 6.5 : 7.3, t < 7.3 ? 7.3 : 9)))})`;
+  }
+  // ---------- D « Précieuse » 8.85–11.15
+  vis($('sD'), t >= 8.85 && t < 11.2);
+  if (t >= 8.85 && t < 11.2) {
+    clip($('dClip'), 'precieuse', t, 8.9);
+    const pin = io(lin(t, 8.85, 9.18)), pu = io(lin(t, 10.85, 11.18));
+    $('dClip').style.transform = `translateY(${(1 - pin) * 1920 - pu * 1920}px) scale(${logLerp(1.1, 1.0, out(lin(t, 8.9, 11)))})`;
+  }
+  // ---------- étiquette d'étape 4.6–11
+  vis($('lab'), t >= 4.6 && t < 11.1);
+  if (t >= 4.6 && t < 11.1) {
+    const li = step(t - 4.65, 2.2, .82), lo = inn(lin(t, 10.8, 11.05));
+    $('labBox').style.transform = `translateX(${(1 - li) * -900 - lo * 1100}px)`;
+    const n = step(t - 6.45, 2.6, .8) + step(t - 8.95, 2.6, .8);
+    $('labNum').style.transform = `translateY(${-n * 102}px)`;
+    $('labTxt').style.transform = `translateY(${-n * 130}px)`;
+    const wTxt = [690, 640, 560];
+    const wi = n < .5 ? 0 : n < 1.5 ? 1 : 2;
+    $('labTxtW').style.width = lerp(wTxt[0], wTxt[1], clamp(n)) + (clamp(n - 1) ? lerp(0, wTxt[2] - wTxt[1], clamp(n - 1)) : 0) + 'px';
+  }
+  // ---------- E galerie 10.85–14.2
+  vis($('sE'), t >= 10.85 && t < 14.2);
+  if (t >= 10.85 && t < 14.2) {
+    const pin = io(lin(t, 10.85, 11.18));
+    $('sE').style.transform = `translateY(${(1 - pin) * 1920}px)`;
+    rise($('e1'), t, 11.15); rise($('e2'), t, 12.1); rise($('e3'), t, 13.1);
+    CARDS.forEach(([n, r, t0], i) => {
+      const el = $('card' + i);
+      const s = i === 0 ? step(t - 11.05, 2.0, .8) : step(t - (t0 - .22), 2.3, .78);
+      let back = 0; for (let j = i + 1; j < CARDS.length; j++) back += step(t - (CARDS[j][2] - .1), 2.3, .85);
+      const x = (1 - s) * 1250 - back * 36, rot = lerp(16, r, s) - back * 2;
+      const drift = (t - 11) * 6;
+      el.style.transform = `translate(${x}px,${-drift}px) rotate(${rot}deg) scale(${1 - back * .06})`;
+      el.querySelector('.shade').style.opacity = back * .28;
+    });
+  }
+  // ---------- F offre 14–19.6
+  vis($('sF'), t >= 14.0 && t < 19.6);
+  if (t >= 13.95 && t < 19.6) {
+    $('fCam').style.transform = `scale(${logLerp(1.0, 1.035, lin(t, 14, 19.6))})`;
+    const tg = step(t - 14.15, 2.4, .8); $('fTag').style.transform = `scale(${tg})`;
+    const c = step(t - 14.05, 1.9, .78);
+    $('fCard').style.transform = `translateY(${(1 - c) * 260}px) rotate(${lerp(-9, -3, c) + Math.sin(t * .9) * .6}deg) scale(${lerp(.85, 1, c)})`;
+    $('fCard').style.opacity = clamp(c * 3);
+    // prix : chiffres qui montent un par un, puis le 5 roule en 0 sur le temps 16.75 (ressort sur le temps)
+    ['d0', 'dRoll', 'd2', 'd3'].forEach((id, i) => {
+      const k = step(t - (14.3 + i * .06), 2.4, .82);
+      const roll = id === 'dRoll' ? step(t - 16.72, 2.6, .78) : 0;
+      $(id).style.transform = `translateY(${(1 - k) * 110 - roll * 100}%)`;
+    });
+    const pk = step(t - 16.72, 3, .6) - step(t - 16.85, 3, .6); // petit punch d'échelle sur le changement
+    $('fPrice').style.transform = `scale(${1 + pk * .06})`;
+    $('fFcfa').style.transform = `translateY(${(1 - step(t - 14.55, 2.4, .82)) * 110}%)`;
+    const sub = step(t - 14.75, 2.4, .82), sw = step(t - 16.82, 2.6, .8);
+    $('fSub').style.transform = `translateY(${(1 - sub) * 110 - sw * 110}px)`;
+    rise($('f3'), t, 17.35);
+  }
+  // ---------- G contact 19.5–32
+  vis($('sG'), t >= 19.5);
+  if (t >= 19.45) {
+    $('gCam').style.transform = `scale(${logLerp(1.0, 1.045, out(lin(t, 19.5, 32)))}) translateY(${-lin(t, 19.5, 32) * 14}px)`;
+    // révélation du logo : « œil qui s'ouvre »
+    const lg = o5(lin(t, 19.7, 20.25));
+    $('gLogo').style.transform = `scaleY(${lerp(.014, 1, lg)})`; $('gLogo').style.opacity = clamp(lin(t, 19.65, 19.75));
+    rise($('g1'), t, 20.15);
+    [['gI1', 20.45], ['gI2', 20.55]].forEach(([id, t0]) => { const k = step(t - t0, 2.6, .75); $(id).style.transform = `scale(${k})`; });
+    $('gNum').querySelectorAll('.m>span').forEach((s, i) => { const k = step(t - (20.7 + i * .045), 2.6, .82); s.style.transform = `translateY(${(1 - k) * 110}%)`; });
+    rise($('g2'), t, 21.25);
+    $('gLine').style.transform = `scaleX(${o5(lin(t, 21.5, 22.1))})`;
+    const pk = step(t - 21.7, 2.6, .75); $('gPin').style.transform = `translateY(${(1 - pk) * -60}px)`; $('gPin').style.opacity = clamp(pk * 2);
+    rise($('g3t'), t, 21.75); rise($('g4'), t, 22.0);
+    rise($('g5'), t, 22.9, { dur: 1.0, st: .12 });
+    const rp = step(t - 24.5, 2.2, .8); $('gRap').style.transform = `translateY(${(1 - rp) * 80}px) scale(${lerp(.9, 1, rp)})`; $('gRap').style.opacity = clamp(rp * 2);
+    $('g5').style.transform = `rotate(${-3 + Math.sin((t - 23) * .6) * .5}deg)`;
+  }
+  // ---------- vagues
+  ['w1', 'w2', 'w3'].forEach(id => $(id).style.visibility = 'hidden');
+  if (t > 1.5 && t < 2.6) wipe(t, 2.0);
+  if (t > 13.5 && t < 14.6) wipe(t, 14.0);
+  if (t > 19.0 && t < 20.1) wipe(t, 19.5);
+  await Promise.all(pending);
+  $('hud').textContent = t.toFixed(2) + ' s';
+};
+
+ready.then(async () => { await window.seek(0); window.ready = true; });
+
+// prévisualisation : Espace lecture/pause, ←/→ image, R rejouer
+let playing = false, cur = 0, last = 0;
+function loop(ts) { if (!playing) return; cur += (ts - last) / 1000; last = ts; if (cur >= T) cur = 0; window.seek(cur); requestAnimationFrame(loop); }
+addEventListener('keydown', e => {
+  if (e.code === 'Space') { playing = !playing; last = performance.now(); if (playing) requestAnimationFrame(loop); }
+  if (e.code === 'ArrowRight') { cur = Math.min(T, cur + 1 / FPS); window.seek(cur); }
+  if (e.code === 'ArrowLeft') { cur = Math.max(0, cur - 1 / FPS); window.seek(cur); }
+  if (e.code === 'KeyR') { cur = 0; window.seek(0); }
+});
+</script>
+</body>
+</html>
