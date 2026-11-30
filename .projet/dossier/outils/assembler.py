@@ -28,6 +28,13 @@ CHEMINS = [
  (r"`?(\.equipe/securite/)?menaces\.md`?", "le modèle de menaces (annexe A)"),
  (r"`?(\.equipe/securite/)?dispositif\.md`?", "le dispositif de sécurité (partie 4)"),
  (r"`decisions/(D0\d)-[a-z0-9-]+\.md`", r"fiche \1 (annexe B)"),
+ (r"`?\.equipe/design/parcours\.md`?", "les parcours utilisateurs (partie 2)"),
+ (r"`?\.equipe/design/fiche-urgence\.md`?", "la fiche d'urgence (partie 2)"),
+ (r"`?\.equipe/design/maquette-[a-z-]+\.html`?", "les maquettes (partie 2)"),
+ (r"`?\.equipe/decisions/?`?", "les fiches de décision (annexe B)"),
+ (r"`?\.projet/indicateurs\.md`?", "les indicateurs (partie 6)"),
+ (r"`?\.claude/prds/[a-z0-9.-]*`?", "le PRD"),
+ (r"`?ecc-edition/[a-z0-9-]+\.md`?", "la présente partie"),
 ]
 def nettoyer(t):
     # retire la ligne d'attribution interne (« Rédigé par ... », « Auteur : ... »)
@@ -35,7 +42,7 @@ def nettoyer(t):
     for a, b in CHEMINS: t = re.sub(a, b, t)
     for a, b in NOMS: t = re.sub(a, b, t)
     t = re.sub(r"\btâche T0\d\b,? ?", "", t)
-    t = t.replace("de le modèle", "du modèle").replace("la cheffe de projet (cheffe de projet)", "la cheffe de projet")
+    t = t.replace("de le modèle", "du modèle").replace("à le modèle", "au modèle").replace("dans `.projet/`", "dans le dossier de projet").replace("la cheffe de projet (cheffe de projet)", "la cheffe de projet")
     return t
 
 def decaler(t, n=1):
@@ -115,6 +122,18 @@ for f in ['.projet/budget.md', '.projet/risques.md', '.projet/indicateurs.md']:
 doc.append(p6)
 
 doc.append(lire('.projet/dossier/70-decisions.md'))
+
+# Partie 8 : revue indépendante ECC
+p8 = lire('.projet/dossier/80-ecc-introduction.md')
+titres = {'01-prd.md': "Exigences produit (méthode /plan-prd)", '02-architecture-adr.md': "Revue d'architecture et décisions (agent architect)",
+          '03-revue-clinique.md': "Revue de sécurité clinique (agent healthcare-reviewer)", '04-revue-securite.md': "Revue de sécurité informatique (agent security-reviewer)",
+          '05-plan-realisation.md': "Plan de réalisation du produit minimum (agent planner)"}
+for f, titre in titres.items():
+    e = nettoyer(lire('ecc-edition/' + f))
+    e = re.sub(r"^# [^\n]*\n", "", e, count=1)
+    e = re.sub(r"```mermaid\n.*?```\n", "", e, flags=re.S)
+    p8 += "\n\n## " + titre + "\n\n" + decaler(e, 1)
+doc.append(p8)
 
 # Annexes
 ann = "# Annexe A. Modèle de menaces\n\n" + decaler(nettoyer(re.sub(r"^# [^\n]*\n", "", lire('.equipe/securite/menaces.md'))), 0)

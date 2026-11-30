@@ -111,7 +111,7 @@ para_avant("RÉPUBLIQUE DE CÔTE D'IVOIRE, proposition au Ministère de la Sant�
 para_avant("Carnet Vital CI", 40, VERT, True, espace_avant=150)
 para_avant("Dossier médical d'urgence national relié au numéro CMU, au NNI et à la banque de sang", 17, ORANGE, True)
 para_avant("Dossier de projet : contexte, parcours technique, gestion des données, sécurité, étapes de réalisation, budget et risques", 12, espace_avant=18)
-para_avant("Nom provisoire. Document de proposition, version 1.0 du 30 novembre 2026.", 10, RGBColor(0x52,0x60,0x6D), espace_avant=150)
+para_avant("Nom provisoire. Document de proposition, version 1.1 du 30 novembre 2026, avec la revue indépendante du plugin ECC.", 10, RGBColor(0x52,0x60,0x6D), espace_avant=150)
 para_avant("Présenté par FOR LIFE, Bingerville, Côte d'Ivoire", 12, ENCRE, True)
 # sommaire
 p = para_avant("Sommaire", 20, VERT, True)
