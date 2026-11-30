@@ -1,6 +1,6 @@
 # Registre des risques de « Carnet Vital CI »
 
-Rédigé par Samuel (contrôleur) le 30 novembre 2026, tâche T06. Probabilité (P) et impact (I) notés de 1 (faible) à 3 (fort), score = P × I. Le registre est trié par score, puis, à score égal, par impact. Les responsables sont des rôles de l'équipe du contexte ; ils restent à confirmer par la cheffe de projet.
+Rédigé par Samuel (contrôleur) le 30 novembre 2026, tâche T06, en cohérence avec `.projet/planning.md` et `.projet/charte.md`. Probabilité (P) et impact (I) notés de 1 (faible) à 3 (fort), score = P × I. Le registre est trié par score, puis, à score égal, par impact. Les responsables sont des rôles de l'équipe du contexte ; ils restent à confirmer par la cheffe de projet.
 
 ## Les trois risques principaux
 
@@ -32,7 +32,8 @@ Le troisième concerne la sécurité des données : des comptes de soignants vol
 | R16 | Budget et délais | Dépassement du budget ou du calendrier | Prix d'hébergement et d'intégration inconnus, délais administratifs | 2 | 2 | 4 | Imprévus de 10 %, devis en phase 1, suivi mensuel des écarts | Arbitrage de périmètre en comité de pilotage | Samuel avec Houphouet (planificateur) | Ouvert |
 | R17 | Acceptabilité | Défiance des patients ou des associations sur la confidentialité | Crainte d'un fichage, usage hors soins (assurance, employeur) | 2 | 2 | 4 | Information claire, droits d'accès et de consultation de l'historique des accès, finalité limitée aux soins | Médiation, publication des statistiques de contrôle | Bérénice | Ouvert |
 | R18 | Ressources humaines | Départ de personnes clés ou difficulté à recruter des profils sécurité et FHIR | Profils rares, grilles salariales très dispersées [5] | 2 | 2 | 4 | Binômes, documentation, formation interne | Recours temporaire à un consultant | Bérénice | Ouvert |
-| R19 | Matériel | Perte ou vol de terminaux contenant des données | Usage mobile sur le terrain | 3 | 1 | 3 | Chiffrement, gestion de flotte (effacement à distance), cache local limité à la fiche minimale | Effacement à distance, remplacement, déclaration | DevOps | Ouvert |
+| R19 | Exploitation | Le support 24 h sur 24 ne répond pas la nuit ou le week-end au moment d'un bris de glace ou d'une panne | 3 ETP prévus au pilote en astreinte tournante (planning), alors qu'une présence permanente demande au moins 5 ETP (budget) | 2 | 2 | 4 | Astreinte formalisée avec délai de réponse, numéro unique, procédures écrites de repli, mesure du délai de réponse dès le pilote | Passer à 5 ETP en présence permanente (6 000 000 à 12 000 000 FCFA de plus sur le pilote, voir budget) | Chef de projet avec l'exploitant | Ouvert |
+| R20 | Matériel | Perte ou vol de terminaux contenant des données | Usage mobile sur le terrain | 3 | 1 | 3 | Chiffrement, gestion de flotte (effacement à distance), cache local limité à la fiche minimale | Effacement à distance, remplacement, déclaration | DevOps | Ouvert |
 
 ## Sources
 
