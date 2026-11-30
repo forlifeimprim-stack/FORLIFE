@@ -4,7 +4,7 @@ Rédigé par Caporal (sécurité) le 30 novembre 2026, tâche T03. Version 0.1, 
 
 Ce document part des hypothèses du contexte (`.projet/contexte.md`), car `.equipe/architecture.md` n'existait pas au moment de la rédaction. Il devra être repris dès que l'architecture de Zana sera disponible : chaque composant nouveau ou chaque flux non prévu ici ajoute des frontières de confiance et des scénarios. Aucun test n'a été mené, aucun système n'existant encore. Le dispositif décrit réduit les risques, il ne les supprime pas.
 
-Hypothèse A1. Composants retenus pour l'analyse : application web des structures de santé, application mobile Android des secouristes, portail patient (web et mobile), passerelle d'API, service d'identité de type Keycloak, base PostgreSQL, serveur FHIR, service de journalisation, et interconnexions avec la CNAM, l'ONECI, le CNTS, les laboratoires et les pharmacies.
+Hypothèse A1. Composants retenus pour l'analyse : application web des structures de santé, application mobile Android des secouristes, portail patient (web et mobile), passerelle d'API, service d'identité de type Keycloak, base PostgreSQL, serveur FHIR, service de journalisation, et interconnexions avec le dossier patient informatisé (DPI) de la DISD, la CNAM, l'ONECI, le CNTS, les laboratoires et les pharmacies. Selon la charte (`.projet/charte.md`), la plateforme est une couche nationale raccordée au DPI déjà déployé dans environ 258 établissements, et le numéro CMU est l'identifiant de santé principal, le NNI une clé secondaire.
 
 Hypothèse A2. « La Vigie » désigne dans ce document la fonction de détection de la plateforme : collecte des journaux d'accès et des journaux techniques dans un outil de corrélation (de type SIEM), règles de détection, alertes vers une cellule de surveillance humaine. Son outillage exact relève de l'architecture.
 
@@ -25,7 +25,7 @@ L'analyse suit la logique STRIDE (usurpation, altération, répudiation, divulga
 | Fiche d'urgence (groupe sanguin, allergies, traitements en cours, maladies chroniques, consignes « à faire / à éviter ») | Utilisée pour décider en quelques secondes | Intégrité et disponibilité |
 | Dossier médical complet (consultations, comptes rendus, analyses, ordonnances, imagerie) | Secret médical | Confidentialité et intégrité |
 | Données ultra sensibles (statut VIH, santé mentale, IVG, addictions, violences subies, génétique, santé sexuelle) | Risque de discrimination et de violence | Confidentialité |
-| Identifiants nationaux (NNI, numéro CMU) et table de correspondance patient | Clé de rapprochement de toutes les données | Confidentialité et intégrité |
+| Identifiants nationaux (numéro CMU, identifiant de santé principal ; NNI, clé secondaire) et table de correspondance patient | Clé de rapprochement de toutes les données | Confidentialité et intégrité |
 | Comptes et habilitations des professionnels | Porte d'entrée de tous les accès | Intégrité |
 | Secrets techniques (clés de chiffrement, certificats, jetons des comptes de service CNAM, ONECI, CNTS) | Leur fuite ouvre tout le reste | Confidentialité |
 | Journal d'accès | Preuve en cas de litige, base du droit du patient à savoir qui a consulté | Intégrité et non répudiation |
@@ -50,7 +50,7 @@ L'analyse suit la logique STRIDE (usurpation, altération, répudiation, divulga
 | Agent administratif d'accueil | Identité, couverture CMU, tickets et paiements, sans données cliniques | Curiosité sur l'identité ou la présence d'une personne dans un service |
 | Administrateur technique | Exploitation, sans accès en clair aux données cliniques | Extraction directe en base, effacement de traces |
 | Auditeur (interne, ARTCI, inspection) | Lecture des journaux et des preuves de conformité | Fuite des journaux, qui révèlent eux aussi des données de santé |
-| Systèmes tiers (CNAM, ONECI, CNTS, laboratoires, pharmacies, logiciels hospitaliers, DHIS2) | Flux définis par convention | Données entrantes fausses ou malveillantes, compromission qui se propage |
+| Systèmes tiers (DPI de la DISD, CNAM, ONECI, CNTS, laboratoires, pharmacies, logiciels hospitaliers, DHIS2) | Flux définis par convention | Données entrantes fausses ou malveillantes, compromission qui se propage |
 | Attaquant externe (crime organisé, rançongiciel, militant, État étranger) | Aucun | Intrusion, rançon, extraction, sabotage |
 | Initié malveillant (agent soudoyé, prestataire, développeur) | Ses droits normaux | Abus de droits, porte dérobée, revente |
 
@@ -64,7 +64,7 @@ Chaque frontière impose : authentification de l'appelant, contrôle d'autorisat
 | F2 | Terminal mobile du secouriste vers la plateforme (y compris mode hors ligne, QR code, SMS ou USSD s'ils sont retenus) | Vol du terminal, rejeu, interception sur canaux non chiffrés (SMS et USSD ne sont pas chiffrés de bout en bout) |
 | F3 | Passerelle vers les services internes (identité, FHIR, logique métier) | Contournement de la passerelle, élévation de privilège |
 | F4 | Services internes vers la base PostgreSQL, le serveur FHIR et le service de clés | Injection, accès direct d'un administrateur, vol de clés |
-| F5 | Plateforme vers les systèmes de l'État (CNAM, ONECI, CNTS) | Compte de service trop puissant, données entrantes non fiables, propagation d'une compromission |
+| F5 | Plateforme vers les systèmes de l'État (DPI de la DISD et ses établissements raccordés, CNAM, ONECI, CNTS) | Compte de service trop puissant, données entrantes non fiables, propagation d'une compromission |
 | F6 | Plateforme vers les partenaires privés ou parapublics (laboratoires, pharmacies, cliniques, éditeurs de logiciels hospitaliers) | Fuite chez le partenaire, faux résultats, jeton partagé |
 | F7 | Environnement de production vers la journalisation et les sauvegardes | Effacement ou chiffrement des traces et des sauvegardes |
 | F8 | Chaîne de développement (dépôt de code, dépendances, construction, déploiement) vers la production | Code malveillant, dépendance piégée |
@@ -130,7 +130,7 @@ Détection Vigie : mêmes règles que S04 ; alerte sur des requêtes par critèr
 Parade : chaque partenaire a ses propres comptes nominatifs pour ses agents et un compte de service distinct par système, avec privilège minimal ; le partenaire ne reçoit que ce qui sert sa mission (la pharmacie voit l'ordonnance et les allergies médicamenteuses, pas le dossier) ; convention de sécurité, audit avant raccordement, droit d'audit ; jetons à courte durée liés à un certificat client ; possibilité de couper un partenaire seul.
 Détection Vigie : alerte si un compte de service partenaire appelle des ressources hors de son périmètre ; alerte sur un volume d'appels inhabituel pour ce partenaire ; alerte sur une utilisation du même compte nominatif depuis plusieurs postes en même temps.
 
-**S14. Compromission d'un système de l'État interconnecté (CNAM, ONECI, CNTS).** Un attaquant qui a pris pied dans un système source envoie des données fausses ou tente de remonter vers la plateforme, ou l'inverse.
+**S14. Compromission d'un système de l'État interconnecté (DPI de la DISD ou l'un de ses établissements, CNAM, ONECI, CNTS).** Un attaquant qui a pris pied dans un système source envoie des données fausses ou tente de remonter vers la plateforme, ou l'inverse.
 Parade : exigences d'interconnexion de la section 6 (compte de service à privilège minimal, lecture seule par défaut, aucune donnée d'identification du système source en clair, données entrantes non fiables, cloisonnement, journal non modifiable, coupure possible) ; zone d'échange dédiée ; schémas stricts à l'entrée.
 Détection Vigie : alerte sur toute donnée entrante rejetée par la validation au delà d'un seuil ; alerte sur un changement brutal du volume ou du format d'un flux ; alerte sur une tentative d'écriture depuis un flux prévu en lecture seule.
 
@@ -170,7 +170,7 @@ Détection Vigie : pas de règle d'alerte ; la Vigie fournit l'extraction proban
 
 ## 6. Exigences pour chaque interconnexion avec un système de l'État
 
-Ces exigences s'appliquent à la CNAM, à l'ONECI, au CNTS, au DHIS2 national et à tout autre système public. Elles sont reprises dans `dispositif.md` et doivent figurer dans chaque convention d'interconnexion.
+Ces exigences s'appliquent au DPI de la DISD, à la CNAM, à l'ONECI, au CNTS, au DHIS2 national et à tout autre système public. Elles sont reprises dans `dispositif.md` et doivent figurer dans chaque convention d'interconnexion.
 
 1. Compte de service dédié à ce seul flux, à privilège minimal, distinct par environnement (test, production).
 2. Lecture seule par défaut. Une écriture dans le système source ou dans la plateforme n'est ouverte que si un cas d'usage écrit la justifie, et sur un périmètre fermé.
