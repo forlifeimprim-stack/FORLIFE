@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Spot Noël 2026 v2</title>
+<link rel="stylesheet" href="brand/fonts/local.css">
+<style>
+:root{--rouge:#C0152F;--rougeF:#7A0B1C;--vert:#14532D;--vertF:#0A3320;--or:#E8B94A;--neige:#FFF8EE;--orange:#E2742A}
+html,body{margin:0;background:#111}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--rougeF);font-family:'Poppins',sans-serif;color:var(--neige)}
+.layer{position:absolute;inset:0;visibility:hidden;overflow:hidden}
+.abs{position:absolute}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.m{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .04em}
+.m>span{display:inline-block}
+.center{left:0;right:0;text-align:center}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+.pill{border-radius:999px}
+.flake{position:absolute;left:0;top:0;border-radius:50%;background:#fff}
+#hud{position:fixed;left:8px;top:8px;color:#fff;font:14px monospace;z-index:99}
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- H : accroche, rouge -->
+  <div class="layer" id="sH" style="z-index:1;background:#6A0918">
+    <img id="hClip" class="full" style="transform-origin:50% 28%">
+    <div class="abs" style="left:0;right:0;top:820px;bottom:0;background:linear-gradient(rgba(106,9,24,0),rgba(122,11,28,.9) 28%,rgba(106,9,24,.97))"></div>
+    <div id="hCam" class="abs" style="inset:0">
+      <img id="hLogo" class="abs" src="brand/logo_dark.png" style="left:380px;top:1660px;width:320px">
+      <div class="abs center" id="h1" style="top:1000px;font-size:96px;font-weight:800;line-height:1.15" data-split>Offrez la magie</div>
+      <div class="abs center script" id="h2" style="top:1105px;font-size:250px;line-height:1.25;color:var(--or)" data-split>de Noël</div>
+      <div class="abs center" id="h3" style="top:1440px;font-size:72px;font-weight:700;line-height:1.2" data-split>à vos enfants</div>
+      <div class="abs pill" id="hBar" style="left:440px;top:1580px;width:200px;height:14px;background:var(--or)"></div>
+    </div>
+  </div>
+
+  <!-- A : pelage plein cadre -->
+  <div class="layer" id="sA" style="z-index:2">
+    <img id="aClip" class="full">
+    <div class="abs" style="left:0;right:0;top:880px;bottom:0;background:linear-gradient(rgba(10,51,32,0),rgba(10,51,32,.93) 50%)"></div>
+    <div class="abs center" style="top:1250px"><span id="aTag" class="pill" style="display:inline-block;background:var(--rouge);color:var(--neige);font-weight:800;font-size:40px;letter-spacing:.12em;padding:10px 34px">NOËL 2026</span></div>
+    <div class="abs center" id="a1" style="top:1330px;font-size:118px;font-weight:800;line-height:1.1" data-split>T-shirts</div>
+    <div class="abs center" id="a2" style="top:1460px;font-size:104px;font-weight:800;line-height:1.1;color:var(--or)" data-split>personnalisés</div>
+  </div>
+
+  <!-- B/C/D : étapes -->
+  <div class="layer" id="sB" style="z-index:3;background:var(--vertF)">
+    <div id="bCard" class="abs" style="overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);border:0 solid var(--or)">
+      <img id="bClip" class="abs" style="width:100%;height:100%;object-fit:cover">
+    </div>
+  </div>
+  <div class="layer" id="sC" style="z-index:4"><img id="cClip" class="full"></div>
+  <div class="layer" id="sD" style="z-index:5"><img id="dClip" class="full"></div>
+  <div class="layer" id="lab" style="z-index:9">
+    <div id="labBox" class="abs pill" style="left:70px;top:1420px;height:130px;background:rgba(10,51,32,.92);display:flex;align-items:center;padding:0 46px 0 14px;box-shadow:0 14px 40px rgba(0,0,0,.35)">
+      <div class="pill" style="width:102px;height:102px;background:var(--or);color:var(--vertF);overflow:hidden;position:relative">
+        <div id="labNum" style="position:absolute;left:0;top:0;width:102px;font-size:62px;font-weight:900;text-align:center;line-height:102px"><div>1</div><div>2</div><div>3</div></div>
+      </div>
+      <div style="position:relative;height:130px;overflow:hidden;margin-left:30px" id="labTxtW">
+        <div id="labTxt" style="font-size:58px;font-weight:800;line-height:130px;white-space:nowrap">
+          <div>On crée votre visuel</div><div>On presse à chaud</div><div>Prêt pour Noël&#8239;!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- E : galerie, vert -->
+  <div class="layer" id="sE" style="z-index:6;background:radial-gradient(110% 70% at 50% 55%,#1C6B3B 0%,#0F4428 55%,#0A3320 100%)">
+    <div class="abs" id="e1" style="left:90px;top:150px;font-size:100px;font-weight:800;line-height:1.15" data-split>Son <span style="color:var(--or)">prénom.</span></div>
+    <div class="abs" id="e2" style="left:90px;top:270px;font-size:100px;font-weight:800;line-height:1.15" data-split>Son <span style="color:var(--or)">style.</span></div>
+    <div class="abs" id="e3" style="left:90px;top:390px;font-size:100px;font-weight:800;line-height:1.15" data-split>Son <span style="color:var(--or)">Noël.</span></div>
+    <div id="eCards"></div>
+  </div>
+  <!-- E2 : renne en vidéo -->
+  <div class="layer" id="sR" style="z-index:7"><img id="rClip" class="full">
+    <div class="abs" style="left:0;right:0;top:0;height:520px;background:linear-gradient(rgba(10,51,32,.85),rgba(10,51,32,0))"></div>
+    <div class="abs center" id="r1" style="top:150px;font-size:84px;font-weight:800;line-height:1.15" data-split>Blanc ou <span style="color:var(--or)">rouge</span></div>
+    <div class="abs center" id="r2" style="top:255px;font-size:64px;font-weight:700;line-height:1.2" data-split>à vous de choisir</div>
+  </div>
+
+  <!-- F : offre, rouge -->
+  <div class="layer" id="sF" style="z-index:8;background:radial-gradient(110% 70% at 50% 40%,#D11E38 0%,#A3102A 50%,#6A0918 100%)">
+    <div id="fCam" class="abs" style="inset:0">
+      <div class="abs center" style="top:150px"><span id="fTag" class="pill" style="display:inline-block;background:var(--vert);color:var(--neige);font-weight:800;font-size:40px;letter-spacing:.12em;padding:12px 38px;border:3px solid var(--or)">OFFRE SPÉCIALE NOËL</span></div>
+      <div id="fCard" class="abs" style="left:230px;top:270px;width:620px;height:720px;border-radius:40px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.4);border:8px solid var(--neige)">
+        <img src="assets/photos/sapins1.jpg" class="abs" id="fImg1" style="width:100%;height:100%;object-fit:cover;object-position:50% 45%">
+        <img src="assets/photos/shelumielle2.jpg" class="abs" id="fImg2" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%">
+      </div>
+      <div class="abs center" id="fPrice" style="top:1040px;white-space:nowrap">
+        <span style="font-size:230px;font-weight:900;line-height:1;letter-spacing:-.02em">
+          <span class="m" style="padding:0"><span id="d0">2</span></span><span style="display:inline-block;width:.22em"></span><span class="m" style="padding:0;position:relative"><span id="dRoll" style="display:inline-block"><span style="display:block">5</span><span style="display:block;position:absolute;top:100%">0</span></span></span><span class="m" style="padding:0"><span id="d2">0</span></span><span class="m" style="padding:0"><span id="d3">0</span></span>
+        </span>
+        <span class="m" style="margin-left:18px"><span id="fFcfa" style="font-size:88px;font-weight:800;color:var(--or)">FCFA</span></span>
+      </div>
+      <div class="abs center" style="top:1300px;height:110px;overflow:hidden">
+        <div id="fSub" style="font-size:74px;font-weight:700;line-height:110px"><div>le t-shirt</div><div style="color:var(--or)">dès 10 t-shirts</div></div>
+      </div>
+      <div class="abs center" id="f3" style="top:1440px;font-size:56px;font-weight:700;line-height:1.2" data-split>Famille, classe, amis : groupez&#8239;!</div>
+    </div>
+  </div>
+
+  <!-- G : contact, vert -->
+  <div class="layer" id="sG" style="z-index:10;background:radial-gradient(110% 65% at 50% 40%,#1C6B3B 0%,#0F4428 55%,#082A1A 100%)">
+    <div id="gCam" class="abs" style="inset:0">
+      <img id="gLogo" class="abs" src="brand/logo_dark.png" style="left:150px;top:190px;width:780px">
+      <div class="abs center" id="g1" style="top:560px;font-size:62px;font-weight:700;line-height:1.2" data-split>Commandez dès maintenant</div>
+      <div class="abs center" style="top:690px;display:flex;justify-content:center;gap:36px">
+        <div id="gI1" class="pill" style="width:124px;height:124px;background:var(--rouge);display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="70" height="70"><path id="waPath" fill="#FFF8EE"/></svg></div>
+        <div id="gI2" class="pill" style="width:124px;height:124px;background:var(--rouge);display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="62" height="62"><path fill="#FFF8EE" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></div>
+      </div>
+      <div class="abs center" id="gNum" style="top:850px;font-size:112px;font-weight:800;color:var(--or);line-height:1.2;white-space:nowrap"></div>
+      <div class="abs center" id="g2" style="top:1000px;font-size:46px;font-weight:500;line-height:1.2;color:rgba(255,248,238,.85)" data-split>Appel ou WhatsApp</div>
+      <div class="abs pill" id="gLine" style="left:390px;top:1110px;width:300px;height:10px;background:rgba(232,185,74,.45)"></div>
+      <div class="abs center" style="top:1165px;font-size:66px;font-weight:800;line-height:1.2"><span id="gPin" style="display:inline-block;vertical-align:-6px;margin-right:14px"><svg viewBox="0 0 24 24" width="58" height="58"><path fill="#E8B94A" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z"/></svg></span><span data-split id="g3t">Bingerville</span></div>
+      <div class="abs center" id="g4" style="top:1260px;font-size:48px;font-weight:500;line-height:1.2" data-split>près de Morning Glory School</div>
+      <div class="abs center script" id="g5" style="top:1360px;font-size:180px;line-height:1.3;color:var(--or)" data-split>Joyeux Noël&#8239;!</div>
+      <div class="abs center" style="top:1640px"><span id="gRap" class="pill" style="display:inline-block;background:var(--rouge);color:var(--neige);font-weight:700;font-size:37px;padding:12px 34px;border:3px solid var(--or)">2 500 FCFA <span style="color:var(--or)">·</span> 2 000 FCFA dès 10 t-shirts</span></div>
+    </div>
+  </div>
+
+  <!-- neige (graine fixe) -->
+  <div id="snow" class="abs" style="inset:0;z-index:15;pointer-events:none"></div>
+
+  <!-- vagues : rouge, vert, or -->
+  <div id="wipes" class="abs" style="inset:0;z-index:20;pointer-events:none">
+    <div id="w1" class="abs pill" style="width:3600px;height:520px;background:var(--or);left:-1260px;top:700px;visibility:hidden"></div>
+    <div id="w2" class="abs pill" style="width:3800px;height:2900px;background:var(--rouge);left:-1360px;top:-490px;visibility:hidden"></div>
+    <div id="w3" class="abs pill" style="width:3600px;height:620px;background:var(--vert);left:-1260px;top:650px;visibility:hidden"></div>
+  </div>
+</div>
+<div id="hud"></div>
+<script>
+// ---- timeline (calée sur la voix off et la musique) ----
+const S = window.TL || { hit: 3.0, B: 3.0, C: 7.5, K1: 9.0, K2: 9.5, D: 12.0, P: 13.0, E: 14.5, R: 17.5, F: 19.0, roll: 21.5, G: 24.0, num: 25.4, addr: 30.15, noel: 33.25, rap: 34.5, END: 38.0 };
+const T = S.END, FPS = 30;
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lin = (t, a, b) => clamp((t - a) / (b - a));
+const io = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = x => 1 - Math.pow(1 - clamp(x), 3);
+const o5 = x => 1 - Math.pow(1 - clamp(x), 5);
+const inn = x => Math.pow(clamp(x), 3);
+function step(tau, f = 2, z = .8) {
+  if (tau <= 0) return 0;
+  const w = 2 * Math.PI * f, wd = w * Math.sqrt(1 - z * z);
+  return 1 - Math.exp(-z * w * tau) * (Math.cos(wd * tau) + z * w / wd * Math.sin(wd * tau));
+}
+const lerp = (a, b, k) => a + (b - a) * k;
+const logLerp = (a, b, k) => Math.exp(lerp(Math.log(a), Math.log(b), k));
+const vis = (el, on) => { el.style.visibility = on ? 'visible' : 'hidden'; };
+function mulberry32(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+document.querySelectorAll('[data-split]').forEach(el => {
+  const walk = node => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(p => {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+          const m = document.createElement('span'); m.className = 'm';
+          const i = document.createElement('span'); i.textContent = p; m.appendChild(i); frag.appendChild(m);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1 && !n.classList.contains('m')) walk(n);
+    });
+  };
+  walk(el);
+});
+function rise(el, t, t0, { dur = .7, st = .055 } = {}) {
+  el.querySelectorAll('.m>span').forEach((s, i) => {
+    const k = o5(lin(t, t0 + i * st, t0 + i * st + dur));
+    s.style.transform = `translateY(${(1 - k) * 110}%) rotate(${(1 - k) * 6}deg)`;
+  });
+}
+
+const NUM = '07 79 59 05 62';
+$('gNum').innerHTML = [...NUM].map(c => c === ' ' ? '<span style="display:inline-block;width:.26em"></span>' : `<span class="m" style="padding:0"><span>${c}</span></span>`).join('');
+const waP = fetch('brand/whatsapp.path').then(r => r.text()).then(d => $('waPath').setAttribute('d', d.trim()));
+
+// neige
+const rnd = mulberry32(2026), FL = [];
+for (let i = 0; i < 70; i++) {
+  const d = document.createElement('div'); d.className = 'flake';
+  const z = rnd(), s = 5 + z * 13;
+  d.style.width = d.style.height = s + 'px'; d.style.opacity = (.35 + z * .55).toFixed(2);
+  if (z < .3) d.style.filter = 'blur(2px)';
+  $('snow').appendChild(d);
+  FL.push({ d, x: rnd() * 1080, y: rnd() * 1920, v: 50 + z * 110, a: 10 + rnd() * 30, f: .3 + rnd() * .5, p: rnd() * 6.28 });
+}
+
+// galerie : 4 photos
+const CARDS = [['shelumielle1', -5, '50% 55%'], ['kendra', 4, '50% 50%'], ['sapins2', -2, '50% 40%'], ['renne', 3, '50% 45%']];
+const CT = [S.E + .1, S.E + 1.04, S.E + 1.95, S.E + 2.55];
+CARDS.forEach(([n, r, pos], i) => {
+  const d = document.createElement('div'); d.className = 'abs'; d.id = 'card' + i;
+  d.style.cssText = `left:150px;top:600px;width:780px;height:1040px;border-radius:36px;overflow:hidden;background:#fff;border:8px solid #FFF8EE;box-shadow:0 30px 80px rgba(0,0,0,.5);z-index:${i + 1}`;
+  d.innerHTML = `<img src="assets/photos/${n}.jpg" style="width:100%;height:100%;object-fit:cover;object-position:${pos}"><div class="shade" style="position:absolute;inset:0;background:#000;opacity:0"></div>`;
+  $('eCards').appendChild(d);
+});
+
+const CLIPS = { peel: 82, design: 69, press: 26, keran: 66, precieuse: 69, renne: 120, screenwide: 96, screen: 144, place: 50, peel2: 80, keran2: 42 };
+const pending = [];
+function clip(img, name, t, t0, rate = 1) {
+  const i = clamp(Math.floor((t - t0) * FPS * rate + 1e-6), 0, CLIPS[name] - 1);
+  const src = `assets/clips/${name}/${String(i).padStart(3, '0')}.jpg`;
+  if (img.dataset.src !== src) { img.dataset.src = src; img.src = src; pending.push(img.decode().catch(() => {})); }
+}
+function wipe(t, tc) {
+  [[$('w1'), -0.07], [$('w2'), 0], [$('w3'), 0.07]].forEach(([el, off]) => {
+    const k = lin(t, tc + off - .38, tc + off + .38);
+    if (k > 0 && k < 1) { el.style.visibility = 'visible'; el.style.transform = `translate(${lerp(3300, -3300, io(k))}px,0) rotate(-22deg)`; }
+  });
+}
+const ready = Promise.all([document.fonts.ready, waP, ...[...document.images].map(i => i.decode().catch(() => {}))]);
+
+window.seek = async (t) => {
+  pending.length = 0;
+  // H
+  vis($('sH'), t < S.hit + .2);
+  if (t < S.hit + .2) {
+    clip($('hClip'), 'screenwide', t, 0);
+    $('hClip').style.transform = `scale(${logLerp(1.0, 1.22, inn(lin(t, 0, S.hit)) * .6 + lin(t, 0, S.hit) * .4)})`;
+    const lk = step(t - .1, 1.6, .85);
+    $('hLogo').style.opacity = clamp(lk * 1.4); $('hLogo').style.transform = `translateY(${(1 - lk) * 40}px)`;
+    rise($('h1'), t, .25); rise($('h2'), t, .62, { dur: .9 }); rise($('h3'), t, 1.05);
+    $('hBar').style.transform = `scaleX(${out(lin(t, 1.3, 1.8))})`;
+  }
+  // A
+  vis($('sA'), t >= S.hit && t < S.B);
+  if (t >= S.hit && t < S.B) {
+    clip($('aClip'), 'peel', t, S.hit - .05);
+    $('aClip').style.transform = `scale(${logLerp(1.16, 1.02, o5(lin(t, S.hit, S.B)))})`;
+    const tk = step(t - (S.hit + .35), 2.4, .8);
+    $('aTag').style.transform = `scale(${tk})`; $('aTag').style.opacity = clamp(tk * 2);
+    rise($('a1'), t, S.hit + .45); rise($('a2'), t, S.hit + .62);
+  }
+  // B
+  vis($('sB'), t >= S.B && t < S.C + .05);
+  if (t >= S.B && t < S.C + .05) {
+    clip($('bClip'), 'screen', t, S.B - .55);
+    Object.assign($('bCard').style, { left: '0px', top: '0px', width: '1080px', height: '1920px', borderRadius: '0px', borderWidth: '0px', boxShadow: 'none' });
+    $('bClip').style.transformOrigin = '50% 30%';
+    $('bClip').style.transform = `scale(${logLerp(1.12, 1.45, out(lin(t, S.B, S.C + .3)))})`;
+  }
+  // C
+  vis($('sC'), t >= S.C && t < S.D + .2);
+  if (t >= S.C && t < S.D + .2) {
+    if (t < S.K1) clip($('cClip'), 'place', t, S.C); else if (t < S.K2) clip($('cClip'), 'press', t, S.K1); else clip($('cClip'), 'peel2', t, S.K2);
+    const pu = io(lin(t, S.D - .15, S.D + .18));
+    $('cClip').style.transform = `translateY(${-pu * 1920}px) scale(${t < S.K1 ? logLerp(1.0, 1.08, out(lin(t, S.C, S.K1))) : t < S.K2 ? logLerp(1.1, 1.0, out(lin(t, S.K1, S.K2))) : logLerp(1.14, 1.0, o5(lin(t, S.K2, S.D)))})`;
+  }
+  // D
+  vis($('sD'), t >= S.D - .15 && t < S.E + .2);
+  if (t >= S.D - .15 && t < S.E + .2) {
+    if (t < S.P) clip($('dClip'), 'keran2', t, S.D - .15); else clip($('dClip'), 'precieuse', t, S.P);
+    const pin = io(lin(t, S.D - .15, S.D + .18)), pu = io(lin(t, S.E - .15, S.E + .18));
+    $('dClip').style.transform = `translateY(${(1 - pin) * 1920 - pu * 1920}px) scale(${t < S.P ? logLerp(1.1, 1.0, out(lin(t, S.D, S.P))) : logLerp(1.08, 1.0, out(lin(t, S.P, S.E)))})`;
+  }
+  // étiquette
+  vis($('lab'), t >= S.B + .1 && t < S.E + .1);
+  if (t >= S.B + .1 && t < S.E + .1) {
+    const li = step(t - (S.B + .15), 2.2, .82), lo = inn(lin(t, S.E - .2, S.E + .05));
+    $('labBox').style.transform = `translateX(${(1 - li) * -900 - lo * 1100}px)`;
+    const n = step(t - (S.C - .05), 2.6, .8) + step(t - (S.D - .05), 2.6, .8);
+    $('labNum').style.transform = `translateY(${-n * 102}px)`;
+    $('labTxt').style.transform = `translateY(${-n * 130}px)`;
+    $('labTxtW').style.width = (n < 1 ? lerp(690, 640, clamp(n)) : lerp(640, 560, clamp(n - 1))) + 'px';
+  }
+  // E
+  vis($('sE'), t >= S.E - .15 && t < S.R + .05);
+  if (t >= S.E - .15 && t < S.R + .05) {
+    $('sE').style.transform = `translateY(${(1 - io(lin(t, S.E - .15, S.E + .18))) * 1920}px)`;
+    rise($('e1'), t, CT[0] + .05); rise($('e2'), t, CT[1]); rise($('e3'), t, CT[2]);
+    CARDS.forEach(([n, r], i) => {
+      const el = $('card' + i);
+      const s = i === 0 ? step(t - (CT[0] - .05), 2.0, .8) : step(t - (CT[i] - .22), 2.3, .78);
+      let back = 0; for (let j = i + 1; j < CARDS.length; j++) back += step(t - (CT[j] - .1), 2.3, .85);
+      el.style.transform = `translate(${(1 - s) * 1250 - back * 30}px,${-(t - S.E) * 6}px) rotate(${lerp(16, r, s) - back * 2}deg) scale(${1 - back * .05})`;
+      el.querySelector('.shade').style.opacity = back * .25;
+    });
+  }
+  // R : la dernière carte (renne) s'ouvre sur la vidéo du renne
+  vis($('sR'), t >= S.R && t < S.F + .05);
+  if (t >= S.R && t < S.F + .05) {
+    clip($('rClip'), 'renne', t, S.R);
+    const e = io(lin(t, S.R, S.R + .35));
+    const L = lerp(150, 0, e), Tp = lerp(600, 0, e), W = lerp(780, 1080, e), H = lerp(1040, 1920, e);
+    Object.assign($('rClip').style, { left: L + 'px', top: Tp + 'px', width: W + 'px', height: H + 'px', borderRadius: lerp(36, 0, e) + 'px' });
+    $('rClip').style.transform = `scale(${logLerp(1.0, 1.06, lin(t, S.R, S.F))})`;
+    rise($('r1'), t, S.R + .3); rise($('r2'), t, S.R + .5);
+  }
+  // F
+  vis($('sF'), t >= S.F && t < S.G);
+  if (t >= S.F && t < S.G) {
+    $('fCam').style.transform = `scale(${logLerp(1.0, 1.035, lin(t, S.F, S.G))})`;
+    $('fTag').style.transform = `scale(${step(t - (S.F + .15), 2.4, .8)})`;
+    const c = step(t - (S.F + .05), 1.9, .78), sw = step(t - (S.roll - .03), 2.2, .85);
+    $('fCard').style.transform = `translateY(${(1 - c) * 260}px) rotate(${lerp(-9, -3, c) + sw * 5 + Math.sin(t * .9) * .6}deg) scale(${lerp(.85, 1, c)})`;
+    $('fCard').style.opacity = clamp(c * 3);
+    $('fImg2').style.clipPath = `inset(0 0 0 ${(1 - io(lin(t, S.roll - .1, S.roll + .35))) * 100}%)`;
+    ['d0', 'dRoll', 'd2', 'd3'].forEach((id, i) => {
+      const k = step(t - (S.F + .3 + i * .06), 2.4, .82);
+      const roll = id === 'dRoll' ? step(t - (S.roll - .03), 2.6, .78) : 0;
+      $(id).style.transform = `translateY(${(1 - k) * 110 - roll * 100}%)`;
+    });
+    const pk = step(t - (S.roll - .03), 3, .6) - step(t - (S.roll + .1), 3, .6);
+    $('fPrice').style.transform = `scale(${1 + pk * .06})`;
+    $('fFcfa').style.transform = `translateY(${(1 - step(t - (S.F + .55), 2.4, .82)) * 110}%)`;
+    $('fSub').style.transform = `translateY(${(1 - step(t - (S.F + .75), 2.4, .82)) * 110 - step(t - (S.roll + .07), 2.6, .8) * 110}px)`;
+    rise($('f3'), t, S.roll + .6);
+  }
+  // G
+  vis($('sG'), t >= S.G);
+  if (t >= S.G) {
+    $('gCam').style.transform = `scale(${logLerp(1.0, 1.045, out(lin(t, S.G, T)))}) translateY(${-lin(t, S.G, T) * 14}px)`;
+    const lg = o5(lin(t, S.G + .2, S.G + .75));
+    $('gLogo').style.transform = `scaleY(${lerp(.014, 1, lg)})`; $('gLogo').style.opacity = clamp(lin(t, S.G + .15, S.G + .25));
+    rise($('g1'), t, S.G + .5);
+    [['gI1', S.num - .25], ['gI2', S.num - .15]].forEach(([id, t0]) => { $(id).style.transform = `scale(${step(t - t0, 2.6, .75)})`; });
+    $('gNum').querySelectorAll('.m>span').forEach((s, i) => { const k = step(t - (S.num + i * .32), 2.6, .82); s.style.transform = `translateY(${(1 - k) * 110}%)`; });
+    rise($('g2'), t, S.num + 2.8);
+    $('gLine').style.transform = `scaleX(${o5(lin(t, S.addr - .3, S.addr + .3))})`;
+    const pk = step(t - S.addr, 2.6, .75); $('gPin').style.transform = `translateY(${(1 - pk) * -60}px)`; $('gPin').style.opacity = clamp(pk * 2);
+    rise($('g3t'), t, S.addr + .05); rise($('g4'), t, S.addr + .5);
+    rise($('g5'), t, S.noel, { dur: 1.0, st: .12 });
+    $('g5').style.transform = `rotate(${-3 + Math.sin((t - S.noel) * .6) * .5}deg)`;
+    const rp = step(t - S.rap, 2.2, .8); $('gRap').style.transform = `translateY(${(1 - rp) * 80}px) scale(${lerp(.9, 1, rp)})`; $('gRap').style.opacity = clamp(rp * 2);
+  }
+  // neige : sur les scènes graphiques seulement
+  const sn = (t >= S.E && t < S.R) || (t >= S.F && t < S.G) || t >= S.G;
+  vis($('snow'), sn);
+  if (sn) FL.forEach(f => {
+    const y = ((f.y + t * f.v) % 2000) - 40, x = f.x + Math.sin(t * f.f + f.p) * f.a;
+    f.d.style.transform = `translate(${x}px,${y}px)`;
+  });
+  ['w1', 'w2', 'w3'].forEach(id => $(id).style.visibility = 'hidden');
+  [S.F, S.G].forEach(tc => { if (t > tc - .5 && t < tc + .6) wipe(t, tc); });
+  await Promise.all(pending);
+  $('hud').textContent = t.toFixed(2) + ' s';
+};
+ready.then(async () => { await window.seek(0); window.ready = true; });
+let playing = false, cur = 0, last = 0;
+function loop(ts) { if (!playing) return; cur += (ts - last) / 1000; last = ts; if (cur >= T) cur = 0; window.seek(cur); requestAnimationFrame(loop); }
+addEventListener('keydown', e => {
+  if (e.code === 'Space') { playing = !playing; last = performance.now(); if (playing) requestAnimationFrame(loop); }
+  if (e.code === 'ArrowRight') { cur = Math.min(T, cur + 1 / FPS); window.seek(cur); }
+  if (e.code === 'ArrowLeft') { cur = Math.max(0, cur - 1 / FPS); window.seek(cur); }
+  if (e.code === 'KeyR') { cur = 0; window.seek(0); }
+});
+</script>
+</body>
+</html>
