@@ -123,7 +123,7 @@ Rôle de chaque service :
 |---|---|---|
 | Fiche d'urgence | Sert la fiche de synthèse (quoi faire, quoi éviter), gère le bris de glace, produit les QR signés | Disponibilité visée plus haute que le reste, doit tenir même si le dossier clinique est en panne |
 | Identité | Index patient maître, identifiant santé interne, liens CMU et NNI, doublons, fusions | Données d'identité séparées des données médicales, accès très restreint |
-| Dossier clinique | Ressources FHIR (allergies, antécédents, traitements, analyses, rencontres, documents) | Volume et charge propres, standard FHIR, montée de version indépendante |
+| Dossier partagé | Synthèse nationale en ressources FHIR (allergies, antécédents, traitements, analyses, résumés de rencontres, documents), alimentée par les DPI et les partenaires ; le dossier de travail complet reste dans le DPI | Volume et charge propres, standard FHIR, montée de version indépendante |
 | Audit | Journal de chaque accès, inaltérable, consultable par le patient et les contrôleurs | Ne doit pas pouvoir être modifié par les équipes qui exploitent les autres services |
 | Interconnexions | Traduction, contrôle, files d'attente, quotas vers les partenaires | Isole la plateforme des pannes et des changements des partenaires |
 | Plateforme modulaire | Référentiels (structures, professionnels), consentements, portail patient, notifications, administration | Un seul déploiement suffit, ces modules changent ensemble |
@@ -142,9 +142,9 @@ Les temps sont des objectifs de conception (hypothèses à valider en pilote), m
 |---|---|---|---|---|
 | 0 | Prise de garde | Authentification Keycloak avec second facteur, jeton de courte durée, clé de déchiffrement des QR de la semaine téléchargée sur l'appareil | une fois par garde | Session locale valable pour la garde, déverrouillage par empreinte ou code |
 | 1 | Déverrouillage de l'application | Biométrie Android ou code local | moins de 1 s | Identique |
-| 2 | Identification | Saisie du numéro CMU ou du NNI, ou scan de la carte, ou scan du QR d'urgence du patient, ou mode « inconnu » | saisie : 5 à 10 s | Scan QR possible, saisie mise en file |
+| 2 | Identification | Saisie du numéro CMU (clé principale) ou, à défaut, du NNI (clé secondaire), ou scan de la carte, ou scan du QR d'urgence du patient, ou mode « inconnu » | saisie : 5 à 10 s | Scan QR possible, saisie mise en file |
 | 3 | Requête | Appel unique `GET /urgence/fiche?identifiant=...` via la passerelle, avec motif d'accès (secours en cours) | réseau : moins de 1 s | Lecture du QR hors ligne ; sinon repli USSD/SMS (à évaluer) |
-| 4 | Résolution d'identité | Le service urgence interroge l'index patient maître (copie locale en lecture), obtient l'identifiant santé interne | moins de 150 ms serveur | Sans objet |
+| 4 | Résolution d'identité | Le service urgence interroge l'index patient maître (copie locale en lecture) : un numéro CMU est résolu directement, un NNI passe par la correspondance NNI et CMU ; il obtient le pseudonyme clinique | moins de 150 ms serveur | Sans objet |
 | 5 | Contrôle d'accès | Rôle du professionnel, contexte de garde, consentement ; si le patient n'a pas donné d'accès, ouverture en bris de glace avec motif obligatoire | moins de 50 ms | Justification saisie localement, envoyée au retour du réseau |
 | 6 | Journalisation | Écriture de l'accès dans le journal d'audit (écriture locale garantie, puis réplication) avant l'envoi de la fiche | moins de 30 ms | Journal local chiffré sur l'appareil, transmis dès que possible |
 | 7 | Lecture de la fiche | Lecture d'une projection déjà calculée (une ligne, quelques kilooctets) | moins de 100 ms serveur | Contenu du QR |
@@ -162,12 +162,12 @@ sequenceDiagram
     participant U as Service urgence
     participant I as Index patient maître
     participant A as Service audit
-    S->>M: Saisit CMU ou NNI, ou scanne la carte ou le QR
+    S->>M: Saisit le numéro CMU ou à défaut le NNI, ou scanne la carte ou le QR
     alt Réseau disponible
         M->>G: Demande de fiche avec jeton et motif
         G->>U: Requête authentifiée
         U->>I: Résolution de l'identifiant
-        I-->>U: Identifiant santé interne
+        I-->>U: Pseudonyme clinique
         U->>U: Contrôle d'accès, consentement ou bris de glace
         U->>A: Trace de l'accès
         A-->>U: Accusé d'écriture
@@ -237,8 +237,8 @@ Quatre bases PostgreSQL séparées, sur des grappes distinctes, avec des comptes
 
 | Base | Contenu | Qui y accède |
 |---|---|---|
-| Identité | Patient (état civil minimal), identifiants CMU, NNI, identifiant santé interne, liens, fusions, contacts d'urgence | Service identité seulement |
-| Clinique | Ressources FHIR, référencées par un pseudonyme et jamais par le nom | Service dossier clinique seulement |
+| Identité | Patient (état civil minimal), numéro CMU (clé principale), NNI (clé secondaire), clé technique interne, liens, fusions, contacts d'urgence | Service identité seulement |
+| Clinique | Synthèse agrégée en ressources FHIR, référencée par un pseudonyme et jamais par le nom | Service dossier partagé seulement |
 | Urgence | Projection de la fiche d'urgence, indexée par pseudonyme ; clés de QR | Service urgence seulement |
 | Audit | Journal des accès, en ajout seul | Service audit en écriture ; lecture par les contrôleurs, le délégué à la protection des données et le patient pour ses propres lignes |
 
@@ -246,9 +246,9 @@ Les documents (comptes rendus, ordonnances numérisées) vont dans le stockage o
 
 ### 4.2 Séparation identité et données médicales
 
-La base clinique ne contient ni nom, ni numéro CMU, ni NNI. Chaque patient y est désigné par un pseudonyme stable (identifiant aléatoire de 128 bits). La table de correspondance entre l'identifiant santé interne et ce pseudonyme est dans la base identité, chiffrée par une clé gardée dans un module matériel de sécurité (HSM) ou, à défaut au pilote, dans un coffre logiciel de secrets. Un attaquant qui obtient une copie de la base clinique obtient des dossiers médicaux sans noms ; il lui faut aussi la base identité et la clé pour relier les deux.
+La base clinique ne contient ni nom, ni numéro CMU, ni NNI. Chaque patient y est désigné par un pseudonyme stable (identifiant aléatoire de 128 bits). La table de correspondance entre la clé technique interne et ce pseudonyme est dans la base identité, chiffrée par une clé gardée dans un module matériel de sécurité (HSM) ou, à défaut au pilote, dans un coffre logiciel de secrets. Un attaquant qui obtient une copie de la base clinique obtient des dossiers médicaux sans noms ; il lui faut aussi la base identité et la clé pour relier les deux.
 
-Le serveur FHIR présente au client un dossier complet : le service dossier clinique demande le pseudonyme au service identité au moment de la requête, après contrôle d'accès.
+Le serveur FHIR présente au client un dossier complet : le service dossier partagé demande le pseudonyme au service identité au moment de la requête, après contrôle d'accès.
 
 ### 4.3 Entités principales
 
