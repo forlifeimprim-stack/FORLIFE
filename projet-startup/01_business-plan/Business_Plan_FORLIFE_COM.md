@@ -32,12 +32,13 @@ Porteur de projet : Kouadio Koffi Elisée — +225 05 85 80 18 56 / +225 07 49 5
 
 | Indicateur | Année 1 (2027) | Année 2 (2028) | Année 3 (2029) |
 |---|---|---|---|
-| Chiffre d'affaires HT | 25 000 000 | 60 000 000 | 120 000 000 |
-| Part SaaS récurrente | 20 % | 30 % | 40 % |
+| Chiffre d'affaires HT (objectif / modèle central) | 25 M / 25,9 M | 60 M / 64,2 M | 120 M / 122,4 M |
+| Part SaaS récurrente | 23 % | 40 % | 41 % |
 | Écoles abonnées (fin d'année) | 15 | 30 | 50 |
 | PME abonnées (fin d'année) | 20 | 35 | 60 |
 | Effectif, fondateur compris (hors stagiaires) | 5 | 7 | 9 |
-| Résultat avant impôt (ordre de grandeur) | ≈ 1 500 000 | ≈ 6 000 000 | ≈ 28 000 000 |
+| Résultat net, scénario central (modèle `02_finances/`) | −2 100 000 | +13 800 000 | +34 000 000 |
+| Trésorerie en fin d'année | 3 900 000 | 10 400 000 | 32 100 000 |
 
 **Le besoin de financement** de démarrage est de **15 000 000 FCFA** : apport du fondateur (2 M), prêt d'honneur / love money (3 M), subventions et concours start-up (4 M), prêt bancaire ou de microfinance garanti (6 M).
 
@@ -471,7 +472,7 @@ Le budget de démarrage prévoit 1 500 000 FCFA pour 12 mois de serveurs, domain
 
 - **Direction des marchés publics** (DMP, désignée DGMP dans certains documents — *intitulé à vérifier*), rattachée au ministère en charge du Budget : contrôle des procédures, publication des avis.
 - **SIGMAP** (Système intégré de gestion des marchés publics) : plateforme de gestion et de publication des procédures (*modalités d'inscription des soumissionnaires à vérifier*).
-- **ANRMP** (Autorité nationale de régulation des marchés publics) : régulation, formation, traitement des recours. *Note : en Côte d'Ivoire le régulateur est l'ANRMP, non une « ARMP » comme dans d'autres pays de l'UEMOA.*
+- **ARCOP** (Autorité de régulation de la commande publique), qui a remplacé l'ANRMP le 15 janvier 2025 : régulation, formation, traitement des recours.
 - **Maîtres d'ouvrage** : mairies, conseils régionaux, ministères, établissements publics ; **SNDI** et **ANSUT** comme maîtres d'œuvre des grands projets numériques.
 
 **Procédures et seuils.** Sous les seuils du Code, des **procédures simplifiées** s'appliquent : entente directe (PSD), demande de cotation (PSC) et compétition limitée (PSL) [S26]. Au-delà, l'appel d'offres ouvert est la règle. **Les montants exacts des seuils sont fixés par arrêté et doivent être vérifiés** dans le texte en vigueur avant toute réponse (voir `03_juridique/`). Les petits contrats des collectivités (formation, site, module de prise de rendez-vous) relèvent souvent des procédures simplifiées : c'est la porte d'entrée naturelle de FORLIFE COM'.
@@ -641,28 +642,30 @@ full-stack       & marketing          1 chargé(e)      juriste à la demande
 | Prêt bancaire ou de microfinance garanti | 6 000 000 | 40 % |
 | **Total** | **15 000 000** | **100 %** |
 
-### 11.3 Compte de résultat prévisionnel simplifié (ordres de grandeur)
+### 11.3 Compte de résultat prévisionnel (scénario central du modèle `02_finances/`)
 
-| Poste (FCFA) | Année 1 | Année 2 | Année 3 |
-|---|---|---|---|
-| **Chiffre d'affaires HT** | **25 000 000** | **60 000 000** | **120 000 000** |
-| Coûts directs (infrastructure, SMS, sous-traitance, déplacements) | 5 000 000 | 12 000 000 | 22 000 000 |
-| **Marge brute** | **20 000 000** | **48 000 000** | **98 000 000** |
-| Salaires et charges sociales de l'équipe | 12 500 000 | 26 000 000 | 45 000 000 |
-| Rémunération du fondateur | — (symbolique) | 6 000 000 | 9 000 000 |
-| Loyer, énergie, internet, comptabilité, assurances | 2 500 000 | 4 000 000 | 6 000 000 |
-| Marketing et commercial | 2 000 000 | 4 000 000 | 7 000 000 |
-| Dotations aux amortissements | 1 500 000 | 2 000 000 | 3 000 000 |
-| **Résultat d'exploitation (ordre de grandeur)** | **≈ 1 500 000** | **≈ 6 000 000** | **≈ 28 000 000** |
+| Poste (FCFA) | Année 1 (2027) | Année 2 (2028) | Année 3 (2029) |
+|---|---:|---:|---:|
+| **Chiffre d'affaires HT** | **25 882 316** | **64 249 284** | **122 359 003** |
+| · SaaS (École, Gestion, Connect) | 5 882 316 | 25 849 284 | 50 409 003 |
+| · Projets entreprises | 15 000 000 | 23 400 000 | 36 000 000 |
+| · Projets publics | 3 750 000 | 12 000 000 | 30 000 000 |
+| · Formation | 1 250 000 | 3 000 000 | 5 950 000 |
+| Charges de personnel | 14 749 450 | 27 626 550 | 45 826 050 |
+| **EBE** | **−515 279** | **15 695 299** | **36 247 526** |
+| Dotations aux amortissements | 2 140 000 | 2 753 333 | 3 353 333 |
+| **Résultat net** (label start-up : impôt sur les bénéfices exonéré) | **−2 110 386** | **13 755 605** | **33 977 350** |
+| Résultat net sans le label | −5 110 386 | 10 755 605 | 25 483 012 |
+| Trésorerie en fin d'année | 3 941 183 | 10 373 428 | 32 071 110 |
 
-**Lecture.** L'année 1 est proche de l'équilibre grâce à des charges maîtrisées et à la rémunération différée du fondateur. Le **point mort mensuel** (charges fixes ≈ 1,25 M FCFA/mois en An 1, cohérent avec le fonds de roulement de 5 M pour 4 mois) devrait être atteint au cours du **4e trimestre 2027**, à la faveur de la rentrée scolaire. Les intérêts d'emprunt, l'impôt sur les bénéfices (et l'éventuel régime incitatif du label start-up) et le détail mensuel de la trésorerie figurent dans le modèle `02_finances/`.
+**Lecture.** L'année 1 est une année d'investissement (léger déficit), avec un premier EBE mensuel positif en **juin 2027** et une trésorerie qui ne descend jamais sous 1 M (point bas en août 2027). La rentabilité arrive en **année 2**. Dans le scénario prudent, il faudrait prévoir **5 à 6 M de financement complémentaire** (ligne de crédit ou subvention). Le détail mensuel, les scénarios et l'emprunt figurent dans `02_finances/Previsionnel_FORLIFE_COM.xlsx`.
 
 ### 11.4 Indicateurs financiers cibles
 
 | Indicateur | Fin An 1 | Fin An 2 | Fin An 3 |
 |---|---|---|---|
-| Revenu mensuel récurrent (MRR) | ≈ 1 200 000 | ≈ 2 200 000 | ≈ 5 000 000 |
-| Part du CA récurrent | 20 % | 30 % | 40 % |
+| Revenu mensuel récurrent (MRR) | ≈ 1 270 000 | ≈ 2 630 000 | ≈ 4 900 000 |
+| Part du CA récurrent | 23 % | 40 % | 41 % |
 | Trésorerie minimale | ≥ 2 mois de charges fixes | ≥ 3 mois | ≥ 3 mois |
 | Délai moyen de paiement des clients publics | suivi | < 120 jours | < 90 jours |
 
@@ -672,7 +675,7 @@ full-stack       & marketing          1 chargé(e)      juriste à la demande
 
 *Le dossier détaillé (statuts, formalités, contrats types, label, données personnelles) est traité dans `03_juridique/`.*
 
-- **Forme juridique** : **SARLU** au démarrage (capital de 1 000 000 FCFA) ou **SAS** si l'entrée d'investisseurs est prévue à court terme (*à arbitrer*).
+- **Forme juridique** : **SASU** recommandée (capital de 1 000 000 FCFA), transformable en SAS à l'entrée d'investisseurs ; la SARLU reste possible si aucune levée n'est envisagée (*décision du fondateur*, modèle de statuts SASU dans `03_juridique/`).
 - **Création** : guichet unique du **CEPICI** ; obtention du **RCCM**, de l'identifiant fiscal (DFE/IDU), immatriculation à la **CNPS**.
 - **Label start-up numérique** : demande au titre de la **loi n° 2023-901** ; vérifier le régime fiscal incitatif de l'annexe fiscale 2026.
 - **Propriété intellectuelle** : dépôt des marques FORLIFE COM', FORLIFE École, FORLIFE Gestion, FORLIFE Connect à l'**OAPI** ; clauses de cession des droits dans les contrats de travail et de prestation ; conservation du code source et de sa documentation.
@@ -768,7 +771,7 @@ full-stack       & marketing          1 chargé(e)      juriste à la demande
 
 ## 16. Sources
 
-Consultées en décembre 2026. Les données de presse et les données déclaratives sont à recouper avec les publications officielles (ARTCI, INS, MENA-DESPS, DGI, DMP/ANRMP).
+Consultées en décembre 2026. Les données de presse et les données déclaratives sont à recouper avec les publications officielles (ARTCI, INS, MENA-DESPS, DGI, DMP/ARCOP).
 
 - [S1] Banque de France, *Rapport CMAF UEMOA — Côte d'Ivoire 2024* : https://www.banque-france.fr/system/files/2025-11/CMAF_UEMOA_Cote-d_Ivoire2024.pdf
 - [S2] AllAfrica, « Le pari numérique de la Côte d'Ivoire » (2025) : https://fr.allafrica.com/stories/202508080572.html
