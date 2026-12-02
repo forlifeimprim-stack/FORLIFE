@@ -1,65 +1,87 @@
-# Cadrage commun — Projet de start-up FORLIFE COM' (Bingerville)
+# Cadrage commun — Start-up numérique FORLIFE COM' (Bingerville)
 
-Document de référence partagé par tous les livrables. Tous les montants sont en FCFA (XOF), hors taxes sauf mention.
+Document de référence partagé par tous les livrables. Montants en FCFA (XOF), hors taxes sauf mention.
 Les chiffres marqués « (à vérifier) » sont des hypothèses de travail à confirmer par le fondateur.
 
+## Le projet en une phrase
+**FORLIFE COM'** devient une **start-up de solutions numériques** basée à Bingerville, qui conçoit, déploie et maintient
+des logiciels, plateformes et services digitaux pour les **entreprises** (PME, TPE, écoles privées, cliniques, commerces)
+et pour **l'État et les collectivités** (mairies, directions régionales, établissements publics).
+
 ## Identité
-- Nom commercial : **FORLIFE COM'** (division communication de Forlife Imprim)
 - Fondateur / gérant : Kouadio Koffi Elisée
 - Siège : Bingerville (Abidjan Est), montée de la colline du Collège Saint Cyrille, Côte d'Ivoire
 - Contacts : +225 05 85 80 18 56 / +225 07 49 56 70 82 — forlifeimprim@gmail.com
-- Slogan : « L'ami des PME, TPE, Écoles et Communautés » ; signature : « Donner du sens. Créer l'impact. » / « Ensemble pour la vie ! »
-- Charte : orange #EA7822, noir chaud #1A1A1A, crème #F9F6F2, or #D9AC4E ; police Poppins.
+- Signature : « Donner du sens. Créer l'impact. » — Charte : orange #EA7822, noir #1A1A1A, crème #F9F6F2, or #D9AC4E, police Poppins.
+- Atouts existants : site web et moteur d'automatisation marketing déjà réalisés en interne (emails automatiques, Meta Ads,
+  blog généré par IA, déploiement Firebase), pipeline de voix off clonée par IA, matériel vidéo/drone.
 
-## Proposition de valeur
-Agence de communication intégrée et de proximité : de la création du logo à l'impression, la vidéo, les réseaux sociaux,
-la publicité digitale, l'événementiel et la formation — un seul interlocuteur, des prix adaptés aux petites structures.
+## Problème
+- Beaucoup de PME, écoles et services publics locaux gèrent encore sur papier, Excel ou WhatsApp : pertes de données,
+  lenteurs, fraudes, manque de visibilité.
+- Les solutions étrangères sont chères, en devises, mal adaptées (pas de Mobile Money, pas de support local en français).
+- L'État ivoirien pousse la transformation numérique de l'administration (e-gouvernement, dématérialisation, inclusion
+  numérique) et a besoin de prestataires locaux.
 
-## Les 7 lignes de services
-1. Impression & communication visuelle (DTF textile, bâches, roll-up, flyers, cartes)
-2. Création graphique & design (logo, charte, supports)
-3. Production photo & vidéo (Sony A7 III, Sony FX30, drone DJI Mini 4 Pro)
-4. Gestion des réseaux sociaux (forfaits mensuels)
-5. Publicité digitale (Meta Ads, ciblage Bingerville / Abidjan Est)
-6. Événementiel & communication communautaire (écoles, églises, associations : maillots, écussons, bannières)
-7. Formation (ateliers Canva, réseaux sociaux, Meta Ads pour PME, écoles, communautés)
+## Offre — 3 pôles
+### Pôle 1 — Produits SaaS (revenus récurrents, abonnements mensuels)
+1. **FORLIFE École** : gestion scolaire (inscriptions, notes, bulletins, paiement des scolarités par Mobile Money,
+   SMS/WhatsApp aux parents).
+2. **FORLIFE Gestion** : facturation, caisse, stock et clients pour PME/commerces, paiement Orange Money / MTN MoMo / Wave,
+   factures normalisées (à vérifier : exigences DGI facture normalisée électronique).
+3. **FORLIFE Connect** : assistant WhatsApp et chatbot IA (prise de commandes, FAQ, rendez-vous, relances).
 
-## Cibles
-PME/TPE de Bingerville, Cocody-Est, Riviera, Anyama, Grand-Bassam ; établissements scolaires (nombreux à Bingerville) ;
-églises, associations, mutuelles ; commerçants et artisans ; particuliers (mariages, funérailles, anniversaires).
+### Pôle 2 — Services et projets sur mesure (entreprises)
+Sites web et e-commerce, applications mobiles, digitalisation de processus, automatisation et IA (chatbots, voix off IA,
+génération de contenus), tableaux de bord, hébergement et maintenance, cybersécurité de base, formation au numérique.
 
-## Forme juridique et hypothèses (à vérifier)
-- Forme recommandée : SARL unipersonnelle (SARLU) au démarrage, transformable en SARL à l'entrée d'associés.
-- Capital social : 1 000 000 FCFA en numéraire.
-- Création au guichet unique CEPICI (Abidjan) ; RCCM, DFE/IDU, CNPS.
-- Matériel existant apporté (A7 III, FX30, drone, imprimante DTF A2…) : valeur estimée 8 500 000 FCFA (à vérifier).
+### Pôle 3 — Solutions pour l'État et les collectivités (GovTech)
+Portails de services en ligne pour mairies (demandes d'actes, prise de rendez-vous, suivi de dossiers), gestion et
+recouvrement des taxes locales, digitalisation de registres et archives, plateformes de signalement citoyen, formations
+des agents publics au numérique. Accès via marchés publics (DGMP/SIGMAP, ARMP), partenariats et consortiums avec des
+intégrateurs, programmes de l'ANSUT et du ministère en charge de la Transition numérique (à vérifier).
+
+## Cibles prioritaires
+1. Écoles privées de Bingerville et Abidjan Est (nombreuses) — porte d'entrée avec FORLIFE École.
+2. PME/TPE et commerces (Bingerville, Cocody-Riviera, Anyama, Grand-Bassam).
+3. Mairie de Bingerville et collectivités voisines, directions régionales, établissements publics.
+4. Cliniques, pharmacies, églises et associations.
+
+## Forme juridique (à vérifier)
+SARLU au démarrage (capital 1 000 000 FCFA), ou SAS si l'on prévoit d'accueillir des investisseurs. Demande du
+**label « start-up numérique »** prévu par le cadre ivoirien de promotion des start-ups (loi Startup Act, à vérifier :
+texte, avantages fiscaux, organisme délivrant le label). Création au CEPICI ; RCCM, DFE/IDU, CNPS ; déclaration ARTCI pour les
+traitements de données personnelles.
 
 ## Besoin de financement de démarrage (à vérifier)
 | Poste | Montant |
 |---|---|
-| Frais de constitution (CEPICI, notaire/statuts, annonces) | 400 000 |
-| Aménagement local / enseigne / mobilier | 1 500 000 |
-| 2 ordinateurs graphisme/montage + logiciels | 1 800 000 |
-| Presse à chaud + plotter de découpe + petit matériel | 1 300 000 |
-| Stock initial consommables (films DTF, encres, textiles, bâches) | 1 000 000 |
-| Marketing de lancement (inauguration, Meta Ads, supports) | 600 000 |
-| Fonds de roulement (3 mois de charges fixes) | 2 400 000 |
-| **Total** | **9 000 000** |
-Financement envisagé : apport fondateur 2 000 000 ; prêt / subvention (Agence Emploi Jeunes, FJN, Fonds de Garantie
-des PME, banque/microfinance) 5 000 000 ; prêt d'honneur / love money 2 000 000.
+| Frais de constitution, marque OAPI, label start-up | 600 000 |
+| Aménagement bureau / coworking + mobilier | 1 200 000 |
+| 4 ordinateurs de développement + 2 smartphones de test | 3 200 000 |
+| Serveurs cloud, noms de domaine, licences, API SMS/WhatsApp (12 mois) | 1 500 000 |
+| Développement des MVP (FORLIFE École et FORLIFE Gestion) | 2 500 000 |
+| Marketing de lancement, démonstrations, salons | 1 000 000 |
+| Fonds de roulement (4 mois de charges fixes) | 5 000 000 |
+| **Total** | **15 000 000** |
+Financement envisagé : apport fondateur 2 000 000 ; prêt d'honneur / love money 3 000 000 ; subventions et concours
+start-up 4 000 000 ; prêt bancaire ou microfinance garanti 6 000 000.
 
 ## Objectifs de chiffre d'affaires (HT, à vérifier)
-- Année 1 : 30 000 000 — Année 2 : 48 000 000 — Année 3 : 72 000 000
-- Répartition indicative An 1 : impression 40 %, graphisme 15 %, photo/vidéo 15 %, réseaux sociaux 12 %, pub digitale 6 %,
-  événementiel 7 %, formation 5 %.
+- Année 1 : 25 000 000 — Année 2 : 60 000 000 — Année 3 : 120 000 000
+- Répartition An 1 : SaaS 20 %, projets entreprises 60 %, projets publics 15 %, formation 5 %.
+- Répartition An 3 : SaaS 40 %, projets entreprises 30 %, projets publics 25 %, formation 5 %.
+- Prix indicatifs : FORLIFE École 50 000 à 150 000/mois par école ; FORLIFE Gestion 10 000 à 35 000/mois ;
+  FORLIFE Connect 15 000 à 50 000/mois ; site vitrine 350 000 à 800 000 ; application sur mesure dès 2 500 000.
 
 ## Équipe
-- An 1 : fondateur-gérant ; 1 graphiste/infographiste ; 1 opérateur impression-vidéaste ; 1 community manager (stagiaire puis CDD) ;
-  comptable externe (forfait).
-- An 2 : + 1 commercial(e) terrain ; An 3 : + 1 vidéaste/monteur.
-- Référence salaire minimum (SMIG) Côte d'Ivoire : 75 000 FCFA/mois ; TVA 18 % (à vérifier).
+- An 1 : fondateur (direction, commercial, produit) ; 2 développeurs full-stack ; 1 designer UI/UX & marketing ;
+  1 chargé(e) de support et d'implantation clients ; stagiaires (écoles d'informatique, UVCI, INP-HB) ; comptable externe.
+- An 2 : + 1 développeur mobile, + 1 commercial(e) grands comptes / secteur public. An 3 : + 1 chef de projet, + 1 DevOps.
+- SMIG Côte d'Ivoire : 75 000 FCFA/mois ; TVA 18 % (à vérifier).
 
 ## Jalons
-- Déc. 2026 – janv. 2027 : formalisation juridique, compte bancaire, dossiers de financement.
-- Fév. 2027 : aménagement, recrutement, inauguration.
-- Mars 2027 : lancement commercial (rentrée du 2e trimestre scolaire, Pâques, fêtes d'écoles).
+- Déc. 2026 – janv. 2027 : création juridique, label start-up, dossiers de financement, recrutement.
+- Fév. – avr. 2027 : MVP FORLIFE École et FORLIFE Gestion, 3 écoles et 10 PME pilotes gratuites ou à prix réduit.
+- Mai 2027 : lancement commercial ; offre à la mairie de Bingerville.
+- Sept. 2027 : rentrée scolaire, objectif 15 écoles abonnées.
