@@ -91,3 +91,24 @@ Le fond reste le texte du manuscrit. Les déclarations d'IA du livre sont dans `
 1. Dès que l'installation est finie et l'enregistrement de référence fourni : `FORLIFE_VOIX=… bash voixoff/forlife_voixoff.sh numerique/audio/extrait-demonstration.txt extrait.mp3`, puis envoyer le résultat à l'auteur pour validation.
 2. L'auteur valide le lexique. On corrige ce qu'il faut puis on relance `python3 numerique/fabriquer_scripts_audio.py`.
 3. Une fois les marques levées et l'extrait validé, on produit les seize parties une à une, en réécoutant au moins le début de chaque partie.
+
+## Mise à jour du 4 décembre
+
+STATUT : TERMINÉ. Aucune synthèse lancée.
+
+- Nouveau chapitre 13 (`manuscrit/14b-ch13-accomplissement-corrige.md`) : le script le prend à sa place et écrit `numerique/audio/scripts/14b-accomplissement.txt`. Comme l'ordre alphabétique place 14b entre `14-egypte.txt` et `15-conclusion.txt`, l'ordre de lecture est juste sans renuméroter. Le script s'annonce « Chapitre treize. » et se clôt par « Fin du chapitre treize. ».
+- Changements dans `numerique/fabriquer_scripts_audio.py` :
+  - le préfixe `14b-ch13-` est reconnu ;
+  - la vérification « 16 fichiers » est remplacée par « au moins un fichier » ;
+  - les demi-versets « 28a » et « 28b » se disent « verset vingt-huit, première partie » et « verset vingt-huit, seconde partie ». Avant cette correction, la voix aurait lu « vingt-huita ».
+- Six entrées nouvelles dans le lexique, à valider par l'auteur :
+  - Nâthash, Nâthats, Hâraç et Bânâh, écrits avec une majuscule en tête de phrase au chapitre 13 et dits comme leurs formes en minuscules ;
+  - Brown-Driver-Briggs, dit « Brown, Driver et Briggs » ;
+  - Leningrad, dit « Léningrad ».
+- Contrôle intégré : « aucun chiffre, sigle ni caractère spécial », code de retour 0, sur les dix-sept scripts.
+- Le script du chapitre 13 a été relu en entier (212 lignes) : citations annoncées et closes, encadré « Les six verbes dans le texte hébreu », tableau de synthèse en neuf lignes, prière. Le seul défaut trouvé est le demi-verset, corrigé.
+- Marques retirées : toujours 40, les mêmes qu'avant. Le chapitre 13 n'en contient aucune.
+- Durée recalculée à 150 mots par minute :
+  - chapitre 13 : 4 311 mots, environ 29 minutes ;
+  - total : 68 165 mots, environ 7 h 34, contre 7 h 06 en novembre.
+- Point à écouter : l'encadré du chapitre 13 énumère une vingtaine de références à la suite, ce qui peut lasser à l'écoute. Il faudra en juger sur l'essai de voix.

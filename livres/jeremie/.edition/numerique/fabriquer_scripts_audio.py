@@ -201,6 +201,9 @@ def pour_l_oreille(texte, lexique):
     texte = re.sub(r"\b(\d+):(\d+)\b", lambda m: f"chapitre {en_lettres(int(m[1]))}, "
                    f"verset {en_lettres(int(m[2]))}", texte)
 
+    # « verset 28a », « verset 28b » : première et seconde partie du verset.
+    texte = re.sub(r"\b(\d+)a\b", r"\1, première partie", texte)
+    texte = re.sub(r"\b(\d+)b\b", r"\1, seconde partie", texte)
     texte = re.sub(r"\b1er\b", "premier", texte)
     texte = re.sub(r"\b(\d+)-(\d+)\b", r"\1 à \2", texte)
     texte = re.sub(r"\b(\d{1,3}) (\d{3})\b", lambda m: m[1] + m[2], texte)

@@ -237,6 +237,12 @@ Ajouté le 14 novembre 2026 (T29). Les mots hébreux du livre sont imprimés en 
 | ʼâbad | abad | périr, ruiner |
 | ʼâkal | akal | manger, dévorer |
 | ʼêzôwr | ezor | ceinture |
+| Nâthash | Natache | arracher (en tête de phrase, chapitre 13) |
+| Nâthats | Natatse | abattre (en tête de phrase, chapitre 13) |
+| Hâraç | Harasse | détruire (en tête de phrase, chapitre 13) |
+| Bânâh | Bana | bâtir (en tête de phrase, chapitre 13) |
+| Brown-Driver-Briggs | Brown, Driver et Briggs | dictionnaire hébreu, noms anglais des trois auteurs ; lecture à l’anglaise à vérifier à l’écoute (ajout du 4 décembre) |
+| Leningrad | Léningrad | manuscrit de Leningrad, texte hébreu (ajout du 4 décembre) |
 | Nabû-sharrussu-ukîn | Nabou-charroussou-oukine | dignitaire babylonien (tablette du British Museum) |
 
 ## Validation
