@@ -230,7 +230,7 @@ def phrase(texte):
 
 ANNONCES = {"lecons": "Leçons pour aujourd’hui.", "questions": "Pour méditer.", "priere": "Prière."}
 FINS = {"encadre": "Fin de l’encadré.", "application": "Fin de l’encadré."}
-TITRE_DE_CHAPITRE = re.compile(r"^(\d\d)-ch(\d\d)-")
+TITRE_DE_CHAPITRE = re.compile(r"^(\d\d)b?-ch(\d\d)-")
 
 
 def citation(lignes, lexique):
@@ -389,8 +389,8 @@ def main():
     lexique = lire_lexique()
     SCRIPTS.mkdir(parents=True, exist_ok=True)
     fichiers = sorted(MANUSCRIT.glob("*-corrige.md"))
-    if len(fichiers) != 16:
-        sys.exit(f"{len(fichiers)} fichiers *-corrige.md trouvés au lieu de 16 : vérifier le manuscrit.")
+    if not fichiers:
+        sys.exit("Aucun fichier *-corrige.md : vérifier le manuscrit.")
     total_mots, defauts = 0, []
     for source in fichiers:
         texte = source.read_text(encoding="utf-8")
