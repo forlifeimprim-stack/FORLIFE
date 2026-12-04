@@ -50,7 +50,7 @@ Elle est enfin devenue un livre. La quatrième année de Jojakim, Baruc écrit s
 
 Les six verbes de Jérémie 1:10 forment trois paires ; les deux premières parlent de démolir. L’encadré de ce chapitre montre comment on retrouve ces verbes dans le texte hébreu.
 
-Arracher, c’est l’image d’une plante tirée du sol avec ses racines. Jérémie l’a annoncé d’abord en paroles. Au chapitre 12, Dieu déclare qu’il arrachera de leur pays les voisins méchants de son peuple, et la maison de Juda du milieu d’eux (Jérémie 12:14). Chez le potier, il explique sa manière d’agir : il parle « d’arracher, d’abattre et de détruire » une nation qui fait le mal (Jérémie 18:7). À Baruc, il annonce : « ce que j’ai planté, je l’arracherai, savoir tout ce pays » (Jérémie 45:4). L’exil est cet arrachage : un peuple ôté de sa terre et transplanté à Babylone.
+Arracher, c’est l’image d’une plante tirée du sol avec ses racines. Jérémie l’a annoncé d’abord en paroles. En Jérémie 12, Dieu déclare qu’il arrachera de leur pays les voisins méchants de son peuple, et la maison de Juda du milieu d’eux (Jérémie 12:14). Chez le potier, il explique sa manière d’agir : il parle « d’arracher, d’abattre et de détruire » une nation qui fait le mal (Jérémie 18:7). À Baruc, il annonce : « ce que j’ai planté, je l’arracherai, savoir tout ce pays » (Jérémie 45:4). L’exil est cet arrachage : un peuple ôté de sa terre et transplanté à Babylone.
 
 Jérémie a aussi arraché ce qui empêchait la parole d’entrer. À la porte du temple, il s’attaque à une phrase que le peuple répétait pour se rassurer : « C’est ici le temple de l’Éternel » (Jérémie 7:4).
 
@@ -60,7 +60,7 @@ Abattre, c’est faire tomber ce qui est debout. Le jeune prophète l’avait vu
 
 La deuxième paire va plus loin encore. Ruiner, c’est faire périr, réduire à rien. Dieu l’emploie pour son propre peuple : « je fais périr mon peuple, qui ne s’est pas détourné de ses voies » (Jérémie 15:7). Il l’emploie aussi pour la nation qui refuse d’écouter : « Je la détruirai, je la ferai périr, dit l’Éternel » (Jérémie 12:17).
 
-Détruire, c’est renverser une construction. Le verbe revient au moment où Dieu promet de ne plus le faire : il dit des exilés : « je les établirai et ne les détruirai plus » (Jérémie 24:6), il ne détruira pas ceux qui restent dans le pays s’ils lui obéissent (Jérémie 42:10). Il revient aussi pour Babylone : « Ses murs sont renversés » (Jérémie 50:15). Le jugement qui a frappé Jérusalem atteint aussi l’empire qui en a été l’instrument.
+Détruire, c’est renverser une construction. Le verbe revient au moment où Dieu promet de ne plus le faire. Il dit des exilés : « je les établirai et ne les détruirai plus » (Jérémie 24:6), il ne détruira pas ceux qui restent dans le pays s’ils lui obéissent (Jérémie 42:10). Il revient aussi pour Babylone : « Ses murs sont renversés » (Jérémie 50:15). Le jugement qui a frappé Jérusalem atteint aussi l’empire qui en a été l’instrument.
 
 Jérémie a porté ces annonces jusqu’au bout, mais il ne les a pas exécutées. Il n’a ni brûlé la ville ni démoli ses murs. Le prophète arrache et détruit par la parole ; c’est Dieu qui accomplit, par les moyens qu’il choisit, ici l’armée de Nebucadnetsar, qu’il appelle « mon serviteur » (Jérémie 27:6).
 
@@ -83,7 +83,7 @@ Jérémie n’a pas vu cette reconstruction. Le livre ne dit ni où ni quand il 
 
 La Louis Segond ne traduit pas toujours un même verbe hébreu par le même mot français. Pour retrouver les reprises de Jérémie 1:10, il faut donc regarder le texte hébreu. Les six verbes y sont *nâthash* (arracher), *nâthats* (abattre), *ʼâbad* au causatif (ruiner, faire périr), *hâraç* (détruire), *bânâh* (bâtir) et *nâṭaʻ* (planter).
 
-D’après le texte hébreu de Leningrad et les dictionnaires de Strong et de Brown-Driver-Briggs, consultés avec l’outil de l’équipe, *nâthash* revient dans Jérémie 12:14-17 ; 18:7 ; 24:6 ; 31:28, 40 ; 42:10 et 45:4. *Hâraç* apparaît en Jérémie 24:6 ; 31:28, 40 ; 42:10 ; 45:4 et 50:15. *Nâthats* se retrouve en Jérémie 4:26 ; 18:7 ; 31:28 ; 33:4 ; 39:8 et 52:14, où la Louis Segond dit tantôt « détruire », tantôt « abattre » ou « démolir ». *Bânâh* et *nâṭaʻ* sont plus fréquents : on les retrouve notamment dans la lettre aux exilés (Jérémie 29:5) et dans les promesses de consolation (Jérémie 31:4-5, 28).
+D’après le texte hébreu de Leningrad et les dictionnaires de Strong et de Brown-Driver-Briggs, *nâthash* revient dans Jérémie 12:14-17 ; 18:7 ; 24:6 ; 31:28, 40 ; 42:10 et 45:4. *Hâraç* apparaît en Jérémie 24:6 ; 31:28, 40 ; 42:10 ; 45:4 et 50:15. *Nâthats* se retrouve en Jérémie 4:26 ; 18:7 ; 31:28 ; 33:4 ; 39:8 et 52:14, où la Louis Segond dit tantôt « détruire », tantôt « abattre » ou « démolir ». *Bânâh* et *nâṭaʻ* sont plus fréquents : on les retrouve notamment dans la lettre aux exilés (Jérémie 29:5) et dans les promesses de consolation (Jérémie 31:4-5, 28).
 :::
 
 ## Je veille sur ma parole
@@ -136,8 +136,8 @@ Le verset 28 rassemble les six verbes de l’appel et le verbe de la vision de l
 - Ésaïe 55:11. La parole qui sort de la bouche de Dieu ne retourne pas à lui sans effet.
 - Esdras 1:1. Le retour des exilés rattaché à la parole prononcée par Jérémie.
 - Hébreux 11:13. Les croyants morts sans avoir obtenu les choses promises, mais qui les ont saluées de loin.
-- 1 Corinthiens 3:6. Paul a planté, Apollos a arrosé, mais Dieu a fait croître.
-- 2 Corinthiens 10:8. L’autorité reçue pour édifier et non pour détruire.
+- 1 Corinthiens 3:6. Paul a planté, Apollos a arrosé, mais Dieu a fait croître.
+- 2 Corinthiens 10:8. L’autorité reçue pour édifier et non pour détruire.
 
 ### Le fil de Jérémie 1:10
 
@@ -147,7 +147,7 @@ Tout ce chapitre est le fil lui-même. Une remarque le résume : dans le livre,
 
 1. Relis Jérémie 1:4-19. Dresse la liste de ce que Dieu promet à Jérémie et de ce qu’il lui demande.
 2. Compare Jérémie 1:7 et Jérémie 26:2, 8, 12. Comment Jérémie a-t-il obéi à l’ordre de dire tout ?
-3. Lis Jérémie 18:7-10, 24:6 et 42:10. Qui est le sujet des verbes arracher, détruire, bâtir et planter dans ces passages ?
+3. Lis Jérémie 18:7-10 ; 24:6 ; 42:10. Qui est le sujet des verbes arracher, détruire, bâtir et planter dans ces passages ?
 4. Comment la lettre de Jérémie 29:4-7 et l’achat du champ en Jérémie 32:6-15 annoncent-ils la reconstruction avant la chute ?
 5. Relis Jérémie 1:19, puis Jérémie 26:24 ; 38:7-13 ; 40:1-6. Par qui Dieu a-t-il délivré son prophète ?
 
@@ -174,7 +174,7 @@ Le serviteur dit la parole ; Dieu l’accomplit. Jérémie n’a ni démoli de
 
 Arracher n’est jamais le but. Quatre verbes sur six parlent de démolir, mais la phrase s’achève sur bâtir et planter. Même au plus fort du jugement, Jérémie écrit aux exilés de bâtir et de planter (Jérémie 29:5) et achète un champ (Jérémie 32:15). Celui qui doit reprendre, avertir ou dénoncer garde toujours devant les yeux ce que Dieu veut construire.
 
-Enfin, la fidélité ne se mesure pas à ce que l’on voit. Jérémie est mort sans voir le retour qu’il annonçait. Le fruit d’un ministère ne se compte pas toujours de son vivant.
+Enfin, la fidélité ne se mesure pas à ce que l’on voit. Jérémie n’a pas vu, de son vivant, le retour qu’il annonçait. Le fruit d’un ministère ne se compte pas toujours de son vivant.
 :::
 
 ::: questions

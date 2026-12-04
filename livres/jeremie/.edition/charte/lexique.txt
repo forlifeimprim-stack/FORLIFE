@@ -240,3 +240,5 @@ Matthan | Matthan | personne | Jérémie 38:1 |
 #   inscriptions : « Guemaryahou, fils de Shaphan », « Berekhyahou, fils de Neriyahou », « Yehoukal, fils de
 #     Shelemyahou », « Guedalyahou, fils de Pashhour », « Guedalyahou, qui est sur la maison »,
 #     « Ya’oukinou, roi du pays de Yahoudou », Nabû-sharrussu-ukîn
+# Ajout du 4 décembre 2026 (T31) : chapitre 13
+Apollos | Apollos | personne | Actes 18:24 | cité avec 1 Corinthiens 3:6
