@@ -37,3 +37,8 @@ Rédigé par Konan le 14 novembre 2026. Chaque point est marqué dans le manuscr
 14. Les translittérations suivent désormais celles de l'outil, avec leurs signes (*shâqad*, *nâthash*, *ʼâbad*). Elles sont exactes, mais moins faciles à lire et à prononcer à voix haute pour le livre audio. Les gardes-tu, ou préfères-tu une forme simplifiée (*shaqad*, *natash*, *abad*) ?
 15. « Repères théologiques » (annexes) : les six pages exposent les lectures sans trancher. Elles renvoient à tes réponses aux questions 2, 3, 4, 8 et 10, marquées [À COMPLÉTER PAR L'AUTEUR] dans le texte.
 16. Encadrés « Archéologie et histoire » (chapitres 5, 6, 8, 10, 11 et 12) et tableau des découvertes : les dates et les numéros d'inventaire marqués [À VÉRIFIER] demandent une vérification sur une source à jour (catalogues du British Museum et du Musée d'Israël, rapports de fouille), que la plume n'a pas pu faire, faute d'accès au réseau.
+
+## Ajouts de T30 (chapitre 13), 4 décembre 2026
+
+17. Chapitre 13, « De l'appel à l'accomplissement » : la première leçon cite ta question (« qu'est-ce que Dieu attend réellement de moi ? ») sans y répondre à ta place. Souhaites-tu y ajouter ta propre réponse, à la première personne, ou la laisser ouverte ? La réponse rejoint la question 2 (Jérémie 1:10 dans un ministère d'aujourd'hui).
+18. La prière du chapitre 13 est une proposition de la plume (commentaire HTML au-dessus du bloc) : la gardes-tu, ou la remplaces-tu par la tienne ?

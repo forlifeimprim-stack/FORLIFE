@@ -30,4 +30,4 @@ Tenu par Akissi. Statuts : À FAIRE, EN COURS, TERMINÉ, PARTIEL, BLOQUÉ.
 | T27 | Hébreu vérifié, archéologie et théologie (encadrés et annexes) | konan | T23 | marques hébraïques levées ou justifiées, encadrés et annexes, versets contrôlés | PARTIEL |
 | T28 | Fabrication mise à jour pour 224 pages (devis, BAT en brouillon) | salif | T25 | fiche, devis et BAT à jour | PARTIEL (attendu) |
 | T29 | Livre audio : scripts de tous les chapitres, extrait, production avec la FOR LIFE voix off | desire | T25, enregistrement de référence | extrait validé, puis MP3 par chapitre | PARTIEL (scripts prêts, voix à choisir) |
-| T30 | Chapitre 13 « De l’appel à l’accomplissement » (Jérémie 1:10 réalisé) | konan | décision du 4/12 | chapitre, versets contrôlés | EN COURS |
+| T30 | Chapitre 13 « De l’appel à l’accomplissement » (Jérémie 1:10 réalisé) | konan | décision du 4/12 | chapitre, versets contrôlés | TERMINÉ |

@@ -40,7 +40,7 @@ Le livre biblique de Jérémie n’est pas rangé dans l’ordre des dates : un
 ::: tableau-ordre
 | Passage de Jérémie | Roi et année de règne | Date approximative | Événement ou message | Chapitre du présent livre |
 |---|---|---|---|---|
-| 1:1-19 | Josias, treizième année (Jérémie 1:2) | vers 627 | Appel de Jérémie ; l’amandier et la chaudière | 1 et 2 |
+| 1:1-19 | Josias, treizième année (Jérémie 1:2) | vers 627 | Appel de Jérémie ; l’amandier et la chaudière | 1, 2 et 13 |
 | 2:1 à 6:30 | Josias, année non précisée, pour 3:6-25 (Jérémie 3:6) ; le reste non daté | vers 627-609 | Premiers messages : la source et les citernes, les deux sœurs, l’appel au retour | 3 |
 | 22:10-12 | daté par le contexte : Schallum vient de partir (Jérémie 22:11) | vers 609 | Pleurez celui qui s’en va | 3 |
 | 7:1-15 et 26:1-24 | Jojakim, commencement du règne (Jérémie 26:1) | vers 609 | Discours à la porte du temple ; procès de Jérémie ; mort d’Urie | 4 |
