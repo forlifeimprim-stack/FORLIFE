@@ -88,3 +88,4 @@
 ## 4 décembre 2026
 
 - Demande de l'auteur avant de finaliser l'audio : ajouter comment ce que Dieu a dit à Jérémie lors de son appel s'est réalisé durant son ministère, d'après Jérémie 1:10. Décision Akissi : nouveau chapitre 13 « De l'appel à l'accomplissement : Jérémie 1:10 dans le ministère de Jérémie », placé avant la conclusion (fichier 14b-ch13-accomplissement-corrige.md) : chaque élément de l'appel (1:4-19) suivi de sa réalisation, les six verbes un par un avec leurs reprises dans le livre (12:14-17, 18:7-10, 24:6, 31:28, 31:40, 42:10, 45:4), tableau de synthèse. Confié à Konan (T30), puis relecture Amenan, recomposition Affoué, scripts audio Désiré, un agent à la fois. L'audio attend ce chapitre. (Akissi)
+- Consigne de l'utilisateur (4 décembre) : à la fin, livrer le livre complet en PDF uniquement (pas d'autres fichiers joints). (Akissi)
