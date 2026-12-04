@@ -18,6 +18,7 @@ for script in "$ICI"/scripts/*.txt; do
     "$H/venv/bin/python" "$VOIXOFF/voixoff2.py" "$script" "$voix" \
       --modele "$H/models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11" --voix 4 --vitesse 0.98 --etapes 16
   fi
+  if [ -s "$SORTIE/$nom.mp3" ] && [ "$SORTIE/$nom.mp3" -nt "$voix" ]; then i=$((i+1)); continue; fi
   # Chaque partie commence à un autre endroit de l'instrumental, pour varier l'écoute.
   duree_voix=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$voix")
   debut=$(python3 -c "m=$DUREE_MUSIQUE; v=$duree_voix+20; print(max(0.0, ($i*431.0) % max(1.0, m - v)))")
