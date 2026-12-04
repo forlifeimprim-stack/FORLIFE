@@ -344,6 +344,9 @@ def ouvrir_les_chapitres(corps):
     corps = re.sub(r'<figure>(\s*<img [^>]*class="pleine-page")', r'<figure class="pleine-page">\1', corps)
     corps = re.sub(r"(</h[23]>\s*)<p>((?:(?!</p>).)*</p>\s*<blockquote)", r'\1<p class="avant-citation">\2',
                    corps, flags=re.S)
+    # Classe selon le nombre de colonnes : un bloc « tableau-ordre » peut n'en avoir que trois (chapitre 13).
+    corps = re.sub(r"<table>(.*?</tr>)", lambda m: f'<table class="colonnes-{m.group(1).count("<th")}">{m.group(1)}',
+                   corps, flags=re.S)
     # Siècles (VII^e^) : la police n'a pas de petites capitales, on réduit les capitales romaines.
     corps = re.sub(r"\b([IVXLC]+)(<sup>(?:e|er|re)</sup>)", r'<span class="siecle">\1</span>\2', corps)
     return corps, entrees

@@ -686,3 +686,8 @@ h3 + p { text-indent: 0; }
 .tableau-archeologie th:nth-child(5), .tableau-archeologie td:nth-child(5) { width: 18%; }
 /* Pages blanches ajoutées en fin de livre pour compléter le dernier cahier (composer.py --cahier) */
 .page-blanche { page: liminaire; break-before: page; height: 1pt; }
+
+/* T32 : tableau de synthèse à trois colonnes du chapitre 13, balisé « tableau-ordre » */
+.tableau-ordre table.colonnes-3 th:nth-child(1), .tableau-ordre table.colonnes-3 td:nth-child(1) { width: 36%; }
+.tableau-ordre table.colonnes-3 th:nth-child(2), .tableau-ordre table.colonnes-3 td:nth-child(2) { width: 40%; }
+.tableau-ordre table.colonnes-3 th:nth-child(3), .tableau-ordre table.colonnes-3 td:nth-child(3) { width: 24%; hyphens: manual; }

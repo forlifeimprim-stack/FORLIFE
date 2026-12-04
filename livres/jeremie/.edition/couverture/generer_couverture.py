@@ -772,6 +772,8 @@ def main():
             cible = COUVERTURE / "couverture-gabarit.pdf" if impression else travail / "gabarit-rvb.pdf"
             composer(html, cible, configuration, impression, 2 * FORMAT_L + dos)
 
+        # Version RVB du gabarit, pour le livre complet à lire à l'écran (outils/livre_complet.py).
+        (COUVERTURE / "couverture-gabarit-ecran.pdf").write_bytes((travail / "gabarit-rvb.pdf").read_bytes())
         apercu = rendre_png(travail / "gabarit-rvb.pdf", travail / "gabarit.png", 150).convert("RGB")
         apercu.save(COUVERTURE / "couverture-gabarit.png")
         reperes(apercu.copy(), largeur_totale, dos).save(COUVERTURE / "couverture-gabarit-reperes.png")
@@ -785,7 +787,7 @@ def main():
 
     for nom in ((f"piste-{p}.pdf" for p in (("A", "B") if args.piste != "C" else ("C",)))):
         print(f"couverture/{nom}")
-    for nom in ("couverture-gabarit.pdf", "plat1-epub.jpg"):
+    for nom in ("couverture-gabarit.pdf", "couverture-gabarit-ecran.pdf", "plat1-epub.jpg"):
         print(f"couverture/{nom}")
 
 
