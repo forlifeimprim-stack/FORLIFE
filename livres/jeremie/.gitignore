@@ -6,3 +6,4 @@ __pycache__/
 edition.zip
 .edition/sources/hebreu/
 .edition/numerique/audio/essais/montage-*.mp3
+.edition/numerique/audio/livre-audio/
