@@ -443,6 +443,31 @@ livre = "\n".join(morceaux)
 for avant, apres in CORRECTIONS:
     assert livre.count(avant) == 1, avant
     livre = livre.replace(avant, apres)
+# Retrait du cas pratique « Une heure dans le tabernacle » (décision de l'auteur, 05/12/2026 :
+# il fera l'objet d'un livre à part), et des passages qui y renvoyaient.
+debut_cas = livre.index('<section class="chapitre" id="cas-pratique">')
+livre = livre[:debut_cas] + livre[livre.index("<section", debut_cas + 10):]
+debut_ap = livre.index("<p>Avant la conclusion, tu trouveras un chapitre différent des autres.")
+fin_ap = livre.index("un jour de congé ou une veillée.</p>\n", debut_ap) + len("un jour de congé ou une veillée.</p>\n")
+livre = livre[:debut_ap] + livre[fin_ap:]
+RETRAIT_CAS_PRATIQUE = [
+    ("<p>Le cas pratique de ce livre t’invitera justement à consacrer au moins une heure au Seigneur. Mais une heure n’a de valeur",
+     "<p>Une heure de prière n’a de valeur"),
+    ("<p>Pour t’aider à entrer dans cette pratique, la page qui suit te propose un cas pratique, «\u202fUne heure dans le tabernacle\u202f»\u00a0: une heure de prière vécue pas à pas sur le modèle du tabernacle, du parvis jusqu’au lieu très saint.</p>\n", ""),
+    ("ce livre t’a laissé deux outils.</p>", "ce livre t’a laissé un outil.</p>"),
+    ("<h2>5. Des outils pour continuer</h2>", "<h2>5. Un outil pour continuer</h2>"),
+    ("<p>Le second est le parcours de prière", "<p>C’est le parcours de prière"),
+    ("l’autel des holocaustes, que tu as rencontré dans le cas pratique.", "l’autel des holocaustes."),
+    ("<p>Le cas pratique «\u202fUne heure dans le tabernacle\u202f», placé avant la conclusion de ce livre, te guide étape par étape dans un temps de prière d’au moins une heure qui suit ce chemin, du parvis jusqu’au lieu très saint. Aujourd’hui, mets-le en pratique.",
+     "<p>Aujourd’hui, consacre au moins une heure à la prière en suivant ce chemin, du parvis jusqu’au lieu très saint."),
+    ("<li>Relis le cas pratique et prévois un moment", "<li>Prévois un moment"),
+]
+debut_conc = livre.index("<p>Le premier est le cas pratique")
+livre = livre[:debut_conc] + livre[livre.index("\n<p>", debut_conc) + 1:]
+for avant, apres in RETRAIT_CAS_PRATIQUE:
+    assert livre.count(avant) == 1, avant
+    livre = livre.replace(avant, apres)
+assert "cas pratique" not in livre.lower(), "renvoi au cas pratique restant"
 # Une phrase qui continue après deux points ne doit pas ouvrir un nouveau paragraphe.
 livre = re.sub(r"\u00a0:</p>\n<p>(?=[a-zà-ÿ])", "\u00a0: ", livre)
 sortie = EDITION / "manuscrit" / "livre-corps.html"

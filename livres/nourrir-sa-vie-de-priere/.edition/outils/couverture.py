@@ -53,10 +53,10 @@ html = f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Nou
   <p class="intro">Tu as peut-être pris de bonnes résolutions, puis les occupations ont repris le dessus, et ta prière est devenue rare ou réservée aux jours difficiles. Tu n’es pas seul dans ce cas.</p>
   <h2 class="rubrique">À propos du livre</h2>
   <p>Ce livre t’invite à vivre la prière comme une relation avec Dieu, jour après jour. En onze chapitres, tu poses des fondements solides, tu apprends à bâtir une discipline aimante avec l’aide du Saint-Esprit et de la Parole, puis tu entres dans l’intercession, la prière d’autorité et l’écoute de Dieu.</p>
-  <p>Le cas pratique «{N}Une heure dans le tabernacle{N}» te guide étape par étape, du parvis jusqu’au lieu très saint, pour un temps de prière d’au moins une heure. Le parcours de 30 jours, en annexe, t’aide à faire de ces pages une habitude.</p>
+  <p>En annexe, un parcours de trente jours, des modèles de prières inspirés des Écritures, des prières pour le matin et le soir, des orientations pour l’intercession et un journal de prière t’aident à faire de ces pages une habitude.</p>
   <div class="chiffres">
     <div><b>11</b><span>chapitres pour bâtir<br>une vie de prière</span></div>
-    <div><b>1</b><span>heure guidée<br>dans le tabernacle</span></div>
+    <div><b>5</b><span>annexes pour passer<br>à la pratique</span></div>
     <div><b>30</b><span>jours de prière<br>et de méditation</span></div>
   </div>
   <p class="citation">Un matin, Jésus s’est levé «{N}pendant qu’il faisait encore très sombre{N}» pour aller prier. Ce livre t’aide à prendre, toi aussi, le chemin de Sa présence.</p>
