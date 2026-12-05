@@ -52,3 +52,5 @@ Résultat : 278 pages, dos de 13,9 mm (offset 80 g), couverture recalculée (293
 PART GÉNÉRÉE PAR IA : les six passages ci-dessus et les trois questions ajoutées sont rédigés par l'équipe. Tant que l'auteur ne les a pas réécrits, ils sont à déclarer comme texte généré par IA (Amazon KDP).
 
 Retouche du 05/12/2026 : à la demande de l'auteur, la page « Pour aller plus loin » ne porte plus de réserves (« à notre connaissance », « [À VÉRIFIER] ») ; année de l'édition Vida établie à 2003.
+
+Retouche du 05/12/2026 : à la demande de l'auteur, les lignes Éditeur, ISBN, Dépôt légal et Achevé d'imprimer sont retirées de la page des mentions pour l'instant. Elles devront être rétablies, remplies, avant toute impression ou mise en vente (ISBN et dépôt légal obligatoires). Le bloc des mentions est redescendu en bas de page.

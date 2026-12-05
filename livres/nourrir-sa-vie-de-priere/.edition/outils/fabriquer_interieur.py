@@ -34,7 +34,6 @@ corps = re.sub(r'<p>((?:(?!</p>).)*?)</p>\n<blockquote>', r'<p class="annonce">\
 corps = re.sub(r'\[À VÉRIFIER[^\]]*\]', lambda m: f'<span class="a-completer">{m.group(0)}</span>', corps)
 corps = corps.replace('<section class="chapitre" id="introduction">', sommaire + '\n<section class="chapitre" id="introduction">', 1)
 
-A_COMPLETER = lambda t: f'<span class="a-completer">[À COMPLÉTER PAR L’AUTEUR{N}: {t}]</span>'
 liminaires = f"""
 <section class="faux-titre"><p>Nourrir sa vie de prière</p></section>
 <section class="page-titre">
@@ -49,10 +48,6 @@ liminaires = f"""
   <p>© 2026 Kouadio Koffi Elisée. Tous droits réservés.</p>
   <p>Sauf mention contraire, les citations bibliques sont tirées de la Bible Louis Segond 1910.</p>
   <p>Conception de la couverture et mise en page{N}: Forlife Com, Bingerville.<br>Image de couverture créée avec un outil d’intelligence artificielle générative.</p>
-  <p>Éditeur{N}: {A_COMPLETER("nom et adresse de l’éditeur")}</p>
-  <p>ISBN{N}: {A_COMPLETER("numéro ISBN")}</p>
-  <p>Dépôt légal{N}: {A_COMPLETER("numéro et date")}</p>
-  <p>Achevé d’imprimer{N}: {A_COMPLETER("imprimeur, lieu et date d’impression")}</p>
 </section>
 """
 document = f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Nourrir sa vie de prière</title></head><body>{liminaires}{corps}</body></html>'
@@ -100,7 +95,7 @@ h1 + p, h2 + p, h3 + p, h4 + p, .encadre-libelle + p, .encadre-titre + p, blockq
 .pt-sous-titre {{ font-family: 'Playfair'; font-style: italic; font-weight: 500; font-size: 12.5pt; line-height: 1.3; }}
 .pt-accroche {{ font-size: 10pt; font-style: italic; color: #444; margin: 12mm 8mm 0 !important; line-height: 1.4; }}
 .pt-editeur {{ position: absolute; bottom: 0; left: 0; right: 0; font-family: 'Playfair'; font-weight: 700; font-size: 10pt; letter-spacing: .12em; text-transform: uppercase; }}
-.mentions {{ break-after: page; padding-top: 112mm; font-size: 8.2pt; line-height: 1.45; color: #333; }}
+.mentions {{ break-after: page; padding-top: 143mm; font-size: 8.2pt; line-height: 1.45; color: #333; }}
 .mentions p {{ text-indent: 0; text-align: left; margin-bottom: 1.6mm; hyphens: manual; }}
 .a-completer {{ background: #e6e6e6; padding: 0 .6mm; }}
 
