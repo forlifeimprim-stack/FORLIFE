@@ -1,0 +1,538 @@
+{
+ "9": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "10": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "18": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "19": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "29": {
+  "deplacements": [
+   {
+    "debut": 15,
+    "fin": 23,
+    "apres": 12
+   }
+  ],
+  "en_place": []
+ },
+ "42": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "43": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "44": {
+  "deplacements": [
+   {
+    "debut": 18,
+    "fin": 23,
+    "apres": 12
+   }
+  ],
+  "en_place": []
+ },
+ "51": {
+  "deplacements": [
+   {
+    "debut": 6,
+    "fin": 9,
+    "apres": -1
+   }
+  ],
+  "en_place": [
+   [
+    10,
+    22
+   ]
+  ]
+ },
+ "52": {
+  "deplacements": [
+   {
+    "debut": 19,
+    "fin": 24,
+    "apres": 4
+   }
+  ],
+  "en_place": []
+ },
+ "58": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "59": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "60": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "61": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "66": {
+  "deplacements": [],
+  "en_place": [
+   [
+    20,
+    24
+   ]
+  ]
+ },
+ "69": {
+  "deplacements": [],
+  "en_place": [
+   [
+    17,
+    22
+   ]
+  ]
+ },
+ "70": {
+  "deplacements": [
+   {
+    "debut": 12,
+    "fin": 16,
+    "apres": -1
+   },
+   {
+    "debut": 17,
+    "fin": 22,
+    "apres": 5
+   }
+  ],
+  "en_place": []
+ },
+ "76": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "77": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "80": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "81": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "86": {
+  "deplacements": [],
+  "en_place": [
+   [
+    11,
+    19
+   ]
+  ]
+ },
+ "87": {
+  "deplacements": [
+   {
+    "debut": 17,
+    "fin": 25,
+    "apres": 8
+   }
+  ],
+  "en_place": []
+ },
+ "94": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "95": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "98": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "99": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "103": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "104": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "105": {
+  "deplacements": [],
+  "en_place": [
+   [
+    8,
+    21
+   ]
+  ]
+ },
+ "106": {
+  "deplacements": [
+   {
+    "debut": 17,
+    "fin": 24,
+    "apres": 2
+   }
+  ],
+  "en_place": []
+ },
+ "110": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "111": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "118": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "119": {
+  "deplacements": [
+   {
+    "debut": 17,
+    "fin": 22,
+    "apres": 6
+   }
+  ],
+  "en_place": []
+ },
+ "121": {
+  "deplacements": [],
+  "en_place": [
+   [
+    17,
+    23
+   ]
+  ]
+ },
+ "122": {
+  "deplacements": [
+   {
+    "debut": 8,
+    "fin": 12,
+    "apres": -1
+   },
+   {
+    "debut": 13,
+    "fin": 21,
+    "apres": 2
+   }
+  ],
+  "en_place": []
+ },
+ "131": {
+  "deplacements": [
+   {
+    "debut": 14,
+    "fin": 22,
+    "apres": 6
+   }
+  ],
+  "en_place": []
+ },
+ "136": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "137": {
+  "deplacements": [],
+  "en_place": [
+   [
+    15,
+    21
+   ]
+  ]
+ },
+ "144": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "145": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "147": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "148": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "149": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "150": {
+  "deplacements": [],
+  "en_place": [
+   [
+    19,
+    25
+   ]
+  ]
+ },
+ "151": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "152": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "153": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "154": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "157": {
+  "deplacements": [],
+  "en_place": [
+   [
+    19,
+    22
+   ]
+  ]
+ },
+ "159": {
+  "deplacements": [
+   {
+    "debut": 7,
+    "fin": 17,
+    "apres": 0
+   },
+   {
+    "debut": 18,
+    "fin": 21,
+    "apres": 6
+   }
+  ],
+  "en_place": []
+ },
+ "164": {
+  "deplacements": [
+   {
+    "debut": 18,
+    "fin": 26,
+    "apres": 7
+   }
+  ],
+  "en_place": []
+ },
+ "168": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "169": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "170": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "171": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "172": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "177": {
+  "deplacements": [
+   {
+    "debut": 1,
+    "fin": 13,
+    "apres": -1
+   }
+  ],
+  "en_place": [
+   [
+    14,
+    23
+   ]
+  ]
+ },
+ "178": {
+  "deplacements": [
+   {
+    "debut": 21,
+    "fin": 21,
+    "apres": -1
+   }
+  ],
+  "en_place": [
+   [
+    5,
+    20
+   ]
+  ]
+ },
+ "183": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "184": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "188": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "189": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "191": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "192": {
+  "deplacements": [
+   {
+    "debut": 12,
+    "fin": 22,
+    "apres": 10
+   }
+  ],
+  "en_place": []
+ },
+ "193": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "194": {
+  "deplacements": [
+   {
+    "debut": 12,
+    "fin": 22,
+    "apres": 7
+   }
+  ],
+  "en_place": []
+ },
+ "195": {
+  "deplacements": [
+   {
+    "debut": 19,
+    "fin": 25,
+    "apres": 5
+   }
+  ],
+  "en_place": []
+ },
+ "205": {
+  "deplacements": [
+   {
+    "debut": 15,
+    "fin": 24,
+    "apres": 5
+   }
+  ],
+  "en_place": []
+ },
+ "207": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "208": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "209": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "213": {
+  "deplacements": [
+   {
+    "debut": 14,
+    "fin": 20,
+    "apres": 8
+   }
+  ],
+  "en_place": [
+   [
+    21,
+    22
+   ]
+  ]
+ },
+ "214": {
+  "deplacements": [
+   {
+    "debut": 9,
+    "fin": 16,
+    "apres": -1
+   },
+   {
+    "debut": 17,
+    "fin": 23,
+    "apres": 2
+   }
+  ],
+  "en_place": []
+ },
+ "221": {
+  "deplacements": [],
+  "en_place": [
+   [
+    20,
+    23
+   ]
+  ]
+ },
+ "230": {
+  "deplacements": [
+   {
+    "debut": 5,
+    "fin": 17,
+    "apres": 0
+   },
+   {
+    "debut": 18,
+    "fin": 23,
+    "apres": 4
+   }
+  ],
+  "en_place": []
+ },
+ "235": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "236": {
+  "deplacements": [],
+  "en_place": []
+ },
+ "237": {
+  "deplacements": [],
+  "en_place": []
+ }
+}
