@@ -36,4 +36,5 @@ Point doctrinal à connaître : Tommy Tenney a grandi et exercé dans l'Église 
 - Ajout 5 : Jean 20:15 est raconté sans citation ; seul Jean 20:16 est cité, vérifié dans la Louis Segond 1910.
 - Ajout 6 : titré « Mon âme a soif de toi (Psaume 63) », sur le modèle des autres prières de l'annexe 2.
 - En plus : une question nouvelle dans les encadrés « Pour méditer » des chapitres 2, 3 et 10.
-- Année de l'édition Vida de « Je l'ai touché, après l'avoir chassé » : 2002 ou 2003 selon les notices ; marquée [À VÉRIFIER] dans le livre.
+- Année de l'édition Vida de « Je l'ai touché, après l'avoir chassé » : 2003, ISBN 978-2-84700-035-1 (vérifié le 05/12/2026 sur lalibrairie.com et leslibraires.fr). L'édition de 2002 est celle des Ministères multilingues (ISBN 978-2-89576-017-7).
+- Réserves retirées à la demande de l'auteur : « à notre connaissance » et la marque [À VÉRIFIER] de la page « Pour aller plus loin ».

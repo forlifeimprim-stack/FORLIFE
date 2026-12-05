@@ -43,10 +43,12 @@ Texte ajouté (environ 2 050 mots), rédigé dans `manuscrit/ajouts-tenney.txt` 
 
 Corrections de reconstitution trouvées en relisant : quatre titres de prières de l'annexe 2 fondus dans le paragraphe suivant (Éphésiens 1:17-19, Éphésiens 3:14-19, Colossiens 1:9-12, Philippiens 4:6-7) ; une question du chapitre 3 coupée en deux puces (« Pourquoi ? »).
 
-Mise en page : une phrase qui annonce un verset reste désormais avec sa citation (cinq annonces tombaient seules en bas de page, aux pages 11, 52, 167, 180 et 270 de la version précédente) ; références bibliographiques en retrait suspendu ; marque `[À VÉRIFIER]` grisée comme les marques `[À COMPLÉTER]`.
+Mise en page : une phrase qui annonce un verset reste désormais avec sa citation (cinq annonces tombaient seules en bas de page, aux pages 11, 52, 167, 180 et 270 de la version précédente) ; références bibliographiques en retrait suspendu.
 
 Vérifications : contrôle automatique de toutes les pages (aucun titre seul en bas de page, aucune annonce de verset séparée de sa citation) ; pages 13-14, 61-63, 78-80, 189-191, 214-215, 253-254 et 277 regardées en image ; polices toutes incorporées.
 
 Résultat : 278 pages, dos de 13,9 mm (offset 80 g), couverture recalculée (293,9 mm + 2 × 3 mm de fonds perdus).
 
 PART GÉNÉRÉE PAR IA : les six passages ci-dessus et les trois questions ajoutées sont rédigés par l'équipe. Tant que l'auteur ne les a pas réécrits, ils sont à déclarer comme texte généré par IA (Amazon KDP).
+
+Retouche du 05/12/2026 : à la demande de l'auteur, la page « Pour aller plus loin » ne porte plus de réserves (« à notre connaissance », « [À VÉRIFIER] ») ; année de l'édition Vida établie à 2003.
