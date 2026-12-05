@@ -470,6 +470,86 @@ for avant, apres in RETRAIT_CAS_PRATIQUE:
 assert "cas pratique" not in livre.lower(), "renvoi au cas pratique restant"
 # Une phrase qui continue après deux points ne doit pas ouvrir un nouveau paragraphe.
 livre = re.sub(r"\u00a0:</p>\n<p>(?=[a-zà-ÿ])", "\u00a0: ", livre)
+
+# Annexe 2 : quatre titres de prières fondus dans le paragraphe qui les suit, et une question
+# du chapitre 3 coupée en deux puces.
+for titre in ("Pour connaître Dieu davantage (Éphésiens 1:17-19)", "Enraciné dans l’amour de Christ (Éphésiens 3:14-19)",
+              "Marcher d’une manière digne du Seigneur (Colossiens 1:9-12)", "Remettre ses inquiétudes à Dieu (Philippiens 4:6-7)"):
+    avant = f"<p>{titre} Dans "
+    assert livre.count(avant) == 1, titre
+    livre = livre.replace(avant, f"<h3>{titre}</h3>\n<p>Dans ")
+avant = "continuerais-tu à Le chercher ?</li><li>Pourquoi ?</li>"
+assert livre.count(avant) == 1, avant
+livre = livre.replace(avant, "continuerais-tu à Le chercher ? Pourquoi ?</li>")
+
+# Ajouts inspirés de Tommy Tenney (accord de l'auteur du 05/12/2026). Ils restent dans un fichier
+# à part pour que l'auteur puisse les relire, les réécrire ou les retirer sans toucher à ce script.
+for ancien, nouveau in (("<h2>6. Continue à nourrir la flamme</h2>", "<h2>7. Continue à nourrir la flamme</h2>"),
+                        ("<h2>5. Un outil pour continuer</h2>", "<h2>6. Un outil pour continuer</h2>"),
+                        ("<h2>4. Laisse la prière façonner ton quotidien</h2>", "<h2>5. Laisse la prière façonner ton quotidien</h2>")):
+    assert livre.count(ancien) == 1, ancien
+    livre = livre.replace(ancien, nouveau)
+
+
+def italique(t):
+    return re.sub(r"\*(.+?)\*", r"<em>\1</em>", e(t))
+
+
+def ajout_html(lignes):
+    sortie_html, puces, priere = [], [], False
+    for ligne in lignes + [""]:
+        if puces and not ligne.startswith("- "):
+            sortie_html.append("<ul>" + "".join(f"<li>{italique(l)}</li>" for l in puces) + "</ul>")
+            puces = []
+        if not ligne:
+            continue
+        if ligne.startswith("- "):
+            puces.append(ligne[2:])
+        elif ligne == "[priere]":
+            sortie_html.append('<div class="priere"><p class="encadre-libelle">Prière</p>')
+            priere = True
+        elif ligne == "[/priere]":
+            sortie_html.append("</div>")
+            priere = False
+        elif ligne.startswith("### "):
+            sortie_html.append(f"<h3>{italique(ligne[4:])}</h3>")
+        elif ligne.startswith("## "):
+            sortie_html.append(f"<h2>{italique(ligne[3:])}</h2>")
+        elif ligne.startswith("> "):
+            sortie_html.append(f"<blockquote><p>{italique(ligne[2:])}</p></blockquote>")
+        elif ligne.startswith("= "):
+            sortie_html.append(f'<p class="biblio">{italique(ligne[2:])}</p>')
+        else:
+            sortie_html.append(f"<p>{italique(ligne)}</p>")
+    assert not priere, "encadré de prière non fermé"
+    return "\n".join(sortie_html) + "\n"
+
+
+def bornes_section(ident_section):
+    debut = livre.index(f'id="{ident_section}">')
+    fin = livre.find("<section", debut)
+    return debut, (len(livre) if fin == -1 else fin)
+
+
+texte_ajouts = (EDITION / "manuscrit" / "ajouts-tenney.txt").read_text()
+for bloc in re.split(r"^@ ", texte_ajouts, flags=re.M)[1:]:
+    entete, *lignes = bloc.rstrip("\n").split("\n")
+    cible, action, *repere = [m.strip() for m in entete.split("|")]
+    if cible == "fin-du-livre":
+        page = (f'<section class="liminaire" id="{ident(action)}">\n<h1 class="liminaire"><span class="titre">{e(action)}</span></h1>\n'
+                + ajout_html(lignes) + "</section>")
+        livre = livre.rstrip("\n") + "\n" + page
+        continue
+    debut, fin = bornes_section(cible)
+    if action == "question":
+        boite = livre.index('<div class="encadre mediter">', debut, fin)
+        pos = livre.index("</ul>", boite, fin)
+        livre = livre[:pos] + f"<li>{italique(lignes[0])}</li>" + livre[pos:]
+    else:
+        repere = re.sub(r"(?<=[A-Za-zÀ-ÿ]) (?=\d)", " ", repere[0])
+        assert livre.count(repere, debut, fin) == 1, (cible, repere)
+        pos = livre.index(repere, debut, fin)
+        livre = livre[:pos] + ajout_html(lignes) + livre[pos:]
 sortie = EDITION / "manuscrit" / "livre-corps.html"
 sortie.write_text(livre)
 compte = {k: sum(1 for b in blocs if b[0] == k) for k in ("h1", "h2", "h3", "h4", "p", "ul", "citation", "encadre")}

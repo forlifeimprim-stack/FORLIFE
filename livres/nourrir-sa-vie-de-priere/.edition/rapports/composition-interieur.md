@@ -30,3 +30,23 @@ PART GÉNÉRÉE PAR IA : image de couverture (IMG-01).
 - Quatrième de couverture : paragraphe et chiffre « 1 heure guidée dans le tabernacle » remplacés par les annexes (« 5 annexes pour passer à la pratique »).
 
 Résultat : 268 pages, dos de 13,4 mm (offset 80 g).
+
+## Mise à jour du 05/12/2026 : enrichissement inspiré de Tommy Tenney
+
+Texte ajouté (environ 2 050 mots), rédigé dans `manuscrit/ajouts-tenney.txt` et inséré par `outils/reconstituer.py` :
+- Chapitre 2, « 8. La présence avant la promesse » (Exode 33:3, 15, 18) et une question dans « Pour méditer ».
+- Chapitre 3, « 8. La faim de Dieu » (Psaume 42:2-3, Psaume 63:2 et 9, Matthieu 5:6) et une question dans « Pour méditer ».
+- Chapitre 10, « 9. Une maison où Jésus aime revenir » (Matthieu 21:17, Jean 14:23, Jean 12:2-3) et une question dans « Pour méditer ».
+- Conclusion, « 4. De la poursuite à la rencontre » (Jérémie 29:13, Jean 20:16, Luc 19:10) ; les sections suivantes passent à 5, 6 et 7.
+- Annexe 2, modèle de prière « Mon âme a soif de toi (Psaume 63) », placé après le Psaume 51.
+- Nouvelle page « Pour aller plus loin » en fin de livre, avec les références des deux livres de Tenney publiés en français.
+
+Corrections de reconstitution trouvées en relisant : quatre titres de prières de l'annexe 2 fondus dans le paragraphe suivant (Éphésiens 1:17-19, Éphésiens 3:14-19, Colossiens 1:9-12, Philippiens 4:6-7) ; une question du chapitre 3 coupée en deux puces (« Pourquoi ? »).
+
+Mise en page : une phrase qui annonce un verset reste désormais avec sa citation (cinq annonces tombaient seules en bas de page, aux pages 11, 52, 167, 180 et 270 de la version précédente) ; références bibliographiques en retrait suspendu ; marque `[À VÉRIFIER]` grisée comme les marques `[À COMPLÉTER]`.
+
+Vérifications : contrôle automatique de toutes les pages (aucun titre seul en bas de page, aucune annonce de verset séparée de sa citation) ; pages 13-14, 61-63, 78-80, 189-191, 214-215, 253-254 et 277 regardées en image ; polices toutes incorporées.
+
+Résultat : 278 pages, dos de 13,9 mm (offset 80 g), couverture recalculée (293,9 mm + 2 × 3 mm de fonds perdus).
+
+PART GÉNÉRÉE PAR IA : les six passages ci-dessus et les trois questions ajoutées sont rédigés par l'équipe. Tant que l'auteur ne les a pas réécrits, ils sont à déclarer comme texte généré par IA (Amazon KDP).

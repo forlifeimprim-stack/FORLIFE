@@ -1,0 +1,154 @@
+# Ajouts inspirés des enseignements de Tommy Tenney, acceptés dans leur principe par l'auteur le 05/12/2026.
+# Rédigés par l'équipe dans la voix de l'auteur : à relire et valider par lui, et à déclarer comme texte
+# généré par IA s'il ne les réécrit pas. Les idées de Tenney sont reformulées, jamais citées entre guillemets.
+# Balisage lu par outils/reconstituer.py :
+#   @ section | avant | repère   place les lignes suivantes juste avant le repère, cherché dans la section ;
+#   @ section | question         ajoute la ligne suivante à l'encadré « Pour méditer » de la section ;
+#   @ fin-du-livre | <titre>     crée une page liminaire à la fin du livre ;
+#   ## titre de section, ### sous-titre, > citation, - élément de liste, = référence bibliographique,
+#   [priere] ... [/priere] encadré de prière, *texte* en italique, une ligne par paragraphe.
+
+@ chapitre-2 | avant | <div class="encadre mediter">
+## 8. La présence avant la promesse
+
+Après l’épisode du veau d’or, Dieu fait à Moïse une proposition surprenante. Le peuple entrera bien dans le pays promis. Un ange marchera devant lui et chassera ses ennemis. Mais Dieu ajoute, dans Exode 33:3 :
+
+> « Monte vers ce pays où coulent le lait et le miel. Mais je ne monterai point au milieu de toi, de peur que je ne te consume en chemin, car tu es un peuple au cou roide. »
+
+Beaucoup auraient accepté sans hésiter. Le pays et la victoire sur les ennemis, tout ce que le peuple attendait depuis la sortie d’Égypte, lui étaient offerts. Il ne manquait que Dieu Lui-même.
+
+Moïse refuse. Dans Exode 33:15, il répond :
+
+> « Si tu ne marches pas toi-même avec nous, ne nous fais point partir d’ici. »
+
+Pour Moïse, un pays promis sans la présence de Dieu ne valait pas le voyage. Il préférait rester dans le désert avec Dieu plutôt qu’entrer sans Lui dans la terre promise. Quelques versets après, sa demande devient encore plus audacieuse. Dans Exode 33:18, il dit :
+
+> « Fais-moi voir ta gloire ! »
+
+Moïse avait déjà vu la mer s’ouvrir, la manne tomber du ciel et l’eau jaillir du rocher. Ce qu’il demande maintenant, c’est de voir Dieu.
+
+Le prédicateur américain Tommy Tenney a consacré un livre entier à cette faim de la présence de Dieu, publié en français sous le titre *Chasseur de Dieu*. Il y invite les croyants à ne pas se contenter des bénédictions de Dieu et à rechercher Sa présence elle-même.
+
+Cette histoire nous ramène à ce qui fait vivre la prière. On peut prier pour obtenir le pays : un travail, une guérison, un mariage, une maison. Ces demandes sont légitimes, et Dieu nous invite à les Lui présenter. Mais au fond, la prière naît du désir d’être avec Lui.
+
+Pense à une grand-mère restée au village. Ses enfants vivent à Abidjan ou à l’étranger. Ils lui envoient de l’argent chaque mois, et des pagnes neufs pour les fêtes. Elle les en remercie. Pourtant, ce qui la réjouit vraiment, c’est le jour où une voiture s’arrête devant la cour et où elle voit descendre ses enfants et ses petits-enfants. Aucun envoi ne remplace une présence.
+
+Avant de présenter tes demandes, prends le temps de dire à Dieu, avec les mots de Moïse : « Seigneur, si Tu ne marches pas Toi-même avec moi, je ne veux pas partir. » Cette simple phrase peut ouvrir chacune de tes journées.
+
+@ chapitre-2 | question
+Si Dieu te proposait d’exaucer toutes tes demandes sans t’accompagner Lui-même, que Lui répondrais-tu ?
+
+@ chapitre-3 | avant | <div class="encadre mediter">
+## 8. La faim de Dieu
+
+Ce chapitre a parlé du cœur de celui qui prie : son humilité, sa sincérité, sa foi, ses motivations. Une disposition donne de la force à toutes les autres : la faim de Dieu.
+
+Les psaumes sont pleins de cette faim. Dans Psaume 42:2-3, nous lisons :
+
+> « Comme une biche soupire après des courants d’eau, ainsi mon âme soupire après toi, ô Dieu ! Mon âme a soif de Dieu, du Dieu vivant : quand irai-je et paraîtrai-je devant la face de Dieu ? »
+
+David a écrit le Psaume 63 lorsqu’il était dans le désert de Juda. Dans Psaume 63:2, il dit :
+
+> « O Dieu ! tu es mon Dieu, je te cherche ; mon âme a soif de toi, mon corps soupire après toi, dans une terre aride, desséchée, sans eau. »
+
+Dans ce désert, David avait soif d’eau, et cette soif lui en rappelait une plus profonde. Il aurait pu demander une issue, ou une revanche contre ses ennemis. Il demande Dieu.
+
+Un peu plus loin, au verset 9, il ajoute : « Mon âme est attachée à toi ; ta droite me soutient. » La Bible anglaise du roi Jacques traduit ce verset par l’image d’une âme qui suit Dieu de près, sans Le perdre de vue. C’est de là que vient le sous-titre du livre de Tommy Tenney : *Mon âme te poursuit avec assiduité*.
+
+Jésus a fait de cette faim une béatitude. Dans Matthieu 5:6, Il dit :
+
+> « Heureux ceux qui ont faim et soif de la justice, car ils seront rassasiés ! »
+
+La faim est un signe de vie. Quand un malade ne mange plus, sa famille s’inquiète. Le jour où il réclame à manger, tout le monde se réjouit, parce que l’appétit annonce la guérison. Il en va de même dans la vie spirituelle. Un croyant qui n’a plus faim de Dieu est en danger, même s’il continue toutes ses activités.
+
+Celui qui a vraiment faim se laisse difficilement distraire. Pense à un élève qui a marché depuis le matin sans rien manger. Quand il passe devant la vendeuse d’alloco au bord de la route, il ne voit plus qu’elle. La faim remet les priorités en ordre.
+
+Si cette faim s’est éteinte, quelques gestes simples peuvent la raviver :
+
+- Commence par l’avouer à Dieu. Dis-Lui simplement : « Seigneur, je n’ai plus faim de Toi. Donne-moi cette faim. » C’est déjà une prière qu’Il aime entendre.
+- Jeûne de ce qui te rassasie à moitié. Les vidéos sans fin et les discussions interminables sur les réseaux sociaux remplissent le temps sans nourrir l’âme. Une soirée sans téléphone peut réveiller une faim que tu croyais disparue.
+- Souviens-toi des moments où Dieu t’a visité : une veillée de prière, une parole reçue au bon moment. Le souvenir de ce que l’on a goûté donne envie d’y revenir.
+- Rapproche-toi de croyants qui ont faim de Dieu. La faim, comme le feu, se transmet.
+
+David avait soif de Dieu dans le désert. Ton désert, qu’il s’agisse d’une saison sèche ou d’une longue attente, peut devenir le lieu où cette soif se réveille.
+
+@ chapitre-3 | question
+À quoi reconnais-tu que ta faim de Dieu grandit, ou au contraire qu’elle diminue ?
+
+@ chapitre-10 | avant | <div class="encadre mediter">
+## 9. Une maison où Jésus aime revenir
+
+Dans les Évangiles, une maison revient souvent : celle de Marthe, de Marie et de Lazare, à Béthanie, un village situé à environ trois kilomètres de Jérusalem. Jésus y a été reçu à table. C’est là qu’Il a pleuré avec Ses amis et ressuscité Lazare. Pendant la dernière semaine avant la croix, c’est encore là qu’Il allait passer la nuit. Dans Matthieu 21:17, nous lisons :
+
+> « Et, les ayant laissés, il sortit de la ville pour aller à Béthanie, où il passa la nuit. »
+
+Jérusalem avait le temple et ses grandes fêtes. Le soir venu, Jésus rejoignait une maison simple où Il était aimé et attendu.
+
+Dans un autre de ses livres, *God’s Favorite House*, « la maison préférée de Dieu », Tommy Tenney s’intéresse aux lieux où Dieu aime demeurer. Il y montre comment un cœur, une famille ou une Église peuvent devenir une demeure pour Lui.
+
+Jésus a fait une promesse qui va dans ce sens. Dans Jean 14:23, Il dit :
+
+> « Si quelqu’un m’aime, il gardera ma parole, et mon Père l’aimera ; nous viendrons à lui, et nous ferons notre demeure chez lui. »
+
+Dieu veut demeurer chez toi, tous les jours de la semaine.
+
+Six jours avant la Pâque, Jésus revient une dernière fois à Béthanie. Dans Jean 12:2-3, nous lisons :
+
+> « Là, on lui fit un souper ; Marthe servait, et Lazare était un de ceux qui se trouvaient à table avec lui. Marie, ayant pris une livre d’un parfum de nard pur de grand prix, oignit les pieds de Jésus, et elle lui essuya les pieds avec ses cheveux ; et la maison fut remplie de l’odeur du parfum. »
+
+Au chapitre précédent, nous avons vu Marthe agitée, se plaignant de sa sœur. Ici, elle sert encore, et le texte ne rapporte aucune plainte. Marie, elle, adore. Le service de l’une et l’adoration de l’autre se rejoignent dans la même maison, et toute la maison est remplie du parfum.
+
+Dans *Chasing God, Serving Man*, « chercher Dieu, servir l’homme », Tommy Tenney s’appuie sur ces deux sœurs. Il y voit deux manières d’aimer Jésus : Marie L’adore, Marthe Le sert. Selon lui, l’Église a besoin des deux.
+
+Nous avons vu plus haut l’équilibre entre la prière et l’action. Une Église qui n’aurait que des Marthe s’épuiserait dans l’activité. Une Église qui n’aurait que des Marie oublierait ceux qui ont faim à sa porte.
+
+Chez nous, on reconnaît une maison accueillante dès l’entrée. On te sert de l’eau fraîche, puis on te demande les nouvelles. Le visiteur qui s’y sent bien revient. Ta famille et ton groupe de prière peuvent devenir une Béthanie, une maison où Jésus aime revenir.
+
+Une maison modeste suffit. Ce qu’il faut, c’est un cœur qui L’attend, une Parole gardée, une adoration sincère et des mains prêtes à servir.
+
+@ chapitre-10 | question
+Qu’est-ce qui ferait de ta maison une Béthanie, un lieu où Jésus aime revenir ?
+
+@ conclusion | avant | <h2>5. Laisse la prière façonner ton quotidien</h2>
+## 4. De la poursuite à la rencontre
+
+Chercher Dieu peut parfois sembler long. On prie, on lit la Parole, on persévère, et l’on a l’impression que le ciel reste silencieux. Dieu a pourtant fait une promesse. Dans Jérémie 29:13, Il déclare :
+
+> « Vous me chercherez, et vous me trouverez, si vous me cherchez de tout votre cœur. »
+
+Le matin de la résurrection, Marie de Magdala vient au tombeau et le trouve ouvert. Les disciples Pierre et Jean accourent, puis retournent chez eux. Marie, elle, reste. Elle pleure devant le tombeau et cherche encore. Jésus s’approche, mais elle ne Le reconnaît pas et Le prend pour le jardinier. Alors, dans Jean 20:16, nous lisons :
+
+> « Jésus lui dit : Marie ! Elle se retourna, et lui dit en hébreu : Rabbouni ! c’est-à-dire, Maître ! »
+
+Celle qui est restée la dernière a été la première à voir le Ressuscité. Elle cherchait un corps, et Celui qu’elle cherchait l’a appelée par son nom.
+
+Dans *Je l’ai touché, après l’avoir chassé*, la suite de *Chasseur de Dieu*, Tommy Tenney s’intéresse à ce moment où celui qui poursuivait Dieu fait l’expérience de Sa présence.
+
+Ne te décourage pas si tes recherches semblent rester sans réponse. Reste quand d’autres repartent. Continue de venir et de chercher, en pleurant s’il le faut. Dieu connaît ton nom. Au moment qu’Il a choisi, tu entendras Sa voix.
+
+Et souviens-toi que celui qui cherche Dieu découvre tôt ou tard qu’il était lui-même cherché. Jésus est venu « chercher et sauver ce qui était perdu » (Luc 19:10).
+
+@ annexe-2 | avant | <h3>Notre Père (Matthieu 6:9-13)</h3>
+### Mon âme a soif de toi (Psaume 63)
+
+Dans Psaume 63:2, David prie :
+
+> « O Dieu ! tu es mon Dieu, je te cherche ; mon âme a soif de toi, mon corps soupire après toi, dans une terre aride, desséchée, sans eau. »
+
+[priere]
+Ô Dieu, Tu es mon Dieu, et c’est Toi que je cherche.
+Pardonne-moi pour les jours où je T’ai cherché seulement pour ce que Tu pouvais me donner. Aujourd’hui, je viens d’abord pour Toi.
+Mon âme a soif de Toi. Là où ma vie ressemble à une terre aride, viens comme la pluie, et réveille en moi la faim de Ta présence.
+Comme Moïse, je Te dis : si Tu ne marches pas avec moi, je ne veux pas avancer. Fais de mon cœur et de ma maison une demeure où Tu aimes revenir.
+Mon âme est attachée à Toi, et Ta droite me soutient. Même les jours où je ne ressens rien, je continuerai à Te chercher.
+Au nom de Jésus-Christ. Amen.
+[/priere]
+
+@ fin-du-livre | Pour aller plus loin
+Plusieurs thèmes de ce livre doivent beaucoup aux enseignements du prédicateur américain Tommy Tenney : la faim de Dieu, la recherche de Sa présence avant Ses bienfaits, la maison où Dieu aime demeurer, l’équilibre entre l’adoration et le service. Pour aller plus loin, voici ses ouvrages publiés en français.
+
+= Tommy Tenney, *Chasseur de Dieu : mon âme te poursuit avec assiduité*, Éditions Ministères multilingues, 2000. Titre original : *The God Chasers*, 1998.
+
+= Tommy Tenney, *Je l’ai touché, après l’avoir chassé : faire l’expérience de la présence manifeste de Dieu*, traduit par François Chaumont, Éditions Vida, 2002 [À VÉRIFIER : 2002 ou 2003]. Titre original : *The God Catchers*, 2000.
+
+Deux autres livres cités dans ces pages n’ont pas été traduits en français, à notre connaissance : *God’s Favorite House* (2000) et *Chasing God, Serving Man* (2005).

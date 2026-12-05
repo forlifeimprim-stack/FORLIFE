@@ -29,6 +29,9 @@ sommaire = '<section class="sommaire" id="sommaire"><h1 class="liminaire"><span 
 # Lettrine en HTML : le ::first-letter flottant de WeasyPrint se place une ligne trop bas.
 corps = re.sub(r'(<section class="(?:chapitre|liminaire)" id="(?!dedicace)[^"]+">\s*<h1.*?</h1>\s*(?:<h[23]>.*?</h[23]>\s*)?<p)>(\w)',
                r'\1 class="ouvre"><span class="lettrine">\2</span>', corps)
+# Une phrase qui annonce un verset ne doit pas rester seule en bas de page.
+corps = re.sub(r'<p>((?:(?!</p>).)*?)</p>\n<blockquote>', r'<p class="annonce">\1</p>\n<blockquote>', corps, flags=re.S)
+corps = re.sub(r'\[À VÉRIFIER[^\]]*\]', lambda m: f'<span class="a-completer">{m.group(0)}</span>', corps)
 corps = corps.replace('<section class="chapitre" id="introduction">', sommaire + '\n<section class="chapitre" id="introduction">', 1)
 
 A_COMPLETER = lambda t: f'<span class="a-completer">[À COMPLÉTER PAR L’AUTEUR{N}: {t}]</span>'
@@ -122,6 +125,9 @@ p.ouvre {{ text-indent: 0; }}
 h2 {{ font-family: 'Playfair'; font-weight: 700; font-size: 12.4pt; line-height: 1.22; margin: 7.5mm 0 3mm; }}
 h3 {{ font-family: 'Playfair'; font-style: italic; font-weight: 500; font-size: 11.2pt; line-height: 1.25; margin: 5.5mm 0 2mm; }}
 h4 {{ font-family: 'Garamond'; font-weight: 600; font-size: 8.4pt; letter-spacing: .16em; text-transform: uppercase; color: #333; margin: 4mm 0 1.5mm; }}
+.biblio {{ text-indent: -5mm; padding-left: 5mm; text-align: left; margin-top: 2.4mm; }}
+.annonce {{ break-after: avoid; }}
+.biblio + p:not(.biblio) {{ text-indent: 0; margin-top: 2.4mm; }}
 .reference {{ text-indent: 0; margin: 1mm 0 1.5mm; font-style: italic; }}
 .reference .libelle {{ font-style: normal; font-weight: 600; }}
 
@@ -186,6 +192,7 @@ ol.legende li::before {{ content: none; }}
 .toc-partie .toc-titre {{ display: block; font-family: 'Playfair'; font-weight: 700; font-size: 10.6pt; line-height: 1.25; }}
 .toc-chapitre {{ font-size: 10.2pt; margin: 0 0 1.5mm !important; }}
 .toc-chapitre a {{ display: block; }}
+.toc-chapitre .toc-etiquette:empty {{ display: none; }}
 .toc-chapitre .toc-etiquette {{ display: block; font-family: 'Playfair'; font-weight: 700; font-size: 6.8pt; letter-spacing: .2em; text-transform: uppercase; color: #666; }}
 .toc-chapitre a::after {{ content: leader('.') target-counter(attr(href url), page); }}
 """
