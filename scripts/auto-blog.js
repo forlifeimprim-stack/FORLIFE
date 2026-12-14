@@ -10,10 +10,32 @@ if (!apiKey) {
 }
 const genAI = new GoogleGenerativeAI(apiKey);
 
+// gemini-3.7-flash répondait « 503 high demand » chaque semaine depuis septembre :
+// on passe sur des modèles stables et on réessaie avant d'abandonner la semaine.
+const MODELS = ["gemini-3.6-flash", "gemini-3.5-flash-lite"];
+const ATTEMPTS_PER_MODEL = 3;
+
+async function generateWithRetry(prompt) {
+  let lastError;
+  for (const modelName of MODELS) {
+    const model = genAI.getGenerativeModel({ model: modelName });
+    for (let attempt = 1; attempt <= ATTEMPTS_PER_MODEL; attempt++) {
+      try {
+        const result = await model.generateContent(prompt);
+        return result.response.text();
+      } catch (e) {
+        lastError = e;
+        console.error(`${modelName}, essai ${attempt} : ${e.message}`);
+        await new Promise(r => setTimeout(r, 30000 * attempt));
+      }
+    }
+  }
+  throw lastError;
+}
+
 async function generateContent(topic) {
   console.log(`Generating content for: ${topic.topic}...`);
-  const model = genAI.getGenerativeModel({ model: "gemini-3.7-flash" });
-  
+
   const prompt = `Tu es un expert en communication marketing en Côte d'Ivoire. Rédige un article de blog court (environ 400 mots) pour l'agence "Forlife Com'", basée à Bingerville.
   Le ton doit être chaleureux, teinté d'humour, et professionnel.
   Titre de l'article : "${topic.topic}"
@@ -22,9 +44,7 @@ async function generateContent(topic) {
   Format de sortie : uniquement du HTML (sans balises HTML globales, juste le contenu, par ex : des <h2>, des <p>, des <ul>). Ne mets pas de <h1> car le titre de l'article sera déjà un <h1>. N'inclus pas non plus le markdown \`\`\`html.
   Termine l'article avec une petite blague ou un trait d'esprit lié au sujet.`;
 
-  const result = await model.generateContent(prompt);
-  const response = await result.response;
-  let text = response.text();
+  let text = await generateWithRetry(prompt);
   // Remove markdown formatting if any
   text = text.replace(/```html/g, '').replace(/```/g, '').trim();
   return text;
