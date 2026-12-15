@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="165" viewBox="0 0 200 165">
+  <!-- cœur rouge, buste d'ado crème avec casque ocre, ondes de voix ocre, tracé de battement -->
+  <g fill="none" stroke="#D99A2B" stroke-linecap="round">
+    <path d="M24,44 A82,82 0 0 0 24,104" stroke-width="5"/>
+    <path d="M12,34 A96,96 0 0 0 12,114" stroke-width="4"/>
+    <path d="M1,25 A110,110 0 0 0 1,123" stroke-width="3"/>
+    <path d="M176,44 A82,82 0 0 1 176,104" stroke-width="5"/>
+    <path d="M188,34 A96,96 0 0 1 188,114" stroke-width="4"/>
+    <path d="M199,25 A110,110 0 0 1 199,123" stroke-width="3"/>
+  </g>
+  <path d="M100,140 C60,112 28,88 28,58 C28,36 44,22 63,22 C80,22 93,32 100,46 C107,32 120,22 137,22 C156,22 172,36 172,58 C172,88 140,112 100,140 Z" fill="#A8322D"/>
+  <path d="M100,46 C107,32 120,22 137,22 C156,22 172,36 172,58 C172,88 140,112 100,140 Z" fill="#8E2824"/>
+  <g fill="#F6E9CF">
+    <circle cx="100" cy="72" r="14"/>
+    <path d="M76,122 C76,104 87,95 100,95 C113,95 124,104 124,122 Q124,125 121,125 H79 Q76,125 76,122 Z"/>
+  </g>
+  <g fill="none" stroke="#D99A2B" stroke-width="3.4" stroke-linecap="round">
+    <path d="M83.5,72 A16.5,16.5 0 0 1 116.5,72"/>
+  </g>
+  <rect x="80.5" y="67" width="6" height="11" rx="2.5" fill="#D99A2B"/>
+  <rect x="113.5" y="67" width="6" height="11" rx="2.5" fill="#D99A2B"/>
+  <path d="M14,154 H78 L85,146 L92,162 L100,130 L108,158 L114,149 L120,154 H186" fill="none" stroke="#4A1A17" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

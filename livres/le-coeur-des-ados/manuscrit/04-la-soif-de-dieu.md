@@ -82,6 +82,6 @@ Peut-être qu'il ne se passera rien de spectaculaire. Samuel a dû se lever troi
 
 ⁂
 
-Voilà l'ado tout entier : un corps qui change, un cerveau en travaux, un cœur en tempête, une identité en recherche, une âme qui a soif. Quatre chantiers, comme le disait Luc : la stature, la sagesse, la grâce devant Dieu, la grâce devant les hommes.
+Voilà l'ado tout entier : un corps qui change, un cerveau en travaux, un cœur en tempête, une identité en recherche, une âme qui a soif. Tout cela tient dans les quatre chantiers dont parlait Luc : la stature, la sagesse, la grâce devant Dieu, la grâce devant les hommes.
 
 Maintenant que nous l'avons regardé, il est temps de l'écouter. Car l'ado a des choses à dire à ses parents. Des choses qu'il n'ose pas dire en face. Des choses qui font mal à entendre. Ouvrons la porte, et laissons-le parler.

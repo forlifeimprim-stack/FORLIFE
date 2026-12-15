@@ -1,0 +1,386 @@
+/* Le cœur des ados : feuille de style de l'intérieur (WeasyPrint 70).
+   Charte reprise de « Planifier mon année » ; détails dans charte/graphique.md.
+   Les @font-face sont injectés par fabrication/composer.py (chemins absolus des TTF). */
+
+:root {
+  --encre: #2B1A17;
+  --bordeaux: #4A1A17;
+  --rouge: #A8322D;
+  --ocre: #D99A2B;
+  --creme: #F6E9CF;
+}
+
+/* ------------------------------------------------------------ pages */
+
+@page {
+  size: 140mm 210mm;
+  margin: 15mm 15mm 18mm 20mm;
+}
+@page :right { margin: 15mm 15mm 18mm 20mm; }
+@page :left  { margin: 15mm 20mm 18mm 15mm; }
+
+/* texte courant : folio en pied, titre courant en tête */
+@page corps:left {
+  @top-left {
+    content: "Le cœur des ados";
+    font: 600 6.5pt "Garamond Livre";
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--rouge);
+    vertical-align: bottom;
+    padding-bottom: 4mm;
+  }
+  @bottom-left {
+    content: counter(page);
+    font: 8.5pt "Garamond Livre";
+    color: var(--encre);
+    vertical-align: top;
+    padding-top: 5mm;
+  }
+}
+@page corps:right {
+  @top-right {
+    content: string(courant, first);
+    font: italic 8pt "Garamond Livre";
+    color: var(--encre);
+    vertical-align: bottom;
+    padding-bottom: 4mm;
+  }
+  @bottom-right {
+    content: counter(page);
+    font: 8.5pt "Garamond Livre";
+    color: var(--encre);
+    vertical-align: top;
+    padding-top: 5mm;
+  }
+}
+/* pages blanches de gauche : ni folio ni titre courant */
+@page corps:blank {
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+
+/* ------------------------------------------------------------ texte */
+
+html {
+  font-family: "Garamond Livre", serif;
+  font-size: 11pt;
+  line-height: 1.36;
+  color: var(--encre);
+  hyphens: auto;
+  hyphenate-character: "-";
+  hyphenate-limit-chars: 6 3 3;
+  text-align: justify;
+}
+body { margin: 0; }
+main { page: corps; }
+
+p {
+  margin: 0;
+  text-indent: 1.2em;
+  orphans: 2;
+  widows: 2;
+}
+.ouverture + .marque-courant + p,
+.ouverture + .marque-courant + section > p:first-of-type,
+h2 + p, h3 + p, h2 + section > p:first-of-type,
+.asterisme + p, .epigraphe + p, .chapeau + p, .voix-fin + p {
+  text-indent: 0;
+}
+em { font-style: italic; }
+em em { font-style: normal; }
+strong { font-weight: 600; }
+
+/* repère du titre courant : invisible, ne sert qu'à string-set */
+.marque-courant {
+  string-set: courant content();
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  margin: 0;
+}
+
+/* ------------------------------------------------------------ ouvertures */
+
+section.level1 { break-before: right; }
+
+.ouverture {
+  string-set: courant " ";
+  margin: 22mm 0 10mm 0;
+}
+.ouverture h1 {
+  font: 600 7.5pt "Garamond Livre";
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--rouge);
+  margin: 0 0 2.5mm 0;
+  hyphens: manual;
+}
+.ouverture h2 {
+  font: 600 19pt/1.15 "Fraunces Livre";
+  color: var(--bordeaux);
+  text-align: left;
+  hyphens: manual;
+  margin: 0;
+  padding-bottom: 4mm;
+  border-bottom: 0.5pt solid var(--encre);
+}
+/* pièces sans étiquette (prologue, introduction, épilogue) : même gabarit */
+section.piece .ouverture h2 {
+  font-size: 17pt;
+}
+section.annexe .ouverture h1 {
+  font: 600 19pt/1.15 "Fraunces Livre";
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--bordeaux);
+  padding-bottom: 4mm;
+  border-bottom: 0.5pt solid var(--encre);
+  margin: 0;
+}
+
+/* ------------------------------------------------------------ parties */
+
+section.partie {
+  page: partie;
+  text-align: center;
+  padding-top: 38mm;
+}
+section.partie .ouverture { margin: 0; }
+section.partie .ouverture h1 {
+  font-size: 8pt;
+  margin-bottom: 5mm;
+}
+section.partie .ouverture h2 {
+  font: 600 21pt/1.18 "Fraunces Livre";
+  text-align: center;
+  border: none;
+  padding: 0;
+  margin: 0 6mm;
+}
+section.partie .ouverture::after {
+  content: "";
+  display: block;
+  width: 18mm;
+  height: 0;
+  margin: 9mm auto 9mm auto;
+  border-top: 1.2pt solid var(--ocre);
+}
+section.partie section.level2 { page: partie; }
+blockquote.epigraphe {
+  margin: 0 8mm;
+  text-align: center;
+}
+blockquote.epigraphe .citation {
+  font-style: italic;
+  font-size: 10.5pt;
+  line-height: 1.4;
+  text-indent: 0;
+  text-align: center;
+  hyphens: manual;
+}
+blockquote.epigraphe .reference {
+  font-style: italic;
+  font-size: 9pt;
+  color: var(--rouge);
+  letter-spacing: 0.04em;
+  text-indent: 0;
+  text-align: center;
+  margin-top: 2mm;
+}
+section.partie > section.level2::after {
+  content: "";
+  display: block;
+  width: 42mm;
+  height: 3.2mm;
+  margin: 26mm auto 0 auto;
+  background: url("../couverture/frise.svg") repeat-x;
+  background-size: auto 3.2mm;
+}
+/* le chapitre qui suit la partie dans le même fichier repart en page de droite */
+section.partie + section.chapitre { break-before: right; }
+
+/* ------------------------------------------------------------ chapitres */
+
+/* voix de l'ado : italique, filet ocre à gauche, pas de retrait */
+p.voix {
+  font-style: italic;
+  text-indent: 0;
+  padding-left: 4.5mm;
+  border-left: 1.2pt solid var(--ocre);
+  margin: 0;
+  padding-bottom: 1.6mm;
+}
+p.voix em { font-style: normal; }
+p.voix-fin { padding-bottom: 0; }
+
+p.asterisme {
+  text-indent: 0;
+  text-align: center;
+  color: var(--rouge);
+  font-size: 12pt;
+  line-height: 1;
+  margin: 4.5mm 0 4.5mm 0;
+  break-after: avoid;
+}
+
+h3 {
+  font: 600 11.5pt/1.25 "Fraunces Livre";
+  color: var(--bordeaux);
+  text-align: left;
+  hyphens: manual;
+  margin: 6mm 0 2.2mm 0;
+  break-after: avoid;
+}
+h2 {
+  break-after: avoid;
+}
+/* titres de second niveau à l'intérieur d'une pièce (épilogue : « Prière de bénédiction ») */
+section.level2 > h2 {
+  font: 600 14pt/1.2 "Fraunces Livre";
+  color: var(--bordeaux);
+  text-align: left;
+  margin: 9mm 0 3mm 0;
+  hyphens: manual;
+}
+section.annexe section.level2 > h2 {
+  font: 600 8pt "Garamond Livre";
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rouge);
+  margin: 7mm 0 3mm 0;
+  padding-bottom: 1.5mm;
+  border-bottom: 0.5pt solid var(--ocre);
+}
+
+p.chapeau {
+  font-style: italic;
+  text-indent: 0;
+  text-align: left;
+  font-size: 10.5pt;
+  color: var(--bordeaux);
+  margin-bottom: 5mm;
+}
+
+/* ------------------------------------------------------------ annexe */
+
+section.annexe p {
+  text-indent: 0;
+  text-align: left;
+  hyphens: manual;
+}
+section.annexe p.situation {
+  margin-bottom: 2.6mm;
+  font-size: 10.5pt;
+  line-height: 1.32;
+  break-inside: avoid;
+}
+section.annexe p.situation strong {
+  color: var(--bordeaux);
+  font-family: "Fraunces Livre";
+  font-weight: 600;
+  font-size: 9.5pt;
+}
+
+/* ------------------------------------------------------------ liminaires */
+
+section.liminaire { page: liminaire; break-before: right; text-align: center; }
+section.mentions { break-before: left; }
+
+.faux-titre .ft-titre {
+  font: 600 15pt "Fraunces Livre";
+  color: var(--bordeaux);
+  text-indent: 0;
+  margin-top: 55mm;
+}
+
+.page-titre .pt-auteur {
+  font: 600 8pt "Garamond Livre";
+  letter-spacing: 0.24em;
+  color: var(--encre);
+  text-indent: 0;
+  margin-top: 14mm;
+}
+.page-titre .pt-titre {
+  font: 800 27pt/1.08 "Fraunces Livre";
+  color: var(--bordeaux);
+  margin: 42mm 0 4mm 0;
+}
+.page-titre .pt-sous-titre {
+  font: italic 600 14pt "Fraunces Livre";
+  color: var(--rouge);
+  text-indent: 0;
+}
+.page-titre .pt-frise {
+  width: 40mm;
+  height: 3.2mm;
+  margin: 70mm auto 0 auto;
+  background: url("../couverture/frise.svg") repeat-x;
+  background-size: auto 3.2mm;
+}
+
+section.mentions {
+  text-align: left;
+  padding-top: 118mm;
+  font-size: 8.5pt;
+  line-height: 1.45;
+}
+section.mentions p { text-indent: 0; hyphens: manual; margin-bottom: 1.4mm; }
+
+section.sommaire { text-align: left; }
+.som-entete {
+  font: 600 19pt "Fraunces Livre";
+  color: var(--bordeaux);
+  margin: 0 0 5mm 0;
+  padding-bottom: 2.5mm;
+  border-bottom: 0.5pt solid var(--encre);
+}
+section.sommaire ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 9pt;
+  line-height: 1.2;
+}
+section.sommaire li { margin: 0 0 0.9mm 0; hyphens: manual; }
+section.sommaire a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+section.sommaire a::after {
+  content: target-counter(attr(href), page);
+  float: right;
+  margin-left: 3mm;
+}
+.som-piece { font-style: italic; margin-top: 1.8mm !important; }
+.som-partie { margin-top: 3mm !important; }
+.som-partie .som-etiquette {
+  display: block;
+  font: 600 6.8pt "Garamond Livre";
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rouge);
+}
+.som-partie .som-titre { font-family: "Fraunces Livre"; font-weight: 600; font-size: 9pt; color: var(--bordeaux); }
+.som-chapitre { padding-left: 6mm; text-indent: -6mm; }
+.som-chapitre .som-numero { display: inline-block; width: 6mm; text-indent: 0; color: var(--rouge); }
+
+@page liminaire {
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+@page partie {
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+
+/* resserrement posé par composer.py sur un chapitre dont la dernière page n'aurait que quelques lignes */
+section.serre p { word-spacing: -0.04em; letter-spacing: -0.006em; }
+section.serre-2 p { word-spacing: -0.07em; letter-spacing: -0.012em; }

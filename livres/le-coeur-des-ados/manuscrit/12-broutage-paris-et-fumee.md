@@ -68,7 +68,7 @@ Et Élisée lui dit : « Est-ce le moment de prendre de l'argent et des vêtemen
 
 Guéhazi avait tout pour devenir un grand prophète, peut-être le successeur d'Élisée. Il a tout perdu pour un peu d'argent et quelques vêtements. Le raccourci l'a mené au précipice.
 
-### « L'amour de l'argent est la racine de tous les maux »
+### « L'amour de l'argent est une racine de tous les maux »
 
 L'apôtre Paul a écrit à son jeune disciple Timothée une mise en garde qui traverse les siècles : « Ceux qui veulent s'enrichir tombent dans la tentation, dans le piège et dans beaucoup de désirs insensés et nuisibles qui plongent les hommes dans la ruine et la perdition. Car l'amour de l'argent est une racine de tous les maux. »
 

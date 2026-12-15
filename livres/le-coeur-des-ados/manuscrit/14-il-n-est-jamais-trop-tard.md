@@ -73,7 +73,7 @@ Encore loin. Le père l'a vu de loin. Cela veut dire qu'il regardait. Qu'il guet
 
 Il courut. Dans la culture de l'époque, un homme âgé et respectable ne courait jamais. Courir, c'était relever sa longue robe, montrer ses jambes, perdre sa dignité devant tout le village. Les anciens ne courent pas, en Orient comme en Afrique. Ils marchent lentement, avec majesté. Ils attendent qu'on vienne à eux.
 
-Mais ce père-là court. Il se moque de sa dignité. Il se moque de ce que diront les voisins. Il court vers ce fils qui l'a insulté, qui a gaspillé la moitié de sa fortune, qui revient sale, maigre et sentant le cochon. Il se jette à son cou. Il l'embrasse.
+Mais ce père-là court. Il se moque de sa dignité. Il se moque de ce que diront les voisins. Il court vers ce fils qui l'a insulté, qui a gaspillé sa part de la fortune familiale, qui revient sale, maigre et sentant le cochon. Il se jette à son cou. Il l'embrasse.
 
 Le fils commence son discours préparé : « Père, j'ai péché contre le ciel et contre toi, je ne mérite plus d'être appelé ton fils… » Mais le père ne le laisse pas finir. Il n'écoute même pas la partie sur les ouvriers. Il se tourne vers ses serviteurs : « Vite, apportez la plus belle robe et mettez-la-lui ! Mettez-lui une bague au doigt et des sandales aux pieds ! Amenez le veau qu'on a engraissé et tuez-le. Mangeons et faisons la fête, car mon fils que voici était mort, et il est revenu à la vie. Il était perdu, et il est retrouvé ! »
 

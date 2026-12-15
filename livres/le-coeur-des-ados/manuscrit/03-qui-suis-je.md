@@ -84,7 +84,7 @@ Si vous répétez « tu es un bon à rien », il finira par le croire, et par le
 
 Faites comme l'ange avec Gédéon. Appelez votre enfant d'après ce qu'il peut devenir. Dites-lui ce que vous voyez de bon en lui. Remarquez ses efforts, pas seulement ses résultats. Bénissez-le à voix haute. Racontez-lui son histoire : le jour de sa naissance, la joie de la famille, les prières faites pour lui. Un enfant qui sait d'où il vient a moins besoin de chercher ailleurs qui il est.
 
-Et surtout, présentez-lui le Dieu qui le connaît par son nom. Pas un Dieu gendarme qui note ses fautes. Un Père qui dit, comme il l'a dit à Jésus au jour de son baptême : « Tu es mon enfant bien-aimé. »
+Et surtout, présentez-lui le Dieu qui le connaît par son nom. Pas un Dieu gendarme qui note ses fautes. Un Père qui dit, comme il l'a dit à Jésus au jour de son baptême : « Tu es mon Fils bien-aimé. » Et ce Père dit la même chose de chaque enfant qui vient à lui.
 
 ⁂
 

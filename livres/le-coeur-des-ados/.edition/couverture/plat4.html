@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le cœur des ados, plat 4</title>
+<style>
+  @page { size: 140mm 210mm; margin: 0; }
+  html, body { margin: 0; }
+  body {
+    width: 140mm; height: 210mm; position: relative;
+    background: #F6E9CF; color: #2B1A17;
+    font-family: "Garamond Livre"; font-size: 10pt; line-height: 1.38;
+    hyphens: auto; hyphenate-character: "-";
+  }
+  .presentation { position: absolute; top: 14mm; left: 14mm; width: 112mm; }
+  h1 {
+    font-family: "Fraunces Livre"; font-weight: 800; font-size: 15pt;
+    color: #4A1A17; margin: 0; letter-spacing: 0.01em;
+  }
+  h1 span { color: #A8322D; }
+  h1::after {
+    content: ""; display: block; width: 16mm; margin-top: 2.5mm;
+    border-top: 1.4pt solid #D99A2B;
+  }
+  .accroche {
+    font-family: "Fraunces Livre"; font-style: italic; font-weight: 600;
+    font-size: 12pt; line-height: 1.3; color: #A8322D; margin: 5mm 0 4mm 0;
+  }
+  .presentation p.texte { margin: 0 0 2.4mm 0; text-align: justify; }
+  .verset {
+    position: absolute; top: 113mm; left: 16mm; width: 108mm; text-align: center;
+  }
+  .verset .citation {
+    font-style: italic; font-size: 10.5pt; line-height: 1.38; margin: 0;
+    hyphens: manual;
+  }
+  .verset .reference {
+    margin: 1.8mm 0 0 0; font-size: 7.5pt; font-weight: 600;
+    letter-spacing: 0.2em; color: #A8322D;
+  }
+  .frise {
+    position: absolute; top: 142mm; left: 0; width: 140mm; height: 4mm;
+    background: url("frise.svg") repeat-x; background-size: auto 4mm;
+  }
+  .bandeau {
+    position: absolute; top: 146mm; left: 0; width: 140mm; height: 64mm;
+    background: #4A1A17; color: #F6E9CF;
+  }
+  .photo {
+    position: absolute; top: 17mm; left: 12mm; width: 28mm; height: 28mm;
+    border-radius: 50%; border: 1.4mm solid #D99A2B;
+    overflow: hidden;
+  }
+  .photo img { width: 28mm; height: 28mm; display: block; }
+  .auteur { position: absolute; top: 16mm; left: 48mm; width: 80mm; }
+  .auteur h2 {
+    margin: 0 0 2mm 0; font-size: 7.5pt; font-weight: 600;
+    letter-spacing: 0.22em; color: #D99A2B;
+  }
+  .auteur p { margin: 0; font-size: 8.6pt; line-height: 1.4; text-align: justify; }
+</style>
+</head>
+<body>
+  <div class="presentation">
+    <h1>À PROPOS <span>DU LIVRE</span></h1>
+    <p class="accroche">« Mon cœur bat. Est-ce que vous l’entendez ? »</p>
+    <p class="texte">Une lettre a été trouvée pliée en quatre, au fond d’un cahier de mathématiques. Elle n’a jamais été donnée. Ce livre part d’elle, et du cri de tous les adolescents qui n’osent pas parler, ou que personne n’écoute.</p>
+    <p class="texte">Kouadio Koffi Elisée fait entendre leurs colères et leurs peurs, leurs blessures cachées, leur soif de Dieu. Avec ironie, il tend un miroir à une société qui accuse sa jeunesse sans regarder ce qu’elle lui montre : l’écran à toute heure, le broutage, les paris, la loi de la bande. Puis il ouvre la Bible, pleine de jeunes qui ont traversé les mêmes tempêtes, de Joseph à Esther, et de parents qu’elle corrige avant de les relever.</p>
+    <p class="texte">Ce livre s’adresse à la fois aux parents et aux adolescents de treize à dix-neuf ans. Il les invite à s’entendre enfin, sous le même toit.</p>
+  </div>
+  <div class="verset">
+    <p class="citation">« Plus que tout ce que tu gardes, garde ton cœur, car de lui jaillissent les sources de la vie. »</p>
+    <p class="reference">PROVERBES 4.23</p>
+  </div>
+  <div class="frise"></div>
+  <div class="bandeau">
+    <div class="photo"><img src="auteur-photo.png" alt="Kouadio Koffi Elisée"></div>
+    <div class="auteur">
+      <h2>L’AUTEUR</h2>
+      <p>Kouadio Koffi Elisée est moniteur d’école du dimanche à l’église CMA, entrepreneur et co-fondateur de Forlife Com, agence de communication intégrée à Bingerville (imprimerie et services de communication pour entreprises, solutions digitales, studio photo). Il est marié à Mme Kouadio, née Koffi Assena Grâce.</p>
+    </div>
+  </div>
+</body>
+</html>

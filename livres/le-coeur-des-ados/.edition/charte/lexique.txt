@@ -1,0 +1,117 @@
+# Lexique : Le cœur des ados
+# Graphies de référence relevées dans le manuscrit (15/12/2026). Une entrée par ligne : forme ; catégorie ; note.
+# Les mots ivoiriens restent en romain (voir charte/style.md).
+
+## Mots et expressions ivoiriens ou d'Afrique de l'Ouest
+attiéké ; mot ivoirien ; prévu par la charte, absent du texte actuel
+brouteur, brouteurs ; mot ivoirien ; escroc en ligne (chap. 12, 18)
+broutage ; mot ivoirien ; escroquerie en ligne (chap. 12)
+case ; mot courant ; habitation du village (chap. 18)
+deuxièmes bureaux ; expression ivoirienne ; maîtresses entretenues, entre guillemets chez l'auteur
+dossiers ; expression ivoirienne ; relations cachées, entre guillemets chez l'auteur
+faroter ; verbe ivoirien ; exhiber son argent, entre guillemets chez l'auteur
+farotage ; nom ivoirien ; sans guillemets (chap. 14)
+foutou ; mot ivoirien ; pâte de banane ou d'igname pilée
+garba ; mot ivoirien ; attiéké au poisson frit
+gaou, gaous ; mot ivoirien ; naïf ; accord au pluriel « les gaous »
+gbaka ; mot ivoirien ; minibus de transport en commun
+groto, grotos ; mot ivoirien ; homme mûr et riche qui entretient des jeunes filles
+maquis ; mot ivoirien ; restaurant populaire en plein air
+marigot ; mot d'Afrique de l'Ouest ; bras de rivière, point d'eau
+microbes ; mot ivoirien ; bandes d'enfants violents, entre guillemets chez l'auteur
+sauce graine ; plat ivoirien ; sans trait d'union
+tantie ; mot ivoirien ; tante, femme adulte ; majuscule en début de phrase (« Tantie dit »)
+tonton ; mot familier ; oncle, adulte respecté (« bonjour tonton »)
+tontine ; mot courant ; caisse d'épargne collective
+vieux ; emploi ivoirien ; « ton vieux » = ton père
+woro-woro ; mot ivoirien ; taxi collectif ; trait d'union, invariable
+gars ; emploi familier ; membre de la bande, entre guillemets au chap. 13
+
+## Lieux
+Abidjan ; ville
+Adjamé ; commune d'Abidjan (marché, klaxons)
+Bouaké ; ville
+Yamoussoukro ; ville
+Côte d'Ivoire ; pays
+Nazareth ; ville biblique
+Jérusalem ; ville biblique
+Babylone ; ville biblique
+Éphèse ; ville biblique
+Égypte ; pays
+
+## Personnages du livre (non bibliques)
+Lass ; ami du narrateur (chap. 12)
+monsieur Koné ; voisin (chap. 7) ; « monsieur » en minuscule dans le récit
+Bébé ; surnom (chap. 3)
+
+## Auteurs et œuvres cités
+Jonathan Haidt ; psychologue social américain ; *Génération anxieuse* (Les Arènes, 2025)
+Françoise Dolto ; psychanalyste ; *Paroles pour adolescents ou le complexe du homard*, avec Catherine Dolto-Tolitch
+Catherine Dolto-Tolitch ; coautrice
+Gary Chapman ; auteur américain ; *Les langages d'amour des adolescents* (Farel)
+
+## Sigles et noms de services
+BEPC ; brevet d'études du premier cycle
+bac ; baccalauréat, minuscule
+SAMU ; 185
+Allô, enfants en détresse ; ligne 116 du ministère de la Femme, de la Famille et de l'Enfant
+TikTok ; marque
+WhatsApp ; marque
+Internet ; majuscule
+
+## Noms bibliques (graphies de l'auteur, à aligner sur la NFC si l'auteur le souhaite)
+Absalom
+Abed-Nego
+Agar
+Amnon
+Anne (mère de Samuel)
+Assuérus
+Azaria
+Baal
+Beltschatsar
+Daniel
+David
+Éli
+Élie
+Élisée
+Éliab
+Esther
+Eunice
+Ésaü
+Gabriel
+Gédéon
+Guéhazi
+Haman
+Hanania
+Hophni
+Isaac
+Isaï
+Jacob
+Jérémie
+Jézabel
+Joseph
+Josué
+Loïs
+Madianites
+Mardochée
+Marie
+Méschac
+Mischaël
+Moïse
+Naaman
+Nabuchodonosor
+Naomi
+Néhémie
+Phinées
+Potiphar
+Rachel
+Rébecca
+Roboam
+Ruth
+Salomon
+Samuel
+Schadrac
+Tamar
+Thomas
+Timothée
+Tite

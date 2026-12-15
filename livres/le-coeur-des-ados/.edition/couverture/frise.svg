@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="10" viewBox="0 0 40 10">
+  <!-- motif répété horizontalement : losanges ocre et barres crème sur bordeaux, filets ocre -->
+  <rect width="40" height="10" fill="#4A1A17"/>
+  <rect y="0" width="40" height="0.9" fill="#D99A2B"/>
+  <rect y="9.1" width="40" height="0.9" fill="#D99A2B"/>
+  <polygon points="10,2 14,5 10,8 6,5" fill="#D99A2B"/>
+  <polygon points="10,3.6 11.9,5 10,6.4 8.1,5" fill="#A8322D"/>
+  <rect x="2" y="4.4" width="2" height="1.2" fill="#F6E9CF"/>
+  <rect x="16" y="4.4" width="2" height="1.2" fill="#F6E9CF"/>
+  <rect x="22" y="2.6" width="1.4" height="4.8" fill="#A8322D"/>
+  <rect x="25" y="2.6" width="1.4" height="4.8" fill="#F6E9CF"/>
+  <rect x="28" y="2.6" width="1.4" height="4.8" fill="#A8322D"/>
+  <polygon points="33,2.6 37,2.6 35,5" fill="#D99A2B"/>
+  <polygon points="33,7.4 37,7.4 35,5" fill="#D99A2B"/>
+</svg>

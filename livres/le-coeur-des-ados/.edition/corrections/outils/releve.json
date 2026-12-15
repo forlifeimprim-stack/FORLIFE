@@ -1,0 +1,233 @@
+{
+ "releve": [
+  [
+   "02-les-emotions-en-tempete.md",
+   59,
+   "« tu veux nous faire honte ? ».",
+   "« tu veux nous faire honte ? »",
+   "Ponctuation : pas de point final après une citation close par un point d'interrogation"
+  ],
+  [
+   "02-les-emotions-en-tempete.md",
+   85,
+   "« qu'est-ce que je ressens ? ». C'est « qui suis-je ? ».",
+   "« qu'est-ce que je ressens ? » C'est « qui suis-je ? »",
+   "Ponctuation : pas de point final après une citation close par un point d'interrogation (deux occurrences)"
+  ],
+  [
+   "10-le-pouce-et-l-ecran.md",
+   28,
+   "Il parle d'une « grande reconfiguration » de l'enfance",
+   "Il parle d'un « grand recâblage » de l'enfance",
+   "Fait vérifié : la traduction française (Génération anxieuse, Les Arènes, janvier 2025, trad. Jenny Bussek) emploie « Grand Recâblage de l'enfance » (Livres Hebdo, 19/01/2025)"
+  ],
+  [
+   "10-le-pouce-et-l-ecran.md",
+   30,
+   "Les forfaits internet",
+   "Les forfaits Internet",
+   "Cohérence : « Internet » avec majuscule partout ailleurs dans le livre (prologue, chap. 4, chap. 10)"
+  ],
+  [
+   "13-la-loi-de-la-bande.md",
+   7,
+   "aller régler ses comptes au garçon",
+   "aller régler son compte au garçon",
+   "Locution : « régler son compte à quelqu'un » (régler ses comptes = solder des dettes)"
+  ],
+  [
+   "15-debout-au-milieu-de-babylone.md",
+   57,
+   "une jeune juive orpheline",
+   "une jeune Juive orpheline",
+   "Majuscule au nom de peuple employé comme nom (cf. « un jeune Juif », chap. 14)"
+  ],
+  [
+   "16-voir-ecouter-agir.md",
+   66,
+   "« qu'est-ce qui était difficile cette semaine ? ».",
+   "« qu'est-ce qui était difficile cette semaine ? »",
+   "Ponctuation : pas de point final après une citation close par un point d'interrogation"
+  ],
+  [
+   "20-que-lire-quand.md",
+   48,
+   "Ésaïe 40.28-31 · Matthieu 11.28-30 · Galates 6.9 · Néhémie 4.9",
+   "Ésaïe 40.28-31 · Matthieu 11.28-30 · Galates 6.9 · Néhémie 4.3",
+   "Référence : numérotation française (NFC, BFC) ; « nous avons prié notre Dieu… une garde jour et nuit » est Néhémie 4.3 (4.9 chez Segond), vérifié sur la BFC (bible.com, version 63)"
+  ],
+  [
+   "20-que-lire-quand.md",
+   36,
+   "Françoise Dolto, *Paroles pour adolescents ou le complexe du homard*.",
+   "Françoise Dolto et Catherine Dolto-Tolitch, *Paroles pour adolescents ou le complexe du homard*.",
+   "Fait vérifié : livre cosigné par Françoise Dolto et Catherine Dolto-Tolitch, avec la collaboration de Colette Percheminier (© 1989, rééd. Librairie générale française 1992 ; catalogue Nantilus, université de Nantes)"
+  ],
+  [
+   "20-que-lire-quand.md",
+   63,
+   "Gary Chapman, *Les langages de l'amour des adolescents*.",
+   "Gary Chapman, *Les langages d'amour des adolescents*.",
+   "Fait vérifié : titre français exact « Les langages d'amour des adolescents » (Farel, 2009 ; fiche La Procure)"
+  ]
+ ],
+ "typo": {
+  "00a-prologue.md": {
+   "apostrophe": 31,
+   "point-virgule, exclamation, interrogation": 3,
+   "guillemet ouvrant": 5,
+   "guillemet fermant": 5,
+   "deux-points": 1
+  },
+  "00b-introduction.md": {
+   "apostrophe": 83,
+   "point-virgule, exclamation, interrogation": 7,
+   "deux-points": 8,
+   "guillemet ouvrant": 8,
+   "guillemet fermant": 8
+  },
+  "01-ni-enfant-ni-adulte.md": {
+   "apostrophe": 145,
+   "guillemet ouvrant": 24,
+   "guillemet fermant": 24,
+   "espace insécable dans les références": 1,
+   "deux-points": 18,
+   "point-virgule, exclamation, interrogation": 9
+  },
+  "02-les-emotions-en-tempete.md": {
+   "apostrophe": 119,
+   "deux-points": 22,
+   "guillemet ouvrant": 29,
+   "guillemet fermant": 29,
+   "point-virgule, exclamation, interrogation": 11
+  },
+  "03-qui-suis-je.md": {
+   "apostrophe": 110,
+   "guillemet ouvrant": 25,
+   "guillemet fermant": 25,
+   "point-virgule, exclamation, interrogation": 12,
+   "deux-points": 17
+  },
+  "04-la-soif-de-dieu.md": {
+   "apostrophe": 105,
+   "guillemet ouvrant": 21,
+   "guillemet fermant": 21,
+   "point-virgule, exclamation, interrogation": 18,
+   "deux-points": 21
+  },
+  "05-vous-etes-la-sans-etre-la.md": {
+   "apostrophe": 114,
+   "guillemet ouvrant": 29,
+   "guillemet fermant": 29,
+   "espace insécable dans les références": 1,
+   "deux-points": 22,
+   "point-virgule, exclamation, interrogation": 13
+  },
+  "06-vos-disputes-me-dechirent.md": {
+   "apostrophe": 113,
+   "guillemet ouvrant": 21,
+   "guillemet fermant": 21,
+   "point-virgule, exclamation, interrogation": 5,
+   "deux-points": 18
+  },
+  "07-je-ne-suis-pas-l-enfant-du-voisin.md": {
+   "apostrophe": 109,
+   "guillemet ouvrant": 19,
+   "guillemet fermant": 19,
+   "point-virgule, exclamation, interrogation": 7,
+   "deux-points": 14
+  },
+  "08-ta-religion-me-fait-peur.md": {
+   "apostrophe": 92,
+   "guillemet ouvrant": 19,
+   "guillemet fermant": 19,
+   "deux-points": 17,
+   "point-virgule, exclamation, interrogation": 6
+  },
+  "09-on-m-a-blesse.md": {
+   "apostrophe": 130,
+   "guillemet ouvrant": 19,
+   "guillemet fermant": 19,
+   "point-virgule, exclamation, interrogation": 5,
+   "deux-points": 10
+  },
+  "10-le-pouce-et-l-ecran.md": {
+   "apostrophe": 102,
+   "guillemet ouvrant": 13,
+   "guillemet fermant": 13,
+   "espace insécable dans les références": 1,
+   "deux-points": 13,
+   "point-virgule, exclamation, interrogation": 4
+  },
+  "11-l-amour-en-solde.md": {
+   "apostrophe": 139,
+   "guillemet ouvrant": 24,
+   "guillemet fermant": 24,
+   "deux-points": 9,
+   "point-virgule, exclamation, interrogation": 4
+  },
+  "12-broutage-paris-et-fumee.md": {
+   "apostrophe": 116,
+   "guillemet ouvrant": 27,
+   "guillemet fermant": 27,
+   "deux-points": 20,
+   "point-virgule, exclamation, interrogation": 19
+  },
+  "13-la-loi-de-la-bande.md": {
+   "apostrophe": 136,
+   "guillemet ouvrant": 23,
+   "guillemet fermant": 23,
+   "deux-points": 21,
+   "point-virgule, exclamation, interrogation": 10
+  },
+  "14-il-n-est-jamais-trop-tard.md": {
+   "apostrophe": 141,
+   "guillemet ouvrant": 27,
+   "guillemet fermant": 27,
+   "deux-points": 23,
+   "espace insécable dans les références": 1,
+   "point-virgule, exclamation, interrogation": 10
+  },
+  "15-debout-au-milieu-de-babylone.md": {
+   "apostrophe": 101,
+   "guillemet ouvrant": 17,
+   "guillemet fermant": 17,
+   "deux-points": 22,
+   "point-virgule, exclamation, interrogation": 4
+  },
+  "16-voir-ecouter-agir.md": {
+   "apostrophe": 126,
+   "point-virgule, exclamation, interrogation": 11,
+   "guillemet ouvrant": 36,
+   "guillemet fermant": 36,
+   "espace insécable dans les références": 1,
+   "deux-points": 21
+  },
+  "17-corriger-sans-ecraser.md": {
+   "apostrophe": 150,
+   "guillemet ouvrant": 26,
+   "guillemet fermant": 26,
+   "deux-points": 17,
+   "point-virgule, exclamation, interrogation": 10
+  },
+  "18-il-faut-tout-un-village.md": {
+   "apostrophe": 91,
+   "deux-points": 13,
+   "guillemet ouvrant": 8,
+   "guillemet fermant": 8,
+   "point-virgule, exclamation, interrogation": 5
+  },
+  "19-epilogue.md": {
+   "apostrophe": 70,
+   "guillemet ouvrant": 4,
+   "guillemet fermant": 4,
+   "deux-points": 1,
+   "point-virgule, exclamation, interrogation": 1
+  },
+  "20-que-lire-quand.md": {
+   "apostrophe": 22,
+   "espace insécable dans les références": 16,
+   "deux-points": 4
+  }
+ }
+}
