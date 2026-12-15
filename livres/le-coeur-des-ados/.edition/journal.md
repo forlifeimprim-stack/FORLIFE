@@ -2,3 +2,4 @@
 
 - 15/12/2026 : l'auteur demande à l'équipe d'édition un PDF final unique, de la 1re à la 4e de couverture, avec la biographie de « Planifier mon année ». Akissi lance T01 (Amenan).
 - 15/12/2026 : T01 (Amenan) et T02 (Affoué) terminés. Akissi applique Q3, Q5, Q7, Q8 (erreurs de rédaction) dans les originaux et les copies corrigées, recompose : 150 pages, sommaire vérifié, polices incorporées, aucun tiret de ponctuation. Restent pour l'auteur : versets NFC (Q1, Q2, Q4, Q6), texte du plat 4, couverture. T03 (épreuves) après ses réponses.
+- 15/12/2026 : folios du sommaire alignés à droite (colonne fixe, même style), à la demande de l'auteur.

@@ -345,15 +345,25 @@ section.sommaire ol {
   line-height: 1.2;
 }
 section.sommaire li { margin: 0 0 0.9mm 0; hyphens: manual; }
+section.sommaire li { position: relative; }
 section.sommaire a {
   color: inherit;
   text-decoration: none;
   display: block;
+  padding-right: 12mm;
 }
+/* Folios en colonne fixe à droite, même style partout, pour qu'ils s'alignent quel que soit le type d'entrée */
 section.sommaire a::after {
   content: target-counter(attr(href), page);
-  float: right;
-  margin-left: 3mm;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 10mm;
+  text-align: right;
+  text-indent: 0;
+  font: normal 400 9pt "Garamond Livre";
+  font-variant-numeric: tabular-nums lining-nums;
+  color: var(--encre);
 }
 .som-piece { font-style: italic; margin-top: 1.8mm !important; }
 .som-partie { margin-top: 3mm !important; }
