@@ -2,8 +2,10 @@
 """Compose le PDF de lecture unique de « Le cœur des ados ».
 
 Ordre : plat 1, intérieur (faux-titre, titre, mentions, sommaire, texte), plat 4.
-Usage, depuis le dossier .edition : python3 fabrication/composer.py
+Usage, depuis le dossier .edition : python3 fabrication/composer.py [--piste b]
+Sans option, plats de la piste A ; avec --piste b, plats de la piste B dans un PDF à part.
 """
+import argparse
 import re
 import shutil
 import subprocess
@@ -25,6 +27,12 @@ POLICES = EDITION / "fabrication" / "polices"
 COUVERTURE = EDITION / "couverture"
 CHARTE_CSS = EDITION / "charte" / "interieur.css"
 SORTIE_PDF = EDITION / "sortie" / "le-coeur-des-ados-lecture.pdf"
+SORTIE_PDF_PISTE_B = EDITION / "sortie" / "le-coeur-des-ados-lecture-piste-b.pdf"
+# piste : (plat 1, plat 4, PDF produit), noms des sources HTML dans couverture/
+PISTES = {
+    "a": ("plat1", "plat4", SORTIE_PDF),
+    "b": ("plat1-piste-b", "plat4-piste-b", SORTIE_PDF_PISTE_B),
+}
 INTERIEUR_PDF = EDITION / "fabrication" / "interieur.pdf"
 
 TITRE = "Le cœur des ados"
@@ -373,7 +381,7 @@ def rendre_plat(nom: str, polices: FontConfiguration) -> Path:
     return cible
 
 
-def assembler(plat1: Path, plat4: Path) -> int:
+def assembler(plat1: Path, plat4: Path, cible: Path) -> int:
     # on part de l'intérieur pour garder ses destinations nommées (liens du sommaire) et ses signets
     with pikepdf.open(plat1) as p1, pikepdf.open(INTERIEUR_PDF) as livre, pikepdf.open(plat4) as p4:
         nb_interieur = len(livre.pages)
@@ -398,21 +406,26 @@ def assembler(plat1: Path, plat4: Path) -> int:
         livre.docinfo["/Title"] = TITRE
         livre.docinfo["/Author"] = AUTEUR
         livre.docinfo["/Subject"] = SOUS_TITRE
-        SORTIE_PDF.parent.mkdir(exist_ok=True)
-        livre.save(SORTIE_PDF)
+        cible.parent.mkdir(exist_ok=True)
+        livre.save(cible)
         return len(livre.pages)
 
 
 def main() -> None:
+    arguments = argparse.ArgumentParser(description="Compose le PDF de lecture.")
+    arguments.add_argument("--piste", choices=sorted(PISTES), default="a",
+                           help="piste de couverture (a par défaut)")
+    piste = arguments.parse_args().piste
+    nom_plat1, nom_plat4, cible = PISTES[piste]
     if not shutil.which("pandoc"):
         sys.exit("pandoc introuvable")
     preparer_polices()
     polices = FontConfiguration()
     rendre_interieur(polices)
-    plat1 = rendre_plat("plat1", polices)
-    plat4 = rendre_plat("plat4", polices)
-    total = assembler(plat1, plat4)
-    print(f"{SORTIE_PDF.relative_to(EDITION)} : {total} pages")
+    plat1 = rendre_plat(nom_plat1, polices)
+    plat4 = rendre_plat(nom_plat4, polices)
+    total = assembler(plat1, plat4, cible)
+    print(f"{cible.relative_to(EDITION)} : {total} pages")
 
 
 if __name__ == "__main__":

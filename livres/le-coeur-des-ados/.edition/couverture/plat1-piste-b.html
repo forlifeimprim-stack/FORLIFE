@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le cœur des ados, plat 1, piste B</title>
+<style>
+  @page { size: 140mm 210mm; margin: 0; }
+  html, body { margin: 0; }
+  body {
+    width: 140mm; height: 210mm;
+    position: relative;
+    background: #4A1A17;
+    color: #F6E9CF;
+    font-family: "Garamond Livre";
+  }
+  .titre {
+    position: absolute; top: 14mm; left: 0; width: 140mm;
+    text-align: center; margin: 0;
+    font-family: "Fraunces Livre"; font-weight: 800;
+    color: #F6E9CF;
+    line-height: 0.95;
+  }
+  .titre .haut { display: block; font-size: 46pt; letter-spacing: -0.01em; }
+  .titre .bas {
+    display: block; font-size: 36pt; font-style: italic; font-weight: 600;
+    color: #D99A2B; margin-top: 1.5mm;
+  }
+  .sous-titre {
+    position: absolute; top: 52mm; left: 0; width: 140mm; text-align: center; margin: 0;
+  }
+  .sous-titre span {
+    display: inline-block;
+    background: #D99A2B; color: #4A1A17;
+    font-family: "Fraunces Livre"; font-style: italic; font-weight: 600;
+    font-size: 11pt;
+    padding: 1.6mm 6mm 2mm 6mm;
+    border-radius: 6mm;
+  }
+  .illustration {
+    position: absolute; top: 62mm; left: 0; width: 140mm; height: 120mm; display: block;
+  }
+  .frise {
+    position: absolute; top: 182mm; left: 0; width: 140mm; height: 4mm;
+    background: url("frise.svg") repeat-x; background-size: auto 4mm;
+  }
+  .bandeau {
+    position: absolute; top: 186mm; left: 0; width: 140mm; height: 24mm;
+    background: #2B0E0C;
+  }
+  .auteur {
+    position: absolute; top: 195mm; left: 0; width: 140mm; text-align: center; margin: 0;
+    color: #F6E9CF; font-weight: 600; font-size: 10pt; letter-spacing: 0.28em;
+  }
+</style>
+</head>
+<body>
+  <h1 class="titre"><span class="haut">Le cœur</span><span class="bas">des ados</span></h1>
+  <p class="sous-titre"><span>La voix des sans-voix</span></p>
+  <img class="illustration" src="illustration-piste-b.svg" alt="">
+  <div class="frise"></div>
+  <div class="bandeau"></div>
+  <p class="auteur">KOUADIO KOFFI ELISÉE</p>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="240" viewBox="0 0 280 240">
+  <!-- piste B : chambre dans la pénombre, porte entrouverte, rai de lumière sur le sol,
+       ado assis de dos face à la porte, lettre pliée posée près de lui, main du parent sur la porte -->
+  <rect width="280" height="240" fill="#4A1A17"/>
+  <rect y="176" width="280" height="64" fill="#3A1310"/>
+  <!-- encadrement et porte -->
+  <rect x="148" y="22" width="72" height="156" fill="#5A221E"/>
+  <rect x="154" y="28" width="60" height="150" fill="#D99A2B"/>
+  <rect x="160" y="28" width="54" height="150" fill="#F6E9CF"/>
+  <polygon points="154,28 196,22 196,184 154,178" fill="#2B0E0C"/>
+  <polygon points="160,40 190,36 190,94 160,96" fill="#361210"/>
+  <polygon points="160,106 190,104 190,168 160,170" fill="#361210"/>
+  <circle cx="191" cy="128" r="2.6" fill="#D99A2B"/>
+  <!-- main du parent posée sur le chant de la porte : paume dans la lumière, doigts côté chambre -->
+  <path d="M199,86 Q214,84 215,94 V108 Q213,116 201,113 Z" fill="#7A4A2E"/>
+  <g fill="#6B3D25">
+    <rect x="190" y="87" width="14" height="5" rx="2.5"/>
+    <rect x="189" y="93" width="15" height="5" rx="2.5"/>
+    <rect x="189" y="99" width="15" height="5" rx="2.5"/>
+    <rect x="190.5" y="105" width="13" height="4.6" rx="2.3"/>
+  </g>
+  <!-- lumière qui s'étale sur le sol jusqu'au premier plan -->
+  <polygon points="196,184 214,178 220,178 196,240 30,240" fill="#D99A2B"/>
+  <polygon points="200,182 214,178 216,178 168,240 70,240" fill="#F2D9A5"/>
+  <!-- ombre de l'ado, portée vers nous -->
+  <polygon points="70,232 150,232 140,240 52,240" fill="#B57A1E"/>
+  <!-- lettre pliée en quatre, cœur rouge -->
+  <g transform="translate(150,208) rotate(-10)">
+    <rect x="0" y="0" width="34" height="24" fill="#FFF7E6"/>
+    <path d="M17,0 V24 M0,12 H34" stroke="#D99A2B" stroke-width="1"/>
+    <path d="M17,17 C11,13 8,10.5 8,8 C8,6 9.6,4.6 11.6,4.6 C13.4,4.6 15,5.6 17,7.6 C19,5.6 20.6,4.6 22.4,4.6 C24.4,4.6 26,6 26,8 C26,10.5 23,13 17,17 Z" fill="#A8322D"/>
+  </g>
+  <!-- ado assis de dos, épaules rentrées, face à la porte -->
+  <path d="M66,240 C62,220 64,200 72,190 C80,181 94,176 110,176 C126,176 140,181 148,190 C156,200 158,220 154,240 Z" fill="#8E2824"/>
+  <path d="M148,190 C156,200 158,220 154,240 L149,240 C152,220 150,202 143,192 Z" fill="#C24A3E"/>
+  <path d="M66,240 C63,226 64,212 68,202 L76,205 C73,215 73,228 75,240 Z" fill="#7A221F"/>
+  <path d="M102,166 H118 V180 Q110,184 102,180 Z" fill="#4E2B1A"/>
+  <ellipse cx="90.5" cy="152" rx="3.8" ry="5.6" fill="#4E2B1A"/>
+  <ellipse cx="129.5" cy="152" rx="3.8" ry="5.6" fill="#6B3D25"/>
+  <path d="M131,147.4 Q133.6,152 131,156.6" fill="none" stroke="#B57A1E" stroke-width="1.2" stroke-linecap="round"/>
+  <ellipse cx="110" cy="150" rx="19.5" ry="21" fill="#4E2B1A"/>
+  <path d="M90.6,149 C90,136 98,128.6 110,128.6 C122,128.6 130,136 129.4,149 C129,158 126,164 121,167 Q110,170 99,167 C94,164 91,158 90.6,149 Z" fill="#1C0D0A"/>
+  <!-- lumière de la porte qui accroche le côté droit de la tête -->
+  <path d="M118,129.6 C126,132 130,139 129.4,149 C129,157 126.4,163 121.4,166.6 C126,160.4 127.8,155 127.8,148.4 C127.8,140 124,133.4 118,129.6 Z" fill="#B57A1E"/>
+  <rect y="238" width="280" height="2" fill="#3A1310"/>
+</svg>
