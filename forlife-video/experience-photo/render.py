@@ -11,8 +11,8 @@ from playwright.async_api import async_playwright
 HERE = Path(__file__).parent
 URL = "http://localhost:8772/" + os.environ.get("PAGE", "experience.html")
 FPS, SUB, SHUTTER = 30, 3, 0.5
-T = float(os.environ.get("DUR", "35.6"))
-CUTS = [float(x) for x in os.environ.get("CUTS", "3.6,4.8,6.0,7.2,8.4,9.6,10.8,12.0,13.2,14.4,15.6,20.85,22.7,24.95").split(",")]
+T = float(os.environ.get("DUR", "38.0"))
+CUTS = [float(x) for x in os.environ.get("CUTS", "3.6,4.8,6.0,7.2,8.4,9.6,10.8,12.0,13.2,14.4,15.6,16.8,18.0,23.8,25.65,27.9").split(",")]
 W, H = 1080, 1920
 ARGS = ["--deterministic-mode", "--run-all-compositor-stages-before-draw", "--disable-threaded-animation",
         "--disable-checker-imaging", "--font-render-hinting=none", "--force-color-profile=srgb"]
