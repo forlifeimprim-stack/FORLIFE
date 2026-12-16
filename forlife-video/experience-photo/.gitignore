@@ -1,0 +1,7 @@
+assets/
+out/
+sub/
+probe/
+audio/
+vo/
+*.log

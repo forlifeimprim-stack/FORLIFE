@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Forlife Com · L'expérience photo</title>
+<link rel="stylesheet" href="brand/fonts/local.css">
+<style>
+:root{--brun:#2D1C14;--brunF:#1A0F0A;--creme:#F7F2EA;--orange:#E2742A}
+html,body{margin:0;background:#111}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--brunF);font-family:'Poppins',sans-serif;color:var(--creme)}
+.layer{position:absolute;inset:0;visibility:hidden;overflow:hidden}
+.abs{position:absolute}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.m{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .04em}
+.m>span{display:inline-block}
+.center{left:0;right:0;text-align:center}
+.script{font-family:'Kaushan',cursive;font-weight:400;color:var(--orange)}
+.caps{font-weight:900;letter-spacing:-.01em;line-height:1.02}
+.pill{border-radius:999px}
+.br{position:absolute;width:86px;height:86px;border-color:rgba(247,242,234,.9);border-style:solid;border-width:0}
+.chip{display:flex;align-items:center;gap:18px;height:92px;padding:0 34px 0 14px;border-radius:999px;background:rgba(26,15,10,.82);font-weight:800;font-size:46px;box-shadow:0 12px 30px rgba(0,0,0,.35);margin-bottom:18px;width:max-content}
+.chip i{display:flex;align-items:center;justify-content:center;width:66px;height:66px;border-radius:50%;background:var(--orange)}
+#hud{position:fixed;left:8px;top:8px;color:#fff;font:14px monospace;z-index:99}
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- vidéo -->
+  <div id="vid" class="abs" style="inset:0;z-index:1;overflow:hidden">
+    <img id="v" class="full">
+  </div>
+  <!-- dégradés de lisibilité -->
+  <div id="shadeB" class="abs" style="left:0;right:0;bottom:0;height:900px;z-index:2;background:linear-gradient(rgba(26,15,10,0),rgba(26,15,10,.55) 45%,rgba(26,15,10,.88))"></div>
+  <div id="shadeT" class="abs" style="left:0;right:0;top:0;height:420px;z-index:2;background:linear-gradient(rgba(26,15,10,.55),rgba(26,15,10,0))"></div>
+
+  <!-- viseur -->
+  <div id="vf" class="layer" style="z-index:4">
+    <div class="br" style="left:60px;top:150px;border-left-width:6px;border-top-width:6px;border-top-left-radius:14px"></div>
+    <div class="br" style="right:60px;top:150px;border-right-width:6px;border-top-width:6px;border-top-right-radius:14px"></div>
+    <div class="br" style="left:60px;bottom:150px;border-left-width:6px;border-bottom-width:6px;border-bottom-left-radius:14px"></div>
+    <div class="br" style="right:60px;bottom:150px;border-right-width:6px;border-bottom-width:6px;border-bottom-right-radius:14px"></div>
+    <div class="abs" style="left:96px;top:186px;font-size:30px;font-weight:700;letter-spacing:.08em;display:flex;align-items:center;gap:14px"><span id="rec" class="pill" style="width:24px;height:24px;background:#E5322D;display:inline-block"></span>REC</div>
+    <div class="abs" style="right:96px;top:186px;font-size:28px;font-weight:600;letter-spacing:.06em;opacity:.9">ISO 100 · 1/200 · f/2.8</div>
+    <div id="img" class="abs" style="right:96px;bottom:186px;font-size:28px;font-weight:600;letter-spacing:.06em;opacity:.9">IMG 001</div>
+    <div id="af" class="abs" style="left:0;top:0;width:220px;height:220px;border:4px solid rgba(247,242,234,.95);border-radius:10px">
+      <div class="abs" style="left:96px;top:96px;width:20px;height:20px;border-radius:50%;background:var(--orange)"></div>
+    </div>
+  </div>
+
+  <!-- titres -->
+  <div id="tx" class="layer" style="z-index:6">
+    <!-- accroche -->
+    <div id="h0" class="abs center caps" style="top:1180px;font-size:200px" data-split>VIVEZ</div>
+    <div id="h1" class="abs center script" style="top:1365px;font-size:150px;line-height:1.2" data-split>l'expérience</div>
+    <div id="h2" class="abs center caps" style="top:1545px;font-size:132px" data-split>PHOTO<span style="color:var(--orange)">.</span></div>
+    <!-- coulisses -->
+    <div id="b0" class="abs caps" style="left:80px;top:1410px;font-size:104px" data-split>UN VRAI STUDIO<span style="color:var(--orange)">.</span></div>
+    <div id="b1" class="abs script" style="left:86px;top:1540px;font-size:96px;line-height:1.25" data-split>une lumière maîtrisée</div>
+    <div id="b2" class="abs caps" style="left:80px;top:1350px;font-size:96px" data-split>UN PHOTOGRAPHE</div>
+    <div id="b3" class="abs script" style="left:86px;top:1462px;font-size:96px;line-height:1.25" data-split>qui vous guide,</div>
+    <div id="b4" class="abs caps" style="left:80px;top:1600px;font-size:76px;color:var(--creme)" data-split>pose après pose<span style="color:var(--orange)">.</span></div>
+    <!-- émotions -->
+    <div id="c0" class="abs center caps" style="top:1400px;font-size:132px" data-split>DES ÉMOTIONS</div>
+    <div id="c1" class="abs center script" style="top:1540px;font-size:140px;line-height:1.2" data-split>vraies.</div>
+    <div id="c2" class="abs center caps" style="top:1400px;font-size:104px" data-split>DES SOUVENIRS</div>
+    <div id="c3" class="abs center script" style="top:1522px;font-size:126px;line-height:1.2" data-split>pour la vie.</div>
+    <!-- révélation -->
+    <div id="d0" class="abs center caps" style="top:1400px;font-size:120px" data-split>VOS PHOTOS<span style="color:var(--orange)">,</span></div>
+    <div id="d1" class="abs center script" style="top:1532px;font-size:120px;line-height:1.2" data-split>choisies ensemble.</div>
+  </div>
+
+  <!-- témoignage -->
+  <div id="tm" class="layer" style="z-index:7">
+    <div id="tmTag" class="abs" style="left:70px;top:150px;display:flex;align-items:center;gap:20px;background:var(--orange);color:var(--brunF);padding:16px 34px 16px 22px;border-radius:999px;font-weight:800;font-size:38px;letter-spacing:.06em">
+      <svg viewBox="0 0 24 24" width="44" height="44"><path fill="#1A0F0A" d="M12 3a4 4 0 0 1 4 4v4a4 4 0 0 1-8 0V7a4 4 0 0 1 4-4zm7 8a7 7 0 0 1-6 6.9V21h-2v-3.1A7 7 0 0 1 5 11h2a5 5 0 0 0 10 0z"/></svg>
+      ELLE A VÉCU L'EXPÉRIENCE
+    </div>
+    <div id="chips" class="abs" style="left:70px;top:290px">
+      <div class="chip" id="k0"><i><svg viewBox="0 0 24 24" width="40" height="40"><path fill="none" stroke="#1A0F0A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Maquillage</div>
+      <div class="chip" id="k1"><i><svg viewBox="0 0 24 24" width="40" height="40"><path fill="none" stroke="#1A0F0A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Photos</div>
+      <div class="chip" id="k2"><i><svg viewBox="0 0 24 24" width="40" height="40"><path fill="none" stroke="#1A0F0A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Accueil</div>
+    </div>
+    <div id="quoteMark" class="abs pill" style="left:70px;top:1350px;width:120px;height:10px;background:var(--orange);transform-origin:0 50%"></div>
+    <div id="subs" class="abs center" style="top:1390px;padding:0 70px"></div>
+  </div>
+
+  <!-- appel à l'action -->
+  <div id="cta" class="layer" style="z-index:8;background:var(--brunF)">
+    <img id="ctaV" class="full" style="filter:blur(14px) brightness(.55) saturate(1.1)">
+    <div class="abs" style="inset:0;background:radial-gradient(90% 60% at 50% 42%,rgba(45,28,20,.55),rgba(26,15,10,.92))"></div>
+    <div id="ctaCam" class="abs" style="inset:0">
+      <img id="cLogo" class="abs" src="brand/logo_dark.png" style="left:190px;top:240px;width:700px;transform-origin:50% 50%">
+      <div id="e0" class="abs center caps" style="top:600px;font-size:150px" data-split>RÉSERVEZ</div>
+      <div id="e1" class="abs center script" style="top:760px;font-size:118px;line-height:1.2" data-split>votre séance photo</div>
+      <div class="abs center" style="top:990px"><div id="ePill" class="pill" style="display:inline-flex;align-items:center;gap:26px;background:var(--orange);color:var(--brunF);padding:22px 52px 22px 26px;box-shadow:0 22px 50px rgba(226,116,42,.35)">
+        <div class="pill" style="width:104px;height:104px;background:var(--brunF);display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="62" height="62"><path id="waPath" fill="#F7F2EA"/></svg></div>
+        <div style="text-align:left"><div style="font-size:30px;font-weight:800;letter-spacing:.12em">APPEL &amp; WHATSAPP</div><div id="eNum" style="font-size:76px;font-weight:900;line-height:1.05;white-space:nowrap"></div></div>
+      </div></div>
+      <div class="abs center" id="e3" style="top:1250px;font-size:52px;font-weight:800;line-height:1.2"><span id="ePin" style="display:inline-block;vertical-align:-8px;margin-right:12px"><svg viewBox="0 0 24 24" width="56" height="56"><path fill="#E2742A" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z"/></svg></span><span data-split id="e3t">Bingerville Freeworld</span></div>
+      <div class="abs center" id="e4" style="top:1330px;font-size:40px;font-weight:500;line-height:1.2;color:rgba(247,242,234,.85)" data-split>derrière l'école Morning Glory School</div>
+      <div class="abs pill" id="eLine" style="left:440px;top:1440px;width:200px;height:8px;background:var(--orange)"></div>
+      <div class="abs center script" id="e5" style="top:1495px;font-size:64px;line-height:1.25;color:var(--creme);white-space:nowrap" data-split>Chaque moment mérite sa lumière.</div>
+      <div class="abs center" id="e6" style="top:1640px;font-size:40px;font-weight:700;letter-spacing:.04em;color:rgba(247,242,234,.9)" data-split>@forlifecom</div>
+    </div>
+  </div>
+
+  <!-- obturateur / flash / iris -->
+  <div id="shut" class="abs" style="inset:0;z-index:20;pointer-events:none">
+    <div id="sh1" class="abs" style="left:0;right:0;top:0;height:960px;background:#0B0705"></div>
+    <div id="sh2" class="abs" style="left:0;right:0;bottom:0;height:960px;background:#0B0705"></div>
+  </div>
+  <div id="flash" class="abs" style="inset:0;z-index:21;background:#FFF8EE;opacity:0;pointer-events:none"></div>
+  <div id="iris" class="abs pill" style="z-index:22;left:540px;top:960px;width:10px;height:10px;background:var(--orange);visibility:hidden"></div>
+</div>
+<div id="hud"></div>
+<script>
+// ---- grille : 100 BPM, temps = 0,6 s, mesures à 1,2 + 2,4k ----
+const S = { drop: 3.6, B2: 4.8, B3: 6.0, B4: 7.2, C1: 8.4, C2: 9.6, C3: 10.8, C4: 12.0, D1: 13.2, D2: 14.4, T1: 15.6, X: 20.85, Xe: 22.7, T3: 24.95, CTA: 27.6, END: 35.6 };
+const T = S.END, FPS = 30;
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lin = (t, a, b) => clamp((t - a) / (b - a));
+const io = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const out = x => 1 - Math.pow(1 - clamp(x), 3);
+const o5 = x => 1 - Math.pow(1 - clamp(x), 5);
+const inn = x => Math.pow(clamp(x), 3);
+function step(tau, f = 2, z = .8) {
+  if (tau <= 0) return 0;
+  const w = 2 * Math.PI * f, wd = w * Math.sqrt(1 - z * z);
+  return 1 - Math.exp(-z * w * tau) * (Math.cos(wd * tau) + z * w / wd * Math.sin(wd * tau));
+}
+const lerp = (a, b, k) => a + (b - a) * k;
+const logLerp = (a, b, k) => Math.exp(lerp(Math.log(a), Math.log(b), k));
+const vis = (el, on) => { el.style.visibility = on ? 'visible' : 'hidden'; };
+
+document.querySelectorAll('[data-split]').forEach(el => {
+  const walk = node => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(p => {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+          const m = document.createElement('span'); m.className = 'm';
+          const i = document.createElement('span'); i.textContent = p; m.appendChild(i); frag.appendChild(m);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1 && !n.classList.contains('m')) walk(n);
+    });
+  };
+  walk(el);
+});
+// mot à mot : entrée t0, sortie t1 (le texte repart vers le haut)
+function rise(el, t, t0, t1 = 1e9, { dur = .6, st = .055 } = {}) {
+  const on = t >= t0 - .05 && t < t1 + .5;
+  el.style.visibility = on ? 'visible' : 'hidden';
+  if (!on) return;
+  el.querySelectorAll('.m>span').forEach((s, i) => {
+    const k = o5(lin(t, t0 + i * st, t0 + i * st + dur));
+    const q = inn(lin(t, t1 + i * .03, t1 + i * .03 + .3));
+    s.style.transform = `translateY(${(1 - k) * 110 - q * 110}%) rotate(${(1 - k) * 6}deg)`;
+  });
+}
+
+// ---- plans vidéo : [début film, fin film, clip, images, zoom départ, zoom fin, origine] ----
+const CLIPS = { A: 120, B1: 45, B2: 45, B3: 45, B4: 45, C1: 45, C2: 45, C3: 45, C4: 45, D1: 45, D2: 45, T1: 143, T2: 120, T3: 57, X: 66, E: 270 };
+const SHOTS = [
+  [0, S.drop, 'A', 1.18, 1.04, '50% 40%', 0],
+  [S.drop, S.B2, 'B1', 1.12, 1.0, '50% 35%', 0],
+  [S.B2, S.B3, 'B2', 1.0, 1.1, '55% 40%', 0],
+  [S.B3, S.B4, 'B3', 1.12, 1.02, '50% 45%', 0],
+  [S.B4, S.C1, 'B4', 1.02, 1.12, '60% 40%', 0],
+  [S.C1, S.C2, 'C1', 1.16, 1.06, '62% 32%', 0],
+  [S.C2, S.C3, 'C2', 1.0, 1.14, '58% 52%', 0],
+  [S.C3, S.C4, 'C3', 1.14, 1.04, '70% 60%', 0],
+  [S.C4, S.D1, 'C4', 1.02, 1.12, '55% 55%', 0],
+  [S.D1, S.D2, 'D1', 1.0, 1.32, '50% 45%', 0],
+  [S.D2, S.T1, 'D2', 1.12, 1.02, '60% 45%', 0],
+  [S.T1, S.X, 'T1', 1.0, 1.06, '50% 30%', -0.2],
+  [S.X, S.Xe, 'X', 1.12, 1.02, '55% 55%', 0],
+  [S.Xe, S.T3, 'T2', 1.2, 1.24, '50% 30%', S.Xe - 20.8],
+  [S.T3, S.CTA, 'T3', 1.08, 1.12, '50% 30%', -0.05],
+];
+// T2 démarre à 20,8 dans le film (son), on reprend l'image au même instant après la coupe
+const pending = [];
+function clip(img, name, t, t0, rate = 1) {
+  const i = clamp(Math.floor((t - t0) * FPS * rate + 1e-6), 0, CLIPS[name] - 1);
+  const src = `assets/clips/${name}/${String(i).padStart(3, '0')}.jpg`;
+  if (img.dataset.src !== src) { img.dataset.src = src; img.src = src; pending.push(img.decode().catch(() => {})); }
+}
+
+// ---- sous-titres du témoignage (horodatage Whisper) ----
+const SUBS = [
+  [15.93, 18.45, 'Vraiment, j’ai de très bonnes impressions…', [3, 4, 5]],
+  [18.93, 20.43, 'depuis le maquillage,', [2]],
+  [20.91, 21.99, 'les photos,', [1]],
+  [22.18, 22.75, 'l’accueil…', [0]],
+  [22.75, 24.68, 'vraiment, je suis très très ravie !', [5]],
+  [25.10, 26.74, 'Je vous invite à y participer !', [3, 4]],
+];
+SUBS.forEach(([a, b, txt, hl], j) => {
+  const d = document.createElement('div'); d.id = 'sub' + j; d.className = 'abs center';
+  d.style.cssText = 'left:70px;right:70px;top:0;font-size:78px;font-weight:800;line-height:1.16;visibility:hidden;text-shadow:0 6px 24px rgba(0,0,0,.45)';
+  d.innerHTML = txt.split(' ').map((w, i) => `<span class="m"><span style="${hl.includes(i) ? 'color:var(--orange)' : ''}">${w}</span></span>`).join(' ');
+  $('subs').appendChild(d);
+});
+const CHIPT = [19.05, 20.95, 22.2];
+
+const NUM = '07 79 59 05 62';
+$('eNum').innerHTML = '+225 ' + [...NUM].map(c => c === ' ' ? '<span style="display:inline-block;width:.22em"></span>' : `<span class="m" style="padding:0"><span>${c}</span></span>`).join('');
+const waP = fetch('brand/whatsapp.path').then(r => r.text()).then(d => $('waPath').setAttribute('d', d.trim()));
+const ready = Promise.all([document.fonts.ready, waP, ...[...document.images].filter(i => i.src).map(i => i.decode().catch(() => {}))]);
+
+// cibles de l'autofocus par plan (x, y du centre)
+const AF = { A: [520, 560], B1: [600, 520], B2: [690, 560], B3: [470, 520], B4: [700, 640] };
+const CUTS = [S.drop, S.B2, S.B3, S.B4, S.C1, S.C2, S.C3, S.C4, S.D1, S.D2, S.T1, S.X, S.Xe, S.T3, S.CTA];
+
+window.seek = async (t) => {
+  pending.length = 0;
+  // ---- vidéo ----
+  const sh = SHOTS.find(s => t >= s[0] && t < s[1]) || SHOTS[SHOTS.length - 1];
+  const inCTA = t >= S.CTA;
+  vis($('vid'), !inCTA || t < S.CTA + .45);
+  if (sh) {
+    const [a, b, name, z0, z1, org, off] = sh;
+    clip($('v'), name, Math.min(t, b - 1e-3), a - off);
+    const p = lin(t, a, b);
+    // punch d'entrée sur la coupe (décroît), puis dérive lente
+    const punch = (1 - step(t - a, 2.4, .9)) * .05 * (a > 0 ? 1 : 0);
+    let z = logLerp(z0, z1, io(p) * .7 + p * .3) * (1 + punch);
+    // révélation écran : poussée forte dans l'écran
+    if (name === 'D1') z = logLerp(1.0, 1.45, inn(lin(t, a + .5, b + .05)) * .8 + p * .2);
+    $('v').style.transformOrigin = org;
+    $('v').style.transform = `scale(${z})`;
+    // pivot fouetté entre les plans émotion (flou de mouvement directionnel)
+    let blur = 0, dx = 0;
+    [S.C2, S.C3, S.C4].forEach(c => { const k = clamp(1 - Math.abs(t - c) / .12); if (k > 0) { blur = Math.max(blur, k * 14); dx += (t < c ? -1 : 1) * k * k * 90; } });
+    $('v').style.filter = blur > .5 ? `blur(${blur}px)` : 'none';
+    $('vid').style.transform = `translateX(${dx}px)`;
+  }
+  // dégradés
+  $('shadeB').style.opacity = inCTA ? 0 : 1;
+  $('shadeT').style.opacity = (t < S.C1 || (t >= S.T1 && t < S.CTA)) ? 1 : 0;
+
+  // ---- viseur (accroche + coulisses) ----
+  vis($('vf'), t < S.C1);
+  if (t < S.C1) {
+    $('rec').style.opacity = (Math.floor(t / .6) % 2 === 0) ? 1 : .25;
+    const n = 1 + CUTS.filter(c => t >= c).length * 7 + Math.floor(t / .3);
+    $('img').textContent = 'IMG ' + String(n).padStart(3, '0');
+    const name = sh ? sh[2] : 'A';
+    const [x, y] = AF[name] || [540, 600];
+    const a = sh ? sh[0] : 0;
+    const k = step(t - a - .05, 3.2, .7);
+    const fx = lerp(540, x, k) - 110, fy = lerp(800, y, k) - 110;
+    const sc = lerp(1.5, 1, step(t - a - .05, 3.2, .62));
+    $('af').style.transform = `translate(${fx}px,${fy}px) scale(${sc})`;
+    $('af').style.borderColor = k > .9 ? 'rgba(226,116,42,1)' : 'rgba(247,242,234,.95)';
+    $('vf').style.opacity = t < S.B4 + .9 ? 1 : 1 - lin(t, S.B4 + .9, S.C1);
+  }
+
+  // ---- titres ----
+  vis($('tx'), t < S.T1 + .5);
+  rise($('h0'), t, .25, S.drop - .35, { dur: .55 });
+  rise($('h1'), t, .75, S.drop - .3, { dur: .7, st: .04 });
+  rise($('h2'), t, 1.35, S.drop - .25, { dur: .55 });
+  rise($('b0'), t, S.drop + .2, S.B3 - .3);
+  rise($('b1'), t, S.B2 + .05, S.B3 - .25);
+  rise($('b2'), t, S.B3 + .2, S.C1 - .3);
+  rise($('b3'), t, S.B3 + .7, S.C1 - .28);
+  rise($('b4'), t, S.B4 + .25, S.C1 - .26);
+  rise($('c0'), t, S.C2 + .15, S.C3 + .9, { dur: .6 });
+  rise($('c1'), t, S.C2 + .55, S.C3 + .95, { dur: .7 });
+  rise($('c2'), t, S.C4 - .05, S.D1 - .3);
+  rise($('c3'), t, S.C4 + .3, S.D1 - .26, { dur: .7 });
+  rise($('d0'), t, S.D1 + .1, S.T1 - .3);
+  rise($('d1'), t, S.D1 + .45, S.T1 - .26, { dur: .7, st: .07 });
+  // dérive lente des titres (jamais figés)
+  $('tx').style.transform = `translateY(${-t * 3}px)`;
+
+  // ---- témoignage ----
+  vis($('tm'), t >= S.T1 && t < S.CTA + .2);
+  if (t >= S.T1 && t < S.CTA + .2) {
+    const g = step(t - (S.T1 + .25), 2.0, .8), gq = inn(lin(t, S.T3 - .4, S.T3 - .1));
+    $('tmTag').style.transform = `translateX(${(1 - g) * -900 - gq * 1000}px)`;
+    $('chips').style.visibility = 'inherit';
+    ['k0', 'k1', 'k2'].forEach((id, i) => {
+      const k = step(t - CHIPT[i], 2.4, .78), q = inn(lin(t, S.T3 - .3 + i * .05, S.T3 + i * .05));
+      $(id).style.transform = `translateX(${(1 - k) * -700 - q * 900}px) scale(${lerp(.8, 1, k)})`;
+      $(id).style.opacity = clamp(k * 3);
+      const ck = step(t - CHIPT[i] - .15, 3, .6);
+      $(id).querySelector('i').style.transform = `scale(${ck}) rotate(${(1 - ck) * -40}deg)`;
+    });
+    const qm = step(t - (S.T1 + .2), 1.8, .8);
+    $('quoteMark').style.opacity = .9 * clamp(qm) * (1 - lin(t, S.CTA - .4, S.CTA));
+    $('quoteMark').style.transform = `scaleX(${clamp(qm)})`;
+    SUBS.forEach(([a, b], j) => {
+      const el = $('sub' + j);
+      const nx = SUBS[j + 1] ? Math.min(SUBS[j + 1][0], b + .9) : b + .9;
+      const on = t >= a - .08 && t < nx;
+      el.style.visibility = on ? 'inherit' : 'hidden';
+      if (!on) return;
+      const words = el.querySelectorAll('.m>span');
+      words.forEach((s, i) => {
+        const tw = lerp(a, b, i / words.length) - .06;
+        const k = o5(lin(t, tw, tw + .32));
+        s.style.transform = `translateY(${(1 - k) * 100}%)`;
+        s.style.opacity = k;
+      });
+      const q = lin(t, nx - .14, nx);
+      el.style.opacity = 1 - q;
+      el.style.transform = `translateY(${-q * 30}px)`;
+    });
+  }
+
+  // ---- appel à l'action ----
+  vis($('cta'), inCTA);
+  if (inCTA) {
+    clip($('ctaV'), 'E', t, S.CTA);
+    $('ctaV').style.transform = `scale(${logLerp(1.15, 1.3, lin(t, S.CTA, T))})`;
+    const ir = io(lin(t, S.CTA - .32, S.CTA + .02));
+    $('cta').style.clipPath = t < S.CTA + .05 ? `circle(${ir * 1200}px at 540px 960px)` : 'none';
+    $('ctaCam').style.transform = `scale(${logLerp(1.0, 1.04, out(lin(t, S.CTA, T)))}) translateY(${-lin(t, S.CTA, T) * 16}px)`;
+    const lg = o5(lin(t, S.CTA + .15, S.CTA + .7));
+    $('cLogo').style.transform = `scaleY(${lerp(.014, 1, lg)})`; $('cLogo').style.opacity = clamp(lin(t, S.CTA + .1, S.CTA + .2));
+    rise($('e0'), t, S.CTA + .35, 1e9, { dur: .6, st: .03 });
+    rise($('e1'), t, S.CTA + .7, 1e9, { dur: .7 });
+    const pl = step(t - (S.CTA + 2.4), 2.2, .8);
+    $('ePill').style.transform = `translateY(${(1 - pl) * 120}px) scale(${lerp(.85, 1, pl)})`; $('ePill').style.opacity = clamp(pl * 2);
+    $('eNum').querySelectorAll('.m>span').forEach((s, i) => { const k = step(t - (S.CTA + 2.7 + i * .09), 2.6, .82); s.style.transform = `translateY(${(1 - k) * 110}%)`; });
+    const pk = step(t - (S.CTA + 3.9), 2.6, .75); $('ePin').style.transform = `translateY(${(1 - pk) * -60}px)`; $('ePin').style.opacity = clamp(pk * 2);
+    rise($('e3t'), t, S.CTA + 3.95); rise($('e4'), t, S.CTA + 4.25, 1e9, { st: .03 });
+    $('eLine').style.transform = `scaleX(${o5(lin(t, S.CTA + 4.6, S.CTA + 5.1))})`;
+    rise($('e5'), t, S.CTA + 5.0, 1e9, { dur: .8, st: .09 });
+    rise($('e6'), t, S.CTA + 5.9);
+    // battement léger du bouton sur les temps
+    const beat = ((t - 1.2) / .6) % 1;
+    $('ePill').style.filter = `brightness(${1 + .08 * Math.exp(-beat * 6) * (t > S.CTA + 3 ? 1 : 0)})`;
+  }
+
+  // ---- obturateur à l'accroche ----
+  const c1 = io(lin(t, S.drop - .22, S.drop - .02)), c2 = o5(lin(t, S.drop + .02, S.drop + .3));
+  const cl = t < S.drop ? c1 : 1 - c2;
+  $('sh1').style.transform = `translateY(${(cl - 1) * 960}px)`;
+  $('sh2').style.transform = `translateY(${(1 - cl) * 960}px)`;
+  // flashs de prise de vue
+  let fl = 0;
+  [S.drop + .02, S.C1, S.D1, S.T1].forEach((c, i) => { const d = t - c; if (d >= 0 && d < .4) fl = Math.max(fl, (i === 0 ? .55 : .75) * Math.exp(-d * 14)); });
+  [[.6, .28], [1.2, .22], [1.8, .3]].forEach(([c, g]) => { const d = t - c; if (d >= 0 && d < .3) fl = Math.max(fl, g * Math.exp(-d * 20)); });
+  $('flash').style.opacity = fl;
+  // iris orange vers l'appel à l'action
+  const ik = lin(t, S.CTA - .45, S.CTA + .05);
+  if (ik > 0 && ik < 1) {
+    const r = io(ik) * 1150 * 1.05;
+    vis($('iris'), true);
+    Object.assign($('iris').style, { width: 2 * r + 'px', height: 2 * r + 'px', left: 540 - r + 'px', top: 960 - r + 'px', opacity: 1 - lin(t, S.CTA - .05, S.CTA + .05) });
+  } else vis($('iris'), false);
+
+  await Promise.all(pending);
+  $('hud').textContent = t.toFixed(2) + ' s';
+};
+ready.then(async () => { await window.seek(0); window.ready = true; });
+let playing = false, cur = 0, last = 0;
+function loop(ts) { if (!playing) return; cur += (ts - last) / 1000; last = ts; if (cur >= T) cur = 0; window.seek(cur); requestAnimationFrame(loop); }
+addEventListener('keydown', e => {
+  if (e.code === 'Space') { playing = !playing; last = performance.now(); if (playing) requestAnimationFrame(loop); }
+  if (e.code === 'ArrowRight') { cur = Math.min(T, cur + 1 / FPS); window.seek(cur); }
+  if (e.code === 'ArrowLeft') { cur = Math.max(0, cur - 1 / FPS); window.seek(cur); }
+  if (e.code === 'KeyR') { cur = 0; window.seek(0); }
+});
+</script>
+</body>
+</html>
