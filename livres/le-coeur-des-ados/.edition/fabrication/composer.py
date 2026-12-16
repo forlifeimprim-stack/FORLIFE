@@ -2,8 +2,8 @@
 """Compose le PDF de lecture unique de « Le cœur des ados ».
 
 Ordre : plat 1, intérieur (faux-titre, titre, mentions, sommaire, texte), plat 4.
-Usage, depuis le dossier .edition : python3 fabrication/composer.py [--piste b]
-Sans option, plats de la piste A ; avec --piste b, plats de la piste B dans un PDF à part.
+Usage, depuis le dossier .edition : python3 fabrication/composer.py [--piste b|c]
+Sans option, plats de la piste A ; avec --piste b ou c, plats de cette piste dans un PDF à part.
 """
 import argparse
 import re
@@ -28,10 +28,13 @@ COUVERTURE = EDITION / "couverture"
 CHARTE_CSS = EDITION / "charte" / "interieur.css"
 SORTIE_PDF = EDITION / "sortie" / "le-coeur-des-ados-lecture.pdf"
 SORTIE_PDF_PISTE_B = EDITION / "sortie" / "le-coeur-des-ados-lecture-piste-b.pdf"
+SORTIE_PDF_PISTE_C = EDITION / "sortie" / "le-coeur-des-ados-lecture-piste-c.pdf"
 # piste : (plat 1, plat 4, PDF produit), noms des sources HTML dans couverture/
 PISTES = {
     "a": ("plat1", "plat4", SORTIE_PDF),
     "b": ("plat1-piste-b", "plat4-piste-b", SORTIE_PDF_PISTE_B),
+    # piste C : composition de la piste B refaite avec des photos réelles (droits/images.md)
+    "c": ("plat1-piste-c", "plat4-piste-b", SORTIE_PDF_PISTE_C),
 }
 INTERIEUR_PDF = EDITION / "fabrication" / "interieur.pdf"
 
