@@ -135,7 +135,7 @@ mus = np.tanh(mus * 1.2) / 1.2
 a = int(37.4 * SR); mus[a:] *= np.linspace(1, 0, N - a)[:, None] ** 2
 import os
 if os.environ.get('MUSIC2', '1') == '1':
-    m2 = np.fromfile('audio/music2.f32', np.float32).reshape(-1, 2)[:N]; mus = np.zeros((N, 2), np.float32); mus[:len(m2)] = m2 * 1.1
+    m2 = np.fromfile(os.environ.get('MUSICF', 'audio/music3.f32'), np.float32).reshape(-1, 2)[:N]; mus = np.zeros((N, 2), np.float32); mus[:len(m2)] = m2 * 1.25
 
 # ---------- voix off ----------
 def trim(v, th=.01):
