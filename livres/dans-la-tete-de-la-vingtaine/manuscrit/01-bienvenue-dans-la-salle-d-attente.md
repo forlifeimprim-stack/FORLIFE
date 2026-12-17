@@ -27,7 +27,7 @@ Si tu te reconnais dans ces lignes, assieds-toi un moment. Pas sur la chaise en 
 
 Je connais cette salle d'attente. J'y suis passé, moi aussi. Je me suis senti incompris, livré à moi-même, avec l'impression que les adultes parlaient une autre langue et que les jeunes de mon âge jouaient tous un rôle. Ce livre ne vient pas d'en haut. Il vient de quelqu'un qui se souvient très bien de ce que c'est.
 
-Pour toi qui as vingt ans, vingt-trois, vingt-six, vingt-neuf. Pour toi qui étais « l'avenir de la famille » et qui ne sais plus très bien si tu as un avenir. Pour toi qui souris sur tes photos et qui pleures dans la douche, là où personne n'entend. Pour toi qui as cru que la vie commencerait vraiment après le BAC, puis après la licence, puis après le master, et qui attends encore qu'elle commence.
+Ce livre est pour toi. Pour toi qui as vingt ans, vingt-trois, vingt-six, vingt-neuf. Pour toi qui étais « l'avenir de la famille » et qui ne sais plus très bien si tu as un avenir. Pour toi qui souris sur tes photos et qui pleures dans la douche, là où personne n'entend. Pour toi qui as cru que la vie commencerait vraiment après le BAC, puis après la licence, puis après le master, et qui attends encore qu'elle commence.
 
 On t'a préparé à beaucoup de choses. À l'école, on t'a appris à résoudre des équations, à conjuguer le passé simple et à réciter les capitales d'Europe. À l'église, on t'a appris les livres de la Bible dans l'ordre et les chants du dimanche. À la maison, on t'a appris à saluer les aînés, à faire la vaisselle et à ne pas répondre quand un adulte parle.
 
