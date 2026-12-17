@@ -131,4 +131,4 @@ Je ne sais toujours pas quand mon numéro sera appelé. Mais pour la première f
 
 Demain, je me lève tôt. Pas parce que j'ai un rendez-vous. Parce que je veux être debout quand la porte s'ouvrira.
 
-Seulement, je sais déjà ce qui va se passer au réveil. Je vais reprendre le téléphone. Et je vais revoir le mariage, le nouveau poste, le départ à l'aéroport. Le plus dur, dans la salle d'attente, ce n'est pas d'attendre. C'est de regarder les autres passer avant moi.
+Seulement, il y a une chose que la salle d'attente ne dit pas. Le jour où mon numéro sera appelé, il faudra que je me lève et que j'entre. Que je devienne un adulte, un vrai, avec tout ce que ça demande. Et cet adulte-là, celui qui m'attend derrière la porte, il me fait peur.
