@@ -1,6 +1,6 @@
 # Dans la tête de la vingtaine
 
-*Plan v1, 16/12/2026, proposé à l'auteur avant la rédaction complète.*
+*Plan v2, 17/12/2026, enrichi après l'écoute du premier épisode du podcast « Dans la tête d'une vingtenaire » de Bohoussou Jokébed Esther.*
 
 ## Le livre en quelques lignes
 
@@ -11,6 +11,15 @@
 - **Longueur visée :** environ 140 pages, 19 chapitres de 1 800 à 2 200 mots, soit environ 38 000 mots.
 - **Fil rouge :** Joseph, qui reçoit ses rêves à dix-sept ans et ne les voit s'accomplir qu'à trente. Treize ans de fosse, de prison et d'attente : toute la vingtaine. Il ouvre le livre (chapitre 1) et le referme (chapitre 19).
 - **Deuxième fil rouge, demandé par l'auteur :** les peurs et la question de l'identité. La peur de l'adulte qu'on devient, l'ado qu'on n'a pas fini de maîtriser et qui ressurgit, la question « qui suis-je ? » qui ne s'est pas réglée à dix-huit ans. Deux chapitres entiers y sont consacrés (2 et 3), et chaque chapitre du livre la reprend sous son angle : qui suis-je sans emploi, sans conjoint, après une chute, loin de la foi de mes parents.
+
+- **D'où vient le livre :** de l'expérience de l'auteur (s'être senti incompris et livré à lui-même à cet âge, et avoir compris que les choix de la vingtaine décident de ce qu'on devient : condamner son avenir ou devenir celui qu'on a toujours rêvé d'être) et du podcast « Dans la tête d'une vingtenaire » de Bohoussou Jokébed Esther, auquel le livre rend hommage (voir « Remerciements » ci-dessous).
+- **Être vraiment dans sa tête :** chaque chapitre s'ouvre sur ses pensées brutes, telles qu'elles tournent la nuit, sans filtre : ce qu'il voit sur les réseaux, ce qu'il répond aux tantes, ce qu'il n'ose dire à personne. Une fois une voix de garçon, une fois une voix de fille. Le but, comme le dit le podcast, est que le lecteur se dise : « Je ne suis pas seul. Je ne suis pas en retard. »
+- **Le narrateur ne parle pas d'en haut :** il ne joue pas l'adulte qui a tout réussi. Il dit « j'y suis passé », il dit la vérité sans enrober, puis il conseille, corrige et encourage.
+- **Thèmes que le podcast met en avant et que le livre reprend :** l'envers du décor (les paillettes des stories contre la réalité), la pression sociale et la pression du succès, la charge mentale, la peur de prendre les mauvaises décisions, le choc de découvrir que nos actes ont maintenant de vraies conséquences, le syndrome de l'imposteur, les relations, l'argent, la foi.
+
+## Remerciements (proposition)
+
+Une page au début ou à la fin du livre : « Ce livre doit son titre et une part de son souffle au podcast "Dans la tête d'une vingtenaire" de Bohoussou Jokébed Esther. À elle, et à tous les vingtenaires qui osent dire tout haut ce qui se passe dans leur tête. » À valider avec l'auteur, et avec elle avant publication.
 
 ## Prologue · Le message vocal qu'il n'a jamais envoyé
 
@@ -25,10 +34,10 @@ On prépare les enfants à l'école, les ados au BAC, les fiancés au mariage. M
 *Comprendre ce qui se passe dans la tête de la vingtaine.*
 
 1. **Bienvenue dans la salle d'attente.** Le diplôme est dans la chemise cartonnée, la vie est en suspens. Joseph de dix-sept à trente ans : le rêve, la fosse, la prison, l'oubli, puis le palais. L'attente n'est pas du temps perdu, c'est un atelier. *(Chapitre rédigé ci-dessous.)*
-2. **L'adulte qui me fait peur.** Peur de devenir comme papa, ou de ne jamais être à sa hauteur. Peur des responsabilités, de se tromper de vie, d'échouer devant tout le monde. Moïse au buisson ardent qui aligne les excuses : « Qui suis-je pour aller voir le Pharaon ? », et Dieu qui répond : « Je serai avec toi. » La peur n'est pas un signe qu'on n'est pas fait pour grandir ; elle se traverse.
+2. **L'adulte qui me fait peur.** Peur de devenir comme papa, ou de ne jamais être à sa hauteur. Peur des responsabilités, de se tromper de vie, d'échouer devant tout le monde. Le choc de découvrir que nos choix ont désormais de vraies conséquences, et la peur de prendre la mauvaise décision au point de n'en prendre aucune. La pression du succès : réussir vite, réussir fort, réussir devant tout le monde. Moïse au buisson ardent qui aligne les excuses : « Qui suis-je pour aller voir le Pharaon ? », et Dieu qui répond : « Je serai avec toi. » La peur n'est pas un signe qu'on n'est pas fait pour grandir ; elle se traverse.
 3. **L'ado que je n'ai pas laissé derrière moi.** Les colères d'avant, les blessures jamais soignées, les mauvaises habitudes prises à quinze ans, l'enfant qui réclame encore l'attention qu'on ne lui a pas donnée. On a changé d'âge, pas toujours de cœur. Paul : « Quand j'étais enfant, je parlais comme un enfant… devenu homme, j'ai abandonné ce qui était de l'enfant. » Faire la paix avec l'ado qu'on a été, sans le laisser conduire.
-4. **Tout le monde avance sauf moi.** La comparaison : les promotionnaires qui se marient, voyagent, « gèrent » sur les réseaux. Le Psaume 73 : Asaph qui envie les autres jusqu'au jour où il entre dans le sanctuaire. Ton chemin n'est pas en retard, il est à toi.
-5. **Qui suis-je quand je n'ai encore rien ?** Sans titre, sans salaire, sans mariage, sans maison : qui reste-t-il ? Gédéon caché dans le pressoir, que Dieu appelle « vaillant guerrier » avant qu'il ait rien fait. Ton identité ne se trouve pas dans ce que tu possèdes, ni dans ce que les autres disent de toi.
+4. **Tout le monde avance sauf moi.** La comparaison : les promotionnaires qui se marient, voyagent, « gèrent » sur les réseaux. Le Psaume 73 : Asaph qui envie les autres jusqu'au jour où il entre dans le sanctuaire. L'envers du décor : derrière chaque story pleine de paillettes, il y a quelqu'un qui doute aussi. Ton chemin n'est pas en retard, il est à toi.
+5. **Qui suis-je quand je n'ai encore rien ?** Sans titre, sans salaire, sans mariage, sans maison : qui reste-t-il ? Gédéon caché dans le pressoir, que Dieu appelle « vaillant guerrier » avant qu'il ait rien fait. Le syndrome de l'imposteur : avoir la place, et croire qu'on ne la mérite pas. Ton identité ne se trouve pas dans ce que tu possèdes, ni dans ce que les autres disent de toi.
 6. **Ce qui se passe dans ma tête la nuit.** Angoisse, tristesse profonde, idées noires, la « fatigue de vivre ». Élie sous le genêt qui demande à mourir, et Dieu qui répond par du pain, du sommeil et une voix douce. Ce n'est pas un manque de foi de demander de l'aide. Où trouver du secours.
 
 ## Deuxième partie · Les fardeaux qu'on porte en silence

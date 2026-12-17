@@ -9,17 +9,23 @@
 
 ## Bienvenue dans la salle d'attente
 
-Mon diplôme est dans une chemise cartonnée, sous le matelas, pour qu'il ne prenne pas la poussière. Je l'ai photocopié tellement de fois que la photocopieuse du quartier me salue par mon prénom.
+*Dans sa tête, à une heure du matin.*
 
-J'ai déposé des dossiers partout. J'ai passé le concours deux fois. La première fois, j'ai raté de peu. La deuxième fois aussi, mais de moins peu. On m'a dit : « L'année prochaine, c'est pour toi. » On me le dit chaque année.
+Encore un mariage sur mon fil d'actualité. Encore une promotionnaire qui « remercie Dieu pour le nouveau poste ». Encore un ami en photo devant l'aéroport. Tout le monde a l'air de savoir où il va. Moi, je fais défiler.
 
-Le matin, je me lève sans raison de me lever. Maman fait semblant de ne pas voir que je suis encore à la maison à dix heures. Papa ne dit rien, et son silence fait plus de bruit que ses colères d'avant. Mes petits frères m'appellent « le grand », et chaque fois, j'ai l'impression qu'ils se moquent.
+Mon diplôme est dans une chemise cartonnée, sous le matelas, pour qu'il ne prenne pas la poussière. Je l'ai photocopié tellement de fois que la photocopieuse du quartier me salue par mon prénom. J'ai passé le concours deux fois. Les deux fois, j'ai raté de peu. On m'a dit : « L'année prochaine, c'est pour toi. » On me le dit chaque année.
 
-J'ai vingt-trois ans. J'ai l'impression d'être assis dans une salle d'attente, avec un ticket dans la main, et que personne n'appelle jamais mon numéro.
+Et si je m'étais trompé de filière ? Et si j'avais dû écouter papa ? Ou au contraire ne pas l'écouter ? Et si chaque décision que je prends maintenant me suivait toute ma vie ? Avant, quand je faisais une bêtise, on me grondait et c'était fini. Maintenant, j'ai l'impression que chaque bêtise laisse une trace.
+
+Demain, je dois sourire. Dire à tantie que « ça avance ». Répondre « on est là » quand les amis demandent comment ça va. Personne ne voit l'envers du décor. Même moi, je n'ose pas le regarder trop longtemps.
+
+J'ai vingt-trois ans. J'ai l'impression d'être assis dans une salle d'attente, avec un ticket dans la main, et que personne n'appelle jamais mon numéro. Et le pire, c'est que je crois être le seul à ressentir ça.
 
 ⁂
 
-Si tu te reconnais dans ces lignes, assieds-toi un moment. Pas sur la chaise en plastique de la salle d'attente : ici, avec moi. Ce livre a été écrit pour toi.
+Si tu te reconnais dans ces lignes, assieds-toi un moment. Pas sur la chaise en plastique de la salle d'attente : ici, avec moi. Et laisse-moi te dire tout de suite la chose la plus importante : tu n'es pas le seul. Tu n'es pas la seule. Ce qui se passe dans ta tête se passe dans des milliers d'autres têtes, dans les mêmes chambres, aux mêmes heures de la nuit. Simplement, personne ne le poste.
+
+Je connais cette salle d'attente. J'y suis passé, moi aussi. Je me suis senti incompris, livré à moi-même, avec l'impression que les adultes parlaient une autre langue et que les jeunes de mon âge jouaient tous un rôle. Ce livre ne vient pas d'en haut. Il vient de quelqu'un qui se souvient très bien de ce que c'est.
 
 Pour toi qui as vingt ans, vingt-trois, vingt-six, vingt-neuf. Pour toi qui étais « l'avenir de la famille » et qui ne sais plus très bien si tu as un avenir. Pour toi qui souris sur tes photos et qui pleures dans la douche, là où personne n'entend. Pour toi qui as cru que la vie commencerait vraiment après le BAC, puis après la licence, puis après le master, et qui attends encore qu'elle commence.
 
@@ -118,6 +124,8 @@ Eh bien, la commande est arrivée. Elle est en train d'être livrée, en ce mome
 C'est une bonne nouvelle et une responsabilité. Une bonne nouvelle, parce que tu es maintenant capable de choses que tu ne pouvais pas faire à quinze ans : réfléchir loin, résister à une envie, construire un projet sur plusieurs années. Une responsabilité, parce que tu ne peux plus tout mettre sur le dos de l'âge. À quinze ans, on disait : « Il est jeune, il ne savait pas. » À vingt-cinq ans, on dit : « Il savait. »
 
 Les chercheurs remarquent aussi que les habitudes prises pendant la vingtaine ont tendance à rester. La manière dont tu gères ton argent, ton temps, ta colère, ton corps et ta foi entre vingt et trente ans, c'est souvent la manière dont tu les géreras pendant longtemps. Ce n'est pas une prison : on peut toujours changer, même à cinquante ans. Mais c'est beaucoup plus facile maintenant. Le ciment est encore frais. Ce que tu y poses aujourd'hui, ta vie entière va reposer dessus.
+
+C'est la vérité que j'aurais aimé entendre à ton âge : ce que tu fais de ces années-là décide en grande partie de qui tu vas devenir. Tu peux, sans t'en rendre compte, condamner ton avenir à petit feu, par mille petits choix de rien du tout. Ou tu peux, choix après choix, devenir la personne que tu as toujours rêvé d'être. Personne ne choisira à ta place.
 
 C'est pour cela que la vingtaine n'est pas une décennie « en attendant ». C'est la décennie des fondations. Celle où l'on décide, souvent sans le savoir, quel genre d'adulte on va devenir.
 
