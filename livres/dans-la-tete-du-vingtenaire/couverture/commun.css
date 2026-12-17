@@ -1,0 +1,13 @@
+@font-face { font-family: Fraunces; font-weight: 800; src: url('/home/user/FORLIFE/livres/dans-la-tete-du-vingtenaire/fabrication/polices/fraunces-800.ttf'); }
+@font-face { font-family: Fraunces; font-weight: 600; src: url('/home/user/FORLIFE/livres/dans-la-tete-du-vingtenaire/fabrication/polices/fraunces-600.ttf'); }
+@font-face { font-family: Fraunces; font-style: italic; src: url('/home/user/FORLIFE/livres/dans-la-tete-du-vingtenaire/fabrication/polices/fraunces-400-italique.ttf'); }
+@font-face { font-family: Garamond; src: url('/home/user/FORLIFE/livres/dans-la-tete-du-vingtenaire/fabrication/polices/garamond-400.ttf'); }
+@font-face { font-family: Garamond; font-weight: 600; src: url('/home/user/FORLIFE/livres/dans-la-tete-du-vingtenaire/fabrication/polices/garamond-600.ttf'); }
+html,body { margin:0; padding:0; }
+.plat { width:148mm; height:210mm; position:relative; overflow:hidden; background:#1c1412; }
+.plat img { position:absolute; display:block; }
+.t { position:absolute; left:0; right:0; text-align:center; }
+.sur { font-family: Garamond; font-weight:600; letter-spacing:0.22em; text-transform:uppercase; font-size:7.5pt; }
+.titre { font-family: Fraunces; font-weight:800; line-height:0.95; }
+.ss { font-family: Fraunces; font-style:italic; font-size:11pt; }
+.aut { font-family: Garamond; font-weight:600; letter-spacing:0.3em; text-transform:uppercase; font-size:9pt; }
