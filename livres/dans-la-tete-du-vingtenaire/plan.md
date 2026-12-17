@@ -1,4 +1,4 @@
-# Dans la tête de la vingtaine
+# Dans la tête du vingtenaire
 
 *Plan v2, 17/12/2026, enrichi après l'écoute du premier épisode du podcast « Dans la tête d'une vingtenaire » de Bohoussou Jokébed Esther.*
 
@@ -8,9 +8,10 @@
 - **Ce qu'il veut être :** un refuge et un miroir. Un livre qu'on ouvre quand tout va mal, qui dit la vérité sans écraser, qui conseille, qui corrige, qui encourage, et qui laisse toujours une porte ouverte vers l'espérance.
 - **Style et ton :** ceux de « Le cœur des ados » (ironie tendre, images de chez nous, récits bibliques racontés avec des yeux ivoiriens, pas d'exercices ni de questions de groupe, récit continu, chaque chapitre ouvre le suivant).
 - **Deux voix, décidées par l'auteur le 17/12 :** le **« je »** est le vingtenaire lui-même. C'est lui qui parle la plus grande partie du chapitre : ses pensées de la nuit, ce qu'il vit, ce qu'il comprend en lisant la Bible. Le **« tu »**, c'est l'auteur qui lui répond, après une petite étoile (⁂), pour conseiller, corriger et encourager. On entre dans sa tête, puis on lui parle.
+- **Une vision holistique, demandée par l'auteur le 17/12 :** le vingtenaire est regardé dans sa vie entière, pas seulement dans sa foi ou ses émotions. Le livre touche l'esprit (foi, sens, appel), l'âme (émotions, identité, santé mentale), le corps (santé, sommeil, alimentation, sport, sexualité), les relations (famille, amis, amour), le travail et les études, l'argent, et sa place dans la communauté et le pays. Le chapitre 19 rassemble ces chantiers en un seul plan de vie.
 - **Bible :** Nouvelle Français courant (citations à vérifier sur le texte avant publication, comme pour le livre des ados).
-- **Longueur visée :** environ 140 pages, 19 chapitres de 1 800 à 2 200 mots, soit environ 38 000 mots.
-- **Fil rouge :** Joseph, qui reçoit ses rêves à dix-sept ans et ne les voit s'accomplir qu'à trente. Treize ans de fosse, de prison et d'attente : toute la vingtaine. Il ouvre le livre (chapitre 1) et le referme (chapitre 19).
+- **Longueur visée :** environ 150 pages, 20 chapitres d'environ 2 000 mots, soit environ 42 000 mots.
+- **Fil rouge :** Joseph, qui reçoit ses rêves à dix-sept ans et ne les voit s'accomplir qu'à trente. Treize ans de fosse, de prison et d'attente : toute la vingtaine. Il ouvre le livre (chapitre 1) et le referme (chapitre 20).
 - **Deuxième fil rouge, demandé par l'auteur :** les peurs et la question de l'identité. La peur de l'adulte qu'on devient, l'ado qu'on n'a pas fini de maîtriser et qui ressurgit, la question « qui suis-je ? » qui ne s'est pas réglée à dix-huit ans. Deux chapitres entiers y sont consacrés (2 et 3), et chaque chapitre du livre la reprend sous son angle : qui suis-je sans emploi, sans conjoint, après une chute, loin de la foi de mes parents.
 
 - **D'où vient le livre :** de l'expérience de l'auteur (s'être senti incompris et livré à lui-même à cet âge, et avoir compris que les choix de la vingtaine décident de ce qu'on devient : condamner son avenir ou devenir celui qu'on a toujours rêvé d'être) et du podcast « Dans la tête d'une vingtenaire » de Bohoussou Jokébed Esther, auquel le livre rend hommage (voir « Remerciements » ci-dessous).
@@ -32,9 +33,9 @@ On prépare les enfants à l'école, les ados au BAC, les fiancés au mariage. M
 
 ## Première partie · Le grand vertige
 
-*Comprendre ce qui se passe dans la tête de la vingtaine.*
+*Comprendre ce qui se passe dans la tête du vingtenaire.*
 
-1. **Bienvenue dans la salle d'attente.** Le diplôme est dans la chemise cartonnée, la vie est en suspens. Joseph de dix-sept à trente ans : le rêve, la fosse, la prison, l'oubli, puis le palais. L'attente n'est pas du temps perdu, c'est un atelier. *(Chapitre rédigé ci-dessous.)*
+1. **Bienvenue dans la salle d'attente.** Le diplôme est dans la chemise cartonnée, la vie est en suspens. Joseph de dix-sept à trente ans : le rêve, la fosse, la prison, l'oubli, puis le palais. L'attente n'est pas du temps perdu, c'est un atelier. 
 2. **L'adulte qui me fait peur.** Peur de devenir comme papa, ou de ne jamais être à sa hauteur. Peur des responsabilités, de se tromper de vie, d'échouer devant tout le monde. Le choc de découvrir que nos choix ont désormais de vraies conséquences, et la peur de prendre la mauvaise décision au point de n'en prendre aucune. La pression du succès : réussir vite, réussir fort, réussir devant tout le monde. Moïse au buisson ardent qui aligne les excuses : « Qui suis-je pour aller voir le Pharaon ? », et Dieu qui répond : « Je serai avec toi. » La peur n'est pas un signe qu'on n'est pas fait pour grandir ; elle se traverse.
 3. **L'ado que je n'ai pas laissé derrière moi.** Les colères d'avant, les blessures jamais soignées, les mauvaises habitudes prises à quinze ans, l'enfant qui réclame encore l'attention qu'on ne lui a pas donnée. On a changé d'âge, pas toujours de cœur. Paul : « Quand j'étais enfant, je parlais comme un enfant… devenu homme, j'ai abandonné ce qui était de l'enfant. » Faire la paix avec l'ado qu'on a été, sans le laisser conduire.
 4. **Tout le monde avance sauf moi.** La comparaison : les promotionnaires qui se marient, voyagent, « gèrent » sur les réseaux. Le Psaume 73 : Asaph qui envie les autres jusqu'au jour où il entre dans le sanctuaire. L'envers du décor : derrière chaque story pleine de paillettes, il y a quelqu'un qui doute aussi. Ton chemin n'est pas en retard, il est à toi.
@@ -52,22 +53,23 @@ On prépare les enfants à l'école, les ados au BAC, les fiancés au mariage. M
 
 ## Troisième partie · Le cœur et le corps
 
-*L'amour, le désir, les blessures et les dépendances.*
+*L'amour, le désir, les blessures, les dépendances et la santé.*
 
-11. **« C'est pour quand, le mariage ? »** La question des tantes à chaque cérémonie. La peur de rester seul, la tentation de se marier pour faire taire tout le monde. Ruth qui ne court pas derrière Booz mais travaille fidèlement là où elle est. Le célibat n'est pas une salle d'attente honteuse.
+11. **« C'est pour quand, le mariage ? »** La question des tantes à chaque cérémonie. La peur de rester seul, la tentation de se marier pour faire taire tout le monde. Booz, qui regarde le caractère avant tout et refuse les raccourcis. Le célibat n'est pas une salle d'attente honteuse.
 12. **L'amour, le corps et les promesses.** Les relations qui « avancent vite », la vie à deux sans engagement, la pression du groupe. Samson, fort de corps et faible de cœur. Le Cantique : « N'éveillez pas l'amour avant le temps. » La pureté expliquée comme une protection, pas comme une prison.
 13. **Quand l'amour finit mal.** Rupture, trahison, fiançailles annulées, enfant arrivé trop tôt. Léa, la femme qu'on n'a pas choisie, qui finit par dire : « Cette fois, je louerai le Seigneur. » Guérir d'un amour sans devenir dur.
 14. **Ce qui me tient au lieu que je le tienne.** Alcool, chicha, pornographie, écrans jusqu'à l'aube. Paul : « Tout m'est permis, mais je ne me laisserai dominer par rien. » Reconnaître une dépendance, en parler, en sortir pas à pas.
+15. **Ce corps que j'oublie.** Dormir quatre heures, manger n'importe quoi, ne jamais faire de sport, ne jamais aller voir un médecin « parce que je ne suis pas malade ». La santé physique, la santé sexuelle, le dépistage, le repos. « Ton corps est le temple du Saint-Esprit », et la prière de Jean pour Gaïus : « que tout aille bien pour toi et que ton corps soit en aussi bonne santé que ton âme. »
 
 ## Quatrième partie · Dieu au milieu du désordre
 
 *La foi, l'échec, l'appel et l'espérance.*
 
-15. **J'ai grandi à l'église, et maintenant ?** La foi héritée des parents qui ne tient plus, les questions qu'on n'ose pas poser, les blessures reçues à l'église. Thomas qui doute, et Jésus qui revient pour lui. Passer de la foi de maman à une foi à soi.
-16. **J'ai tout gâché.** La grossesse, la dette, la prison, l'année blanche, le péché qui a fait du bruit. Le fils perdu qui « rentre en lui-même », et Pierre relevé au bord du lac. La honte n'a pas le dernier mot.
-17. **Ce que je veux faire de ma vie.** Choisir une voie quand on a peur de se tromper, ou quand on n'a pas le choix. Jérémie : « Je ne suis qu'un enfant », et Timothée : « Que personne ne te méprise parce que tu es jeune. » Comment discerner un appel.
-18. **Construire avant trente ans.** Les habitudes qui font une vie : le réveil, la parole donnée, la lecture, l'épargne, la santé, la prière. Néhémie qui rebâtit pierre après pierre. « Ne méprisez pas les petits commencements. »
-19. **Tu n'es pas en retard.** Retour à Joseph, trente ans, devant Pharaon, puis devant ses frères : « Vous aviez voulu me faire du mal, Dieu l'a changé en bien. » Les compassions du Seigneur qui se renouvellent chaque matin. Il n'est pas trop tard, et ce n'est pas fini.
+16. **J'ai grandi à l'église, et maintenant ?** La foi héritée des parents qui ne tient plus, les questions qu'on n'ose pas poser, les blessures reçues à l'église. Thomas qui doute, et Jésus qui revient pour lui. Passer de la foi de maman à une foi à soi.
+17. **J'ai tout gâché.** La grossesse, la dette, la prison, l'année blanche, le péché qui a fait du bruit. Le fils perdu qui « rentre en lui-même », et Pierre relevé au bord du lac. La honte n'a pas le dernier mot.
+18. **Ce que je veux faire de ma vie.** Choisir une voie quand on a peur de se tromper, ou quand on n'a pas le choix. Jérémie : « Je ne suis qu'un enfant », et Timothée : « Que personne ne te méprise parce que tu es jeune. » Comment discerner un appel.
+19. **Construire avant trente ans.** Le chapitre qui rassemble toute la vie : l'esprit, l'âme, le corps, les relations, le travail, l'argent, la communauté et le pays. Les habitudes qui font une vie : le réveil, la parole donnée, la lecture, l'épargne, la santé, la prière, le service des autres. Néhémie qui rebâtit pierre après pierre. « Ne méprisez pas les petits commencements. »
+20. **Tu n'es pas en retard.** Retour à Joseph, trente ans, devant Pharaon, puis devant ses frères : « Vous aviez voulu me faire du mal, Dieu l'a changé en bien. » Les compassions du Seigneur qui se renouvellent chaque matin. Il n'est pas trop tard, et ce n'est pas fini.
 
 ## Épilogue · Lettre à moi-même, le jour de mes trente ans
 

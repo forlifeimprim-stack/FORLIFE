@@ -1,6 +1,6 @@
-# Dans la tête de la vingtaine
+# Dans la tête du vingtenaire
 
-Livre pour les jeunes adultes de 20 à 29 ans (cœur : 20-25 ans). Aucun contenu pour les parents.
+Livre pour les jeunes adultes de 20 à 29 ans (cœur : 20-25 ans). Aucun contenu pour les parents. Titre décidé par l'auteur le 17/12/2026 (ancien titre de travail : « Dans la tête de la vingtaine »).
 
 - `plan.md` : plan validé ou en cours de validation par l'auteur.
 - `manuscrit/` : un fichier par chapitre.
