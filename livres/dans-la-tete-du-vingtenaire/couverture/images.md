@@ -12,3 +12,10 @@ Banque : Freepik, via le connecteur Magnific, filtres « licence gratuite » et 
 Retouches : recadrage, dégradés de couleur, passage en noir et blanc (piste C). Aucune partie d'image générée.
 
 Points ouverts : relire les conditions Freepik du jour pour une couverture de livre vendu (attribution obligatoire en licence gratuite ; la licence Premium la lève). Le choix final se fait sur une piste ; la version imprimeur (300 ppp, fond perdu, dos, plat 4) viendra après.
+
+## Couverture retenue : piste B « La fenêtre » (choix de l'auteur, 18/12/2026)
+
+- Plat 1 : fenetre.jpg (Freepik 29973180), crédit « Photo de couverture : Freepik » imprimé en 4e.
+- 4e : auteur-photo.png, reprise du livre « Le cœur des ados » (photo de l'auteur, extraite de « Planifier mon année » p. 106). Bio reprise du même livre.
+- Fabrication : `python3 couverture/assembler.py` puis `NODE_PATH=$(npm root -g) node couverture/rendre-finale.js` → plat4.png/pdf et couverture-complete.png/pdf (311 x 216 mm : fond perdu 3 mm, dos provisoire 9 mm à recalculer avec l'imprimeur).
+- À faire : ISBN et code-barres, prix éventuel, épaisseur réelle du dos.
