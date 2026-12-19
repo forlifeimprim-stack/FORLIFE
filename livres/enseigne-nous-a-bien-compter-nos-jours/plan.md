@@ -3,6 +3,8 @@ title: "Enseigne-nous à bien compter nos jours"
 subtitle: "Plan détaillé (v2) — proposition à valider par l'auteur"
 ---
 
+**Sous-titre : Ta vie est courte, l'éternité est longue. Où vas-tu la passer ?**
+
 # Le livre en une phrase
 
 Un appel à la prise de conscience : nous ne sommes que de passage sur la terre, l'éternité nous attend juste après, et la seule vie sensée est celle qu'on vit, dès aujourd'hui, pour plaire au Grand Roi Jésus-Christ.
@@ -139,4 +141,4 @@ Le livre s'appuiera sur ces ouvrages (courtes citations, références en notes, 
 - Lecteur : tout public (chrétiens tièdes, croyants engagés et non-croyants).
 - Les deux personnages, Serge et Maman Akissi, sont gardés.
 - Tutoiement gardé.
-- Sous-titre : à choisir parmi quatre propositions. Provisoirement : « Ta vie est courte, l'éternité est longue. Où vas-tu la passer ? »
+- Sous-titre retenu : « Ta vie est courte, l'éternité est longue. Où vas-tu la passer ? »
