@@ -89,7 +89,7 @@ Serge ne répondit rien. Mais cette phrase le suivit jusqu'à Abidjan.
 
 ### Écoute ta soif
 
-Toi qui lis ces lignes, tu connais peut-être ce vide. Tu l'as senti le soir de ton mariage, le jour de ta promotion, au retour de ce voyage dont tu avais tant rêvé. Tu l'as senti dans le silence d'une chambre d'hôtel, au milieu d'une fête trop bruyante, dans la voiture neuve qui ne sentait déjà plus le neuf.
+Tu connais peut-être ce vide, toi aussi. Tu l'as senti le soir de ton mariage, le jour de ta promotion, au retour de ce voyage dont tu avais tant rêvé. Tu l'as senti dans le silence d'une chambre d'hôtel, au milieu d'une fête trop bruyante, dans la voiture neuve qui ne sentait déjà plus le neuf.
 
 Ne le fuis pas. N'essaie pas de l'étouffer avec un nouveau projet, un nouvel achat, une nouvelle distraction. Écoute-le. Ce vide est une voix. C'est la pensée de l'éternité que Dieu a mise en toi, et qui crie vers lui.
 

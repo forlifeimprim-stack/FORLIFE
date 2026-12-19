@@ -31,7 +31,7 @@ Le riche n'est pas présenté comme un criminel. Jésus ne dit pas qu'il a volé
 
 « Le pauvre mourut, et les anges le portèrent auprès d'Abraham. Le riche mourut aussi, et on l'enterra. »
 
-Remarque le contraste. Pour Lazare, pas un mot sur l'enterrement. On l'a sans doute jeté dans une fosse commune. Mais les anges l'ont porté. Pour le riche, on mentionne l'enterrement, probablement fastueux, avec pleureuses et discours. Mais aucun ange.
+Le contraste est saisissant. Pour Lazare, pas un mot sur l'enterrement. On l'a sans doute jeté dans une fosse commune. Mais les anges l'ont porté. Pour le riche, on mentionne l'enterrement, probablement fastueux, avec pleureuses et discours. Mais aucun ange.
 
 « Au séjour des morts, il souffrait cruellement. Levant les yeux, il vit de loin Abraham et Lazare à ses côtés. Alors il s'écria : “Abraham, mon père, aie pitié de moi, et envoie Lazare tremper le bout de son doigt dans l'eau pour me rafraîchir la langue, car je souffre terriblement dans ces flammes.” »
 

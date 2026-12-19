@@ -41,7 +41,7 @@ L'apôtre Jean, exilé sur l'île de Patmos, a reçu une vision de la destinatio
 
 « Puis je vis un nouveau ciel et une nouvelle terre ; car le premier ciel et la première terre avaient disparu, et la mer n'existait plus. Et je vis descendre du ciel, d'auprès de Dieu, la ville sainte, la nouvelle Jérusalem, préparée comme une mariée qui s'est faite belle pour aller à la rencontre de son époux. » (Apocalypse 21.1-2)
 
-Remarque que ce n'est pas nous qui montons pour toujours dans les nuages. C'est la cité de Dieu qui descend. Dieu va renouveler toute la création. Il y aura une nouvelle terre, débarrassée de la malédiction du péché. Une terre réelle, avec une ville, des portes, des rues, un fleuve, des arbres (Apocalypse 22.1-2). Et nous y vivrons dans des corps réels, ressuscités, transformés, à l'image du corps ressuscité de Jésus, qui mangeait, parlait, marchait, se laissait toucher.
+Ce n'est donc pas nous qui montons pour toujours dans les nuages. C'est la cité de Dieu qui descend. Dieu va renouveler toute la création. Il y aura une nouvelle terre, débarrassée de la malédiction du péché. Une terre réelle, avec une ville, des portes, des rues, un fleuve, des arbres (Apocalypse 22.1-2). Et nous y vivrons dans des corps réels, ressuscités, transformés, à l'image du corps ressuscité de Jésus, qui mangeait, parlait, marchait, se laissait toucher.
 
 Puis Jean entend une voix forte venant du trône : « Voici la demeure de Dieu avec les hommes ! Il demeurera avec eux, et ils seront ses peuples, et Dieu lui-même sera avec eux. Il essuiera toute larme de leurs yeux. La mort ne sera plus, et il n'y aura plus ni deuil, ni cris, ni souffrance. Car ce qui était autrefois a disparu. » (Apocalypse 21.3-4)
 
@@ -95,7 +95,7 @@ Paul l'a dit en une phrase : « J'estime que les souffrances du temps présent n
 
 ### Penses-tu à la maison ?
 
-Toi qui lis ces lignes, quand as-tu pensé au ciel pour la dernière fois ? Pas comme un sujet de doctrine, mais comme ta maison, ta destination, ta joie à venir ?
+Quand as-tu pensé au ciel pour la dernière fois ? Pas comme un sujet de doctrine, mais comme ta maison, ta destination, ta joie à venir ?
 
 Si tu es chrétien, n'est-il pas étrange que nous pensions si peu au lieu où nous passerons l'éternité ? Nous préparons des mois à l'avance un voyage de deux semaines. Nous lisons tout sur le pays, nous regardons les photos, nous en parlons à nos amis. Et le voyage éternel, nous n'y pensons presque jamais.
 

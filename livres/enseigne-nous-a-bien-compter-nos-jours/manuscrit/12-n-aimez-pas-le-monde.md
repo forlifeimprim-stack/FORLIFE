@@ -77,7 +77,7 @@ Ils fêtèrent ses seize ans à Abengourou, chez Maman Akissi, avec les cousins.
 
 ### Qu'aimes-tu ?
 
-Toi qui lis ces lignes, la question n'est pas de savoir si tu vis dans le monde. Tu y vis, comme tous. La question est de savoir si le monde vit en toi.
+Tu vis dans le monde, comme tout le monde. Ce n'est pas là le problème. Tu y vis, comme tous. La question est de savoir si le monde vit en toi.
 
 Qu'est-ce qui te fait rêver ? Qu'est-ce qui occupe tes pensées quand tu es seul ? Qu'est-ce que tu regardes sur ton téléphone avant de dormir ? Que désires-tu vraiment ? Qui cherches-tu à impressionner ?
 

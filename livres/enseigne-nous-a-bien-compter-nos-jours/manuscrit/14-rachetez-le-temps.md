@@ -57,7 +57,7 @@ Celui qui comprend cela regarde sa vie autrement. Il ne se demande plus seulemen
 
 ### Le péché du talent enterré
 
-Remarque quel est le péché du troisième serviteur. Il n'a rien volé. Il n'a pas dilapidé l'argent en fêtes. Il n'a pas fait de mal. Il a simplement gardé le talent sans rien en faire. Il l'a enterré.
+Quel est donc le péché du troisième serviteur ? Il n'a rien volé. Il n'a pas dilapidé l'argent en fêtes. Il n'a pas fait de mal. Il a simplement gardé le talent sans rien en faire. Il l'a enterré.
 
 C'est le péché de beaucoup de chrétiens. Ils ne font pas de grands péchés. Ils ne font rien du tout. Ils viennent au culte, s'assoient, écoutent, rentrent chez eux. Ils ont reçu des dons, peut-être une belle voix, une capacité à enseigner, une compassion pour les malades, une aisance avec les enfants, une compétence professionnelle qui pourrait servir l'œuvre. Mais ils ne l'utilisent pas pour Dieu. Ils l'enterrent sous les occupations, sous la timidité, sous les « je n'ai pas le temps », sous les « quelqu'un d'autre le fera ».
 
@@ -83,7 +83,7 @@ Il avait racheté quelques heures. Et ces heures rachetées commençaient à por
 
 ### Ton temps
 
-Toi qui lis ces lignes, fais ce que Serge a fait. Regarde où va ton temps. Pas pour te culpabiliser, mais pour voir clair.
+Fais ce que Serge a fait. Regarde où va ton temps. Pas pour te culpabiliser, mais pour voir clair.
 
 Combien d'heures par semaine pour les écrans, et combien pour Dieu ? Combien pour les bavardages, et combien pour ta famille ? Combien pour toi-même, et combien pour les autres ?
 

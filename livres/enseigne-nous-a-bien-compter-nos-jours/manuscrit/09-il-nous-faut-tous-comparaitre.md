@@ -77,7 +77,7 @@ Le lendemain matin, pour la première fois depuis des années, il se leva un peu
 
 C'était un commencement.
 
-Toi qui lis ces lignes, tu comparaîtras toi aussi. Ce n'est pas une possibilité. C'est un rendez-vous fixé. Tu ne sais pas quand, mais tu sais que ce jour viendra.
+Tu comparaîtras, toi aussi. Ce n'est pas une possibilité. C'est un rendez-vous fixé. Tu ne sais pas quand, mais tu sais que ce jour viendra.
 
 Ne fais pas comme celui qui range ses dossiers la veille de l'audit. Commence aujourd'hui à vivre comme quelqu'un qui rendra compte. Choisis ton avocat pendant qu'il en est temps. Et bâtis avec de l'or, de l'argent et des pierres précieuses, ce qui résistera au feu.
 

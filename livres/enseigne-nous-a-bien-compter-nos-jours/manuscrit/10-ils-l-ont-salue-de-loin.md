@@ -99,7 +99,7 @@ Elle répondit : « Les gens diront ce qu'ils veulent. Moi, je sais où je vais.
 
 ### As-tu une tente ou une maison ?
 
-Toi qui lis ces lignes, la question n'est pas de savoir si tu vis dans une maison ou sous une tente au sens littéral. La Bible ne condamne pas le fait d'avoir un toit solide. Abraham était riche, et Dieu ne lui a jamais reproché sa richesse.
+La question n'est pas de savoir si tu vis dans une maison ou sous une tente au sens littéral. La Bible ne condamne pas le fait d'avoir un toit solide. Abraham était riche, et Dieu ne lui a jamais reproché sa richesse.
 
 La question est de savoir où est ton cœur. Est-il installé ici, ou est-il en route ? Si Dieu te demandait demain de tout quitter, comme il l'a demandé à Abraham, pourrais-tu plier ta tente ? Ou as-tu, comme Lot, glissé peu à peu jusqu'à t'asseoir à la porte de Sodome ?
 
