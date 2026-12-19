@@ -101,13 +101,37 @@ Nous construisons, nous achetons, nous accumulons, nous nous disputons pour un t
 
 Mais personne ne « gère » l'éternité au dernier moment.
 
+### La sentinelle sonne du cor
+
+Je dois maintenant te parler franchement. Pas pour te faire peur. Pour te réveiller.
+
+Dans le livre d'Ézéchiel, Dieu établit le prophète comme une sentinelle. La sentinelle, c'est l'homme posté sur la muraille de la ville, pendant que les autres dorment, mangent, font leurs affaires. Son travail est simple : regarder au loin, et quand il voit venir l'ennemi, sonner du cor de toutes ses forces. Et Dieu ajoute ceci, qui m'empêche de me taire :
+
+« Si la sentinelle voit venir l'épée et ne sonne pas de la trompette, si le peuple n'est pas averti, et que l'épée vienne enlever à quelqu'un la vie… je redemanderai son sang à la sentinelle. » (Ézéchiel 33.6)
+
+Alors j'écris ce livre comme on sonne du cor.
+
+Le temps passe, et il ne passe pas pour rien. Chaque jour que Dieu te donne est un jour qu'il te redemandera. Les cimetières d'Abidjan, de Bouaké, de Korhogo et de tous nos villages sont pleins de gens qui comptaient se tourner vers Dieu « l'année prochaine ». Pleins de chrétiens du dimanche qui pensaient avoir le temps de se réconcilier, de pardonner, de quitter ce péché caché, de rendre ce qu'ils avaient volé, de servir enfin le Seigneur « quand les enfants seront grands ». Ils n'ont pas eu l'année prochaine. Ils ont eu un dimanche soir.
+
+Écoute, toi qui lis. Tu n'as pas un contrat signé avec le temps. Tu as un souffle prêté. Et celui qui l'a prêté peut le reprendre ce soir.
+
+Le philosophe Blaise Pascal, il y a plus de trois cents ans, observait déjà que les hommes passent leur vie à se divertir pour ne pas penser à la mort. Le bruit, les fêtes, le travail, les distractions : tout est bon pour ne pas rester seul avec cette pensée. Et il concluait par une phrase qui glace : « Le dernier acte est sanglant, quelque belle que soit la comédie en tout le reste : on jette enfin de la terre sur la tête, et en voilà pour jamais. »[^pascal]
+
+*Pour jamais.* C'est cela que nous refusons d'entendre. La comédie peut être belle. Les fêtes de génération, les mariages à trois robes, les voyages, les diplômes, les maisons, les titres. Mais le dernier acte arrive pour tout le monde. Et après lui, il n'y a plus de répétition, plus de seconde chance, plus de « laisse-moi d'abord finir ce projet ». Il n'y a que l'éternité, et deux portes.
+
+Je ne te dis pas cela parce que je suis meilleur que toi. Je te le dis parce que le cor est dans ma main, et que je ne veux pas avoir ton sang sur mes mains.
+
 ### Compter pour devenir sage
 
 Remarque bien la fin du verset : « afin que nous appliquions notre cœur à la sagesse ». D'autres traductions disent : « pour que nous ayons un cœur sage ».
 
+Remarque aussi que Moïse ne prie pas : « Enseigne-*les* ». Il prie : « Enseigne-*nous* ». L'homme de Dieu, le prophète, le chef du peuple, se met lui-même dans la file. Il a besoin, lui aussi, d'apprendre à compter. La sentinelle sonne du cor pour les autres, mais elle l'entend la première.
+
 Compter ses jours n'a pas pour but de nous rendre tristes. On ne compte pas ses jours comme un condamné compte les heures avant l'exécution. On les compte comme un étudiant qui sait que l'examen approche et qui décide enfin d'ouvrir ses cahiers. Le compte fait naître la sagesse.
 
 Et la sagesse, dans la Bible, ce n'est pas d'abord être intelligent ou instruit. Serge est très instruit. La sagesse, c'est voir la vie comme Dieu la voit, et vivre en conséquence. C'est savoir ce qui compte vraiment, et lui donner la première place, pas la place qui reste « après le projet ».
+
+Les croyants d'autrefois le savaient bien. Il y a six siècles, Thomas a Kempis écrivait dans *L'Imitation de Jésus-Christ* : « Heureux celui qui a toujours devant les yeux l'heure de sa mort, et qui se prépare chaque jour à mourir. »[^kempis] Ce n'est pas une pensée morbide. C'est la pensée d'un homme qui a compris que celui qui est prêt à mourir est enfin libre de bien vivre.
 
 Le contraire de la sagesse, la Bible l'appelle par un nom très dur : la folie. Et l'homme qui vit sans tenir compte de Dieu, elle l'appelle l'insensé. « L'insensé dit dans son cœur : il n'y a pas de Dieu » (Psaume 14.1). Remarque : il ne le dit pas avec sa bouche. Il le dit dans son cœur. Avec sa bouche, il chante peut-être à la chorale. Mais dans sa manière de vivre, dans ses priorités, dans son agenda, Dieu n'existe pas. Ou plutôt, Dieu existe pour plus tard.
 
@@ -167,6 +191,20 @@ Car c'est de cela qu'il s'agit, finalement. Nous ne comptons pas nos jours pour 
 
 Vivre pour lui plaire, voilà la seule manière sensée de compter.
 
+Alors, une dernière fois, la sentinelle sonne du cor.
+
+Toi qui dis : « Dieu d'abord, mais après ce projet », entends ce que dit l'Éternel par le prophète Amos : « Prépare-toi à rencontrer ton Dieu » (Amos 4.12). Pas après le projet. Maintenant.
+
+Toi qui chantes le dimanche et qui vis le lundi comme si Dieu n'existait pas, sache que le Roi voit le lundi aussi.
+
+Toi qui penses que tu as encore « de la marge », souviens-toi du frère de Serge, et de tous ceux que tu as accompagnés au cimetière. Ils pensaient la même chose.
+
+Et toi qui sens, en lisant ces lignes, ton cœur se serrer, ne le referme pas. Ce serrement n'est pas une condamnation. C'est un appel. Le même Dieu qui avertit est celui qui attend, comme le père du fils prodigue, debout sur la route, les yeux fixés sur l'horizon. Il ne sonne pas l'alarme pour te perdre. Il la sonne parce qu'il ne veut pas te perdre.
+
 Seigneur, enseigne-nous.
 
 Enseigne-moi.
+
+[^pascal]: Blaise Pascal, *Pensées* (édition Brunschvicg, fragment 210 ; Lafuma 165). Sur le divertissement, voir aussi les fragments 139 à 143 (Brunschvicg). Numérotation à vérifier selon l'édition retenue.
+
+[^kempis]: Thomas a Kempis, *L'Imitation de Jésus-Christ*, livre I, chapitre 23, « De la méditation de la mort ». Traduction à vérifier selon l'édition retenue.

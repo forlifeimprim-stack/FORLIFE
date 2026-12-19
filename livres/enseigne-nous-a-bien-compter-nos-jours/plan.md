@@ -1,6 +1,6 @@
 ---
 title: "Enseigne-nous à bien compter nos jours"
-subtitle: "Plan détaillé (v1) — proposition à valider par l'auteur"
+subtitle: "Plan détaillé (v2) — proposition à valider par l'auteur"
 ---
 
 # Le livre en une phrase
@@ -26,13 +26,14 @@ Le chrétien endormi, qui va à l'église mais vit comme si la terre était tout
 # Ton et style (repris des livres précédents)
 
 - Français courant, phrases courtes, contexte ivoirien (veillées, cotisations, gbaka, maquis, chantiers au village, « on va gérer »).
-- Un peu d'ironie sur nos façons de vivre, jamais de mépris ; de la gravité sur l'éternité, jamais de peur gratuite ; beaucoup de tendresse pastorale.
+- **Un ton à la fois pastoral et prophétique** (demande de l'auteur, 19/12). Prophétique : le livre parle comme la sentinelle d'Ézéchiel 33, qui sonne du cor quand elle voit venir l'épée. Il avertit, il tire la sonnette d'alarme, il nomme le péché et la folie sans les adoucir, il dit clairement que la géhenne existe et que le temps presse (« Prépare-toi à rencontrer ton Dieu », Amos 4.12). Pastoral : il le fait les larmes aux yeux, comme Jésus pleurant sur Jérusalem (Luc 19.41-44), pour sauver et non pour écraser. Chaque alarme est suivie d'une porte ouverte vers la grâce.
+- Un peu d'ironie sur nos façons de vivre, jamais de mépris.
 - Bible en Nouvelle Français courant (citations à vérifier sur la NFC avant publication).
 - Récit continu, sans exercices ni questionnaires. Une seule annexe finale : « Que lire quand… ».
 - **Deux fils rouges**, qui reviennent dans chaque partie :
   - **Serge**, quarante-deux ans, cadre à Abidjan, maison en construction à Yamoussoukro, toujours « Dieu d'abord… mais après ce projet ». L'insensé moderne.
   - **Maman Akissi**, soixante-dix-huit ans, veuve à Abengourou, peu de biens, une paix qui intrigue tout le monde. L'étrangère et voyageuse d'Hébreux 11.13.
-- Longueur visée : 130 à 140 pages (environ 35 000 mots), comme « Le cœur des ados ».
+- Longueur : le nombre de pages nécessaire, sans plafond fixé (demande de l'auteur). Estimation actuelle : 160 à 200 pages.
 
 # Plan
 
@@ -42,7 +43,7 @@ Une veillée funèbre dans une cour d'Abidjan. On compte les chaises, les bâche
 
 ## Introduction — L'homme qui avait tout calculé
 
-Le riche de Luc 12 : bon gestionnaire, bon investisseur, et pourtant Dieu l'appelle « insensé ». Pourquoi ce livre, ce qu'il veut réveiller, et comment le lire.
+Le riche de Luc 12 : bon gestionnaire, bon investisseur, et pourtant Dieu l'appelle « insensé ». Puis la sentinelle d'Ézéchiel 33 : celui qui voit venir l'épée et se tait aura du sang sur les mains. Pourquoi ce livre sonne l'alarme, et pourquoi il le fait par amour.
 
 ## Première partie — Compter : nos jours sont comptés
 
@@ -113,6 +114,25 @@ Il ne reste qu'un seul jour qu'on peut vraiment compter : celui qui commence. Un
 ## Annexe — Que lire quand…
 
 Quand j'ai peur de la mort ; quand j'ai perdu quelqu'un ; quand je remets Dieu à plus tard ; quand l'argent m'obsède ; quand je me sens étranger dans ce monde ; quand je doute du ciel ; quand je veux recommencer avec Dieu…
+
+# Ressources : livres sur le même sujet
+
+Le livre s'appuiera sur ces ouvrages (courtes citations, références en notes, bibliographie à la fin). Les textes anciens sont dans le domaine public et peuvent être cités plus largement. Éditions et pages à vérifier avant publication.
+
+**Classiques (domaine public)**
+- Moïse, Psaume 90 : la prière qui donne son titre au livre.
+- Thomas a Kempis, *L'Imitation de Jésus-Christ*, livre I, chapitre 23, « De la méditation de la mort ».
+- Jean Calvin, *Institution de la religion chrétienne*, livre III, chapitre 9, « De la méditation de la vie à venir ».
+- Blaise Pascal, *Pensées* : le divertissement (on fuit la pensée de la mort) et le pari.
+- John Bunyan, *Le Voyage du pèlerin* : le chrétien voyageur vers la Cité céleste, illustration directe d'Hébreux 11.13.
+- Richard Baxter, *Le Repos éternel des saints* : méditer le ciel pour vivre autrement sur la terre.
+- Jonathan Edwards, *Pécheurs entre les mains d'un Dieu en colère* (sermon) et ses *Résolutions* (« vivre de toutes mes forces tant que je vis »).
+
+**Auteurs récents (à citer brièvement)**
+- Randy Alcorn, *Les pieds sur terre, les yeux vers le ciel* (Publications chrétiennes) : le ciel comme réalité qui change la vie présente.
+- John Piper, *Et si je ne gâchais pas ma vie ?* (titre original *Don't Waste Your Life*) : l'appel à ne pas gaspiller sa vie.
+- C. S. Lewis, *Le Grand Divorce* : le choix entre le ciel et l'enfer ; et *Tactique du diable*, sur la ruse du « plus tard ».
+- Leonard Ravenhill, *Pourquoi le réveil tarde* : la voix prophétique contre une Église endormie.
 
 # Points à confirmer par l'auteur
 
