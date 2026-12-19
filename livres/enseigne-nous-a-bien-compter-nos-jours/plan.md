@@ -21,7 +21,7 @@ Entre les deux, une figure sert de contre-exemple tout au long du livre : **l'in
 
 # Pour qui
 
-Le chrétien endormi, qui va à l'église mais vit comme si la terre était tout. Le jeune pressé de « réussir » d'abord et de « servir Dieu plus tard ». L'adulte installé, occupé à construire, rembourser, cotiser. Et celui qui ne croit pas encore, mais qu'une veillée funèbre a laissé sans réponse.
+Tout public. Le chrétien endormi, qui va à l'église mais vit comme si la terre était tout. Le jeune pressé de « réussir » d'abord et de « servir Dieu plus tard ». L'adulte installé, occupé à construire, rembourser, cotiser. Et celui qui ne croit pas encore, mais qu'une veillée funèbre a laissé sans réponse.
 
 # Ton et style (repris des livres précédents)
 
@@ -134,9 +134,9 @@ Le livre s'appuiera sur ces ouvrages (courtes citations, références en notes, 
 - C. S. Lewis, *Le Grand Divorce* : le choix entre le ciel et l'enfer ; et *Tactique du diable*, sur la ruse du « plus tard ».
 - Leonard Ravenhill, *Pourquoi le réveil tarde* : la voix prophétique contre une Église endormie.
 
-# Points à confirmer par l'auteur
+# Décisions de l'auteur (19/12)
 
-1. Les deux fils rouges (Serge et Maman Akissi) : à garder, à changer, ou à supprimer ?
-2. Le lecteur principal : chrétiens tièdes d'abord (proposé), ou aussi non-croyants à part égale ?
-3. Le sous-titre : « Vivre sur la terre, les yeux fixés sur la patrie céleste » (proposé).
-4. Le tutoiement (proposé, comme dans les livres précédents) ou le vouvoiement ?
+- Lecteur : tout public (chrétiens tièdes, croyants engagés et non-croyants).
+- Les deux personnages, Serge et Maman Akissi, sont gardés.
+- Tutoiement gardé.
+- Sous-titre : à choisir parmi quatre propositions. Provisoirement : « Ta vie est courte, l'éternité est longue. Où vas-tu la passer ? »
