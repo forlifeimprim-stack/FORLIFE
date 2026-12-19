@@ -11,10 +11,10 @@ Un appel à la prise de conscience : nous ne sommes que de passage sur la terre,
 
 # Les deux textes qui portent le livre
 
-> « Enseigne-nous à bien compter nos jours, afin que nous appliquions notre cœur à la sagesse. »
+> « Enseigne-nous donc à bien compter nos jours, afin que notre cœur acquière la sagesse. »
 > — Psaume 90.12
 
-> « Tous ces gens sont morts dans la foi, sans avoir obtenu ce qui leur était promis ; mais ils l'ont vu et salué de loin, et ils ont reconnu qu'ils étaient étrangers et voyageurs sur la terre. »
+> « C'est dans la foi que tous ces gens sont morts sans avoir reçu ce qui leur avait été promis ; ils l'ont seulement vu et salué de loin, en reconnaissant qu'ils étaient des étrangers et des voyageurs sur la terre. »
 > — Hébreux 11.13
 
 Le Psaume 90 pose la question : combien de jours me reste-t-il, et qu'en fais-je ?
@@ -134,4 +134,5 @@ Citations courtes et références en notes de bas de page ; bibliographie à la 
 - Tout public ; personnages Serge et Maman Akissi gardés ; tutoiement gardé.
 - Sous-titre : « Ta vie est courte, l'éternité est longue. Où vas-tu la passer ? »
 - Ton pastoral et prophétique ; nombre de pages libre ; s'appuyer sur des livres existants.
-- Style différent des deux livres précédents ; ni prologue ni annexe ; plan repris.
+- Style différent des deux livres précédents ; ni prologue ni annexe ; plan repris et validé.
+- Version biblique : Bible du Semeur (citations à vérifier mot à mot sur une édition imprimée avant publication).

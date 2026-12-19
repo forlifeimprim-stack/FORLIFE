@@ -2,7 +2,7 @@
 
 ## Chapitre 1 — « Enseigne-nous à bien compter nos jours »
 
-> « Enseigne-nous à bien compter nos jours, afin que nous appliquions notre cœur à la sagesse. »
+> « Enseigne-nous donc à bien compter nos jours, afin que notre cœur acquière la sagesse. »
 > — Psaume 90.12
 
 ### Une prière venue du désert
@@ -17,7 +17,7 @@ Mesure ce que cela signifie. Pendant quarante ans, le peuple a marché vers une 
 
 C'est au milieu de cette procession de morts qu'il élève la voix vers Dieu. Et la première chose qu'il fait n'est pas de regarder la mort. Il regarde Dieu.
 
-« Seigneur, tu as été pour nous un refuge, de génération en génération. Avant que les montagnes soient nées, et que tu aies créé la terre et le monde, d'éternité en éternité tu es Dieu. » (Psaume 90.1-2)
+« Seigneur, tu as été pour nous un refuge de génération en génération. Avant que les montagnes soient nées et que tu aies créé la terre et le monde, d'éternité en éternité, tu es Dieu. » (Psaume 90.1-2)
 
 Tout commence là. Avant de parler de la brièveté de l'homme, Moïse proclame l'éternité de Dieu. Car on ne comprend la petitesse de nos jours qu'en les plaçant devant Celui qui n'a ni commencement ni fin.
 
@@ -25,15 +25,15 @@ Tout commence là. Avant de parler de la brièveté de l'homme, Moïse proclame 
 
 Puis vient le contraste, brutal comme un coup de vent sur une lampe.
 
-« Tu fais rentrer les hommes dans la poussière, et tu dis : Fils de l'homme, retournez ! Car mille ans sont, à tes yeux, comme le jour d'hier quand il n'est plus, et comme une veille de la nuit. » (Psaume 90.3-4)
+« Tu fais retourner l'homme à la poussière, tu dis : “Fils d'Adam, retournez-y !” Car mille ans sont à tes yeux comme le jour d'hier qui est passé, ou comme une veille de la nuit. » (Psaume 90.3-4)
 
-Mille ans, aux yeux de Dieu, sont comme hier. Que sont alors, devant lui, nos soixante ou nos quatre-vingts années ? Moïse cherche une image et la trouve sous ses pieds : l'herbe du désert. Le matin, après une rosée, elle verdit et fleurit. Le soir, elle est fauchée et elle sèche (Psaume 90.5-6). Le prophète Ésaïe reprendra la même parole des siècles plus tard : « Toute chair est comme l'herbe, et tout son éclat comme la fleur des champs. L'herbe sèche, la fleur tombe… mais la parole de notre Dieu subsiste éternellement » (Ésaïe 40.6-8).
+Mille ans, aux yeux de Dieu, sont comme hier. Que sont alors, devant lui, nos soixante ou nos quatre-vingts années ? Moïse cherche une image et la trouve sous ses pieds : l'herbe du désert. Le matin, après une rosée, elle verdit et fleurit. Le soir, elle est fauchée et elle sèche (Psaume 90.5-6). Le prophète Ésaïe reprendra la même parole des siècles plus tard : « Tout homme est comme l'herbe, toute sa grâce est comme la fleur des champs. L'herbe sèche, et la fleur se fane… mais la parole de notre Dieu subsiste à jamais » (Ésaïe 40.6-8).
 
-Et Moïse ne s'arrête pas à la brièveté de la vie. Il en donne la cause. Nous ne mourons pas par accident. Nous mourons parce que le péché est entré dans le monde, et que la colère de Dieu repose sur lui : « Nous sommes consumés par ta colère… Tu mets devant toi nos iniquités, et à la lumière de ta face nos fautes cachées » (Psaume 90.7-8). La mort n'est pas une simple loi de la nature. Elle est le salaire du péché (Romains 6.23). Chaque cercueil que l'on porte en terre est une prédication muette : l'homme s'est détourné de Dieu, et il en meurt.
+Et Moïse ne s'arrête pas à la brièveté de la vie. Il en donne la cause. Nous ne mourons pas par accident. Nous mourons parce que le péché est entré dans le monde, et que la colère de Dieu repose sur lui : « Nous sommes consumés par ta colère… Tu mets nos fautes devant toi, et nos péchés cachés à la lumière de ta face » (Psaume 90.7-8). La mort n'est pas une simple loi de la nature. Elle est le salaire du péché (Romains 6.23). Chaque cercueil que l'on porte en terre est une prédication muette : l'homme s'est détourné de Dieu, et il en meurt.
 
 Puis vient le verset que tant de gens citent sans le méditer :
 
-« Les jours de nos années s'élèvent à soixante-dix ans, et, pour les plus robustes, à quatre-vingts ans ; et l'orgueil qu'ils en tirent n'est que peine et misère, car il passe vite, et nous nous envolons. » (Psaume 90.10)
+« Notre vie ? Elle dure soixante-dix ans, et pour les plus robustes, quatre-vingts ans. Et ce qui en fait l'agitation n'est que peine et misère, car elle passe bien vite, et nous nous envolons. » (Psaume 90.10)
 
 *Nous nous envolons.* Comme l'oiseau qui quitte la branche sans prévenir. Comme la fumée qui monte du feu de bois et se dissout dans le ciel du soir. Hier encore, il était parmi nous. Aujourd'hui, on prononce son nom au passé.
 
@@ -43,7 +43,7 @@ C'est seulement après avoir contemplé tout cela, l'éternité de Dieu, la frag
 
 Il ne demande pas à Dieu d'allonger ses jours. Il ne demande pas d'échapper à la mort. Il ne demande pas la richesse, ni la victoire, ni la gloire. Il demande à être enseigné :
 
-« Enseigne-nous à bien compter nos jours, afin que nous appliquions notre cœur à la sagesse. »
+« Enseigne-nous donc à bien compter nos jours, afin que notre cœur acquière la sagesse. »
 
 Arrête-toi sur ce mot : *enseigne-nous*. Moïse sait que l'homme ne sait pas compter ses jours par lui-même. Il sait compter son argent, ses récoltes, ses troupeaux, ses ennemis. Mais ses jours, il les laisse filer comme l'eau entre les doigts. Il faut que Dieu lui-même vienne l'instruire. Sans cette leçon d'en haut, nous vivons tous comme si nous ne devions jamais mourir.
 
@@ -81,11 +81,7 @@ Mais l'éternité ne se prépare pas à la dernière minute. Elle se prépare au
 
 Il me faut maintenant te parler avec la gravité qui convient. Non pour t'effrayer, mais parce que je ne peux pas me taire.
 
-Dans le livre d'Ézéchiel, l'Éternel établit le prophète comme sentinelle sur la muraille de la ville. Pendant que les habitants dorment, mangent, achètent et vendent, la sentinelle veille. Son office est simple : scruter l'horizon et, lorsque l'ennemi paraît, sonner du cor de toutes ses forces. Et Dieu ajoute une parole qui pèse sur tous ceux qui annoncent sa Parole :
-
-« Si la sentinelle voit venir l'épée, et ne sonne pas de la trompette ; si le peuple n'est pas averti, et que l'épée vienne enlever à quelqu'un la vie… je redemanderai son sang à la sentinelle. » (Ézéchiel 33.6)
-
-C'est pourquoi ce livre est un son de cor.
+Je te l'ai dit dès les premières pages : la sentinelle qui voit venir l'épée et ne sonne pas du cor devra rendre compte du sang versé (Ézéchiel 33.6). Ce chapitre est le premier son de ce cor.
 
 Entends-le : tes jours sont comptés, et ils ne sont pas comptés pour rien. Chaque jour que Dieu te donne, il te le redemandera. Les cimetières de nos villes et de nos villages sont remplis d'hommes et de femmes qui comptaient se tourner vers Dieu « plus tard ». Remplis de croyants du dimanche qui pensaient avoir encore le temps de pardonner, de se réconcilier, de rompre avec ce péché secret, de restituer ce qu'ils avaient pris, de servir enfin le Seigneur « quand la situation sera meilleure ». Ils n'ont pas eu de plus tard. Ils ont eu un dernier soir.
 
@@ -95,13 +91,13 @@ Combien de fois Dieu doit-il nous parler par un cercueil avant que nous l'écout
 
 Il y a plus de trois siècles, Blaise Pascal observait que les hommes passent leur existence à se divertir pour ne pas penser à leur mort. Le travail, les fêtes, le bruit, les affaires : tout leur est bon pour fuir cette pensée. Et il écrivait cette phrase que nul ne devrait lire sans trembler : « Le dernier acte est sanglant, quelque belle que soit la comédie en tout le reste : on jette enfin de la terre sur la tête, et en voilà pour jamais. »[^pascal]
 
-*Pour jamais.* Voilà la parole que notre époque ne veut plus entendre. La comédie peut être belle : les diplômes, les mariages fastueux, les voyages, les titres, les maisons. Mais le dernier acte vient pour tous, le riche comme le pauvre, le pasteur comme le païen. Et après lui, il n'y a plus de répétition, plus de seconde représentation, plus de « laisse-moi d'abord finir ce projet ». « Il est réservé aux hommes de mourir une seule fois, après quoi vient le jugement » (Hébreux 9.27). Après la mort, il n'y a que l'éternité, et deux destinées : le royaume de Dieu, ou la géhenne.
+*Pour jamais.* Voilà la parole que notre époque ne veut plus entendre. La comédie peut être belle : les diplômes, les mariages fastueux, les voyages, les titres, les maisons. Mais le dernier acte vient pour tous, le riche comme le pauvre, le pasteur comme le païen. Et après lui, il n'y a plus de répétition, plus de seconde représentation, plus de « laisse-moi d'abord finir ce projet ». « Le sort de tout homme est de mourir une seule fois, après quoi il est jugé par Dieu » (Hébreux 9.27). Après la mort, il n'y a que l'éternité, et deux destinées : le royaume de Dieu, ou la géhenne.
 
 Je ne te dis pas cela parce que je serais meilleur que toi. Je te le dis parce que le cor est dans ma main, et que je ne veux pas que ton sang me soit redemandé.
 
 ### Le cœur sage et le cœur insensé
 
-Mais revenons à la prière de Moïse, car elle ne s'achève pas sur la peur. Elle s'achève sur la sagesse : « afin que nous appliquions notre cœur à la sagesse ».
+Mais revenons à la prière de Moïse, car elle ne s'achève pas sur la peur. Elle s'achève sur la sagesse : « afin que notre cœur acquière la sagesse ».
 
 Compter ses jours n'est pas un exercice morbide. On ne les compte pas comme un condamné compte les heures qui le séparent de l'exécution. On les compte comme un serviteur fidèle qui sait que son maître va revenir et qui veut être trouvé à l'ouvrage. Le compte engendre la sagesse, et la sagesse engendre une vie nouvelle.
 
@@ -109,9 +105,9 @@ Les croyants d'autrefois le savaient. Il y a six siècles, Thomas a Kempis écri
 
 Et la sagesse, selon l'Écriture, n'est pas d'abord l'instruction ou l'intelligence. Serge est très instruit. La sagesse, c'est la crainte de l'Éternel (Proverbes 9.10). C'est voir la vie comme Dieu la voit, et vivre en conséquence. C'est donner à Dieu la première place, et non la place qui reste quand les projets sont terminés.
 
-Le contraire de la sagesse, la Bible le nomme sans détour : la folie. Et l'homme qui vit sans tenir compte de Dieu, elle l'appelle l'insensé. « L'insensé dit en son cœur : Il n'y a point de Dieu » (Psaume 14.1). Prends garde : il ne le dit pas de sa bouche. De sa bouche, il chante peut-être dans la chorale. Mais dans son cœur, dans ses choix, dans son emploi du temps, dans l'usage de son argent, Dieu n'existe pas. Ou plutôt, Dieu existe pour plus tard.
+Le contraire de la sagesse, la Bible le nomme sans détour : la folie. Et l'homme qui vit sans tenir compte de Dieu, elle l'appelle l'insensé. « Les insensés se disent : “Il n'y a pas de Dieu !” » (Psaume 14.1). Prends garde : il le dit en lui-même, pas forcément de sa bouche. De sa bouche, il chante peut-être dans la chorale. Mais dans son cœur, dans ses choix, dans son emploi du temps, dans l'usage de son argent, Dieu n'existe pas. Ou plutôt, Dieu existe pour plus tard.
 
-Jésus a raconté l'histoire d'un tel homme. Un riche dont les terres avaient beaucoup rapporté, qui fit des plans pour agrandir ses greniers et se reposer de longues années. Et Dieu ne lui adressa qu'une parole : « Insensé ! cette nuit même ton âme te sera redemandée ; et ce que tu as préparé, pour qui sera-ce ? » (Luc 12.20). Nous reviendrons longuement sur cet homme. Retiens pour l'instant ceci : il savait compter ses biens. Il n'avait jamais compté ses jours.
+Jésus a raconté l'histoire d'un tel homme. Un riche dont les terres avaient beaucoup rapporté, qui fit des plans pour agrandir ses greniers et se reposer de longues années. Et Dieu ne lui adressa qu'une parole : « Insensé ! Cette nuit même, tu devras rendre ta vie. Et tout ce que tu as amassé, à qui cela reviendra-t-il ? » (Luc 12.20). Nous reviendrons longuement sur cet homme. Retiens pour l'instant ceci : il savait compter ses biens. Il n'avait jamais compté ses jours.
 
 ### Ceux qui ont bien compté
 
@@ -125,7 +121,7 @@ Serge et Maman Akissi comptent tous les deux. Mais Serge compte ce qu'il accumul
 
 C'est exactement ce que l'Écriture dit des grands croyants de l'ancienne alliance, d'Abel à Abraham, de Sara à Jacob :
 
-« C'est dans la foi qu'ils sont tous morts, sans avoir obtenu les choses promises ; mais ils les ont vues et saluées de loin, reconnaissant qu'ils étaient étrangers et voyageurs sur la terre. » (Hébreux 11.13)
+« C'est dans la foi que tous ces gens sont morts sans avoir reçu ce qui leur avait été promis ; ils l'ont seulement vu et salué de loin, en reconnaissant qu'ils étaient des étrangers et des voyageurs sur la terre. » (Hébreux 11.13)
 
 Ces hommes et ces femmes avaient appris la leçon de Moïse. Ils savaient que leurs jours étaient comptés. Mais au lieu de s'agripper au point, ils avaient les yeux fixés sur la ligne. Ils voyaient de loin la cité que Dieu leur préparait, et ils la saluaient, comme le voyageur salue de la main la maison familiale qu'il aperçoit enfin au bout de la route. Ils n'étaient pas des rêveurs oisifs : Abraham avait des troupeaux, des serviteurs, des alliances à conclure. Mais il habitait sous la tente. Son cœur avait déjà quitté la terre.
 
@@ -137,9 +133,9 @@ Je te pose donc la question que Serge n'a pas encore osé se poser : combien de 
 
 Tu ne le sais pas. Je ne le sais pas davantage. Le frère de Serge ne le savait pas non plus, ce dimanche matin où il a boutonné sa chemise pour se rendre au culte. Nul ne connaît le nombre. Et c'est précisément pour cela qu'il faut apprendre à compter.
 
-Il est pourtant un jour dont tu es certain : celui-ci. Le jour où tu lis ces lignes. Hier s'en est allé sans retour. Demain n'est promis à personne. Mais aujourd'hui t'appartient encore, et l'Écriture proclame : « Voici maintenant le temps favorable, voici maintenant le jour du salut » (2 Corinthiens 6.2).
+Il est pourtant un jour dont tu es certain : celui-ci. Le jour où tu lis ces lignes. Hier s'en est allé sans retour. Demain n'est promis à personne. Mais aujourd'hui t'appartient encore, et l'Écriture proclame : « C'est maintenant le moment favorable, c'est maintenant le jour du salut » (2 Corinthiens 6.2).
 
-Toi qui dis : « Dieu d'abord, mais après ce projet », écoute la parole de l'Éternel par le prophète Amos : « Prépare-toi à la rencontre de ton Dieu » (Amos 4.12). Non pas après le projet. Maintenant.
+Toi qui dis : « Dieu d'abord, mais après ce projet », écoute la parole de l'Éternel par le prophète Amos : « Prépare-toi à rencontrer ton Dieu » (Amos 4.12). Non pas après le projet. Maintenant.
 
 Toi qui chantes le dimanche et qui vis le lundi comme si Dieu n'existait pas, sache que le Roi voit le lundi aussi.
 
