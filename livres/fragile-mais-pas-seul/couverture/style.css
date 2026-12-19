@@ -1,0 +1,41 @@
+@font-face { font-family: Fraunces; font-weight: 800; src: url('../fabrication/polices/fraunces-800.ttf'); }
+@font-face { font-family: Fraunces; font-weight: 600; src: url('../fabrication/polices/fraunces-600.ttf'); }
+@font-face { font-family: Fraunces; font-style: italic; src: url('../fabrication/polices/fraunces-400-italique.ttf'); }
+@font-face { font-family: Garamond; src: url('../fabrication/polices/garamond-400.ttf'); }
+@font-face { font-family: Garamond; font-style: italic; src: url('../fabrication/polices/garamond-400-italique.ttf'); }
+@font-face { font-family: Garamond; font-weight: 600; src: url('../fabrication/polices/garamond-600.ttf'); }
+:root { --nuit: #0e1526; --nuit2: #151e33; --or: #e8a94a; --creme: #f6eedf; }
+html, body { margin: 0; padding: 0; background: #222; }
+.feuille { position: relative; height: 240mm; overflow: hidden; background: var(--nuit); }
+.abs { position: absolute; }
+.t { position: absolute; left: 0; right: 0; text-align: center; }
+/* plat 1 */
+.p1 { width: 170mm; height: 240mm; overflow: hidden; }
+.p1 > img { width: 100%; height: 100%; object-fit: cover; object-position: 38% 45%; display: block; filter: saturate(0.92) contrast(1.04); }
+.p1 .voile { inset: 0; background: linear-gradient(180deg, rgba(10,15,28,0.55) 0%, rgba(10,15,28,0) 15%, rgba(10,15,28,0) 50%, rgba(10,15,28,0.80) 67%, rgba(10,15,28,0.96) 100%); }
+.aut { font-family: Garamond; font-weight: 600; letter-spacing: 0.34em; text-transform: uppercase; font-size: 10.5pt; color: var(--creme); }
+.titre { font-family: Fraunces; font-weight: 800; color: var(--creme); font-size: 50pt; line-height: 1; letter-spacing: 0.02em; }
+.titre2 { font-family: Fraunces; font-style: italic; color: var(--or); font-size: 30pt; line-height: 1; }
+.filet { height: 0.45mm; background: var(--or); }
+.ss { font-family: Garamond; font-style: italic; color: #e9dcc4; font-size: 13pt; line-height: 1.35; }
+/* plat 4 */
+.p4 { width: 170mm; height: 240mm; background: var(--nuit); color: #ece3d1; font-family: Garamond; overflow: hidden; }
+.p4 .bande { left: 0; top: 0; width: 170mm; height: 72mm; overflow: hidden; }
+.p4 .bande img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 78%; display: block; }
+.p4 .bande .fondu { inset: 0; background: linear-gradient(0deg, var(--nuit) 0%, rgba(14,21,38,0.35) 45%, rgba(14,21,38,0.15) 100%); }
+.p4 .etiq { font-weight: 600; font-size: 8pt; letter-spacing: 0.26em; color: var(--or); text-transform: uppercase; }
+.p4 .accroche { font-family: Fraunces; font-style: italic; font-size: 14.5pt; line-height: 1.32; color: var(--creme); margin: 0; }
+.p4 .resume p { margin: 0 0 3mm 0; font-size: 10.6pt; line-height: 1.45; text-align: justify; hyphens: auto; color: #e3d9c4; }
+.p4 .promesse { font-family: Fraunces; font-weight: 600; font-style: normal; font-size: 15pt; line-height: 1.3; color: var(--or); text-align: center; margin: 0; }
+.p4 .bandeau { left: 0; top: 168mm; width: 170mm; height: 72mm; background: var(--nuit2); }
+.p4 .photo { width: 28mm; height: 28mm; border-radius: 50%; border: 1mm solid var(--or); overflow: hidden; }
+.p4 .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.p4 .bio p { margin: 0; font-size: 9.2pt; line-height: 1.4; text-align: justify; hyphens: auto; color: #e3d9c4; }
+.p4 .mentions { font-size: 6.8pt; line-height: 1.45; color: #9d9a92; }
+.p4 .isbn { background: #fff; color: #555; font-size: 7pt; text-align: center; display: flex; align-items: center; justify-content: center; line-height: 1.3; }
+/* dos */
+.dos { background: var(--nuit); border-left: 0.2mm solid #222c44; border-right: 0.2mm solid #222c44; }
+.dos .vert { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(90deg); white-space: nowrap; display: flex; align-items: baseline; gap: 9mm; }
+.dos .d-titre { font-family: Fraunces; font-weight: 800; font-size: 13pt; color: var(--creme); }
+.dos .d-titre i { font-weight: 400; color: var(--or); }
+.dos .d-aut { font-family: Garamond; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; font-size: 7.5pt; color: var(--or); }
