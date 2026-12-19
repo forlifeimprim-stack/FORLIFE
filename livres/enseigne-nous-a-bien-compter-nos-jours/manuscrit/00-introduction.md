@@ -87,28 +87,6 @@ C'est dans cet esprit que ce livre voudrait être écrit. Avec la fermeté de la
 
 Remarque où se trouve ce verset : dans le même chapitre que la sentinelle. Le cor et l'appel au retour sont inséparables. Dieu fait sonner l'alarme parce qu'il veut que nous vivions.
 
-### À qui s'adresse ce livre
-
-Ce livre s'adresse à tous.
-
-Il s'adresse à toi qui ne crois pas encore, ou qui crois vaguement qu'« il y a quelque chose après ». Tu as peut-être assisté à des funérailles qui t'ont laissé sans réponse. Ce livre voudrait te montrer que la question de l'éternité n'est pas une affaire de religion parmi d'autres, mais la question la plus sérieuse de ton existence.
-
-Il s'adresse à toi qui vas à l'église, mais dont la vie, du lundi au samedi, ne se distingue guère de celle du monde. Tu chantes « Je suis étranger sur la terre », mais tu vis comme un propriétaire. Tu dis « Dieu d'abord », mais Dieu vient toujours après le projet en cours. Ce livre est d'abord écrit pour toi, parce que tu es en plus grand danger que tu ne le penses.
-
-Il s'adresse enfin à toi qui marches déjà avec le Seigneur, mais qui sens la fatigue du chemin, la séduction du monde, la tentation de t'installer. Ce livre voudrait raviver en toi la vision de la patrie, et t'aider à finir la course.
-
-Au fil des chapitres, tu croiseras deux personnes. Serge, un homme d'Abidjan qui a tout pour réussir et qui renvoie Dieu à plus tard. Et Maman Akissi, une veuve d'Abengourou qui n'a presque rien, mais qui vit déjà comme une citoyenne du ciel. Ils ne sont pas des héros de roman. Ils sont des miroirs. Tu te reconnaîtras peut-être dans l'un, et tu désireras peut-être ressembler à l'autre.
-
-### Comment lire ce livre
-
-Lis-le lentement. Ce n'est pas un livre à dévorer en une nuit, mais un livre à méditer, un chapitre à la fois.
-
-Lis-le la Bible ouverte. Chaque chapitre part d'un texte de l'Écriture. Ne te contente pas de ce que j'en dis : va lire le passage toi-même, en entier. C'est la Parole de Dieu qui juge et qui guérit, non celle de l'auteur.
-
-Lis-le en priant. Demande à Dieu, avant chaque chapitre, ce que Moïse lui demandait : « Enseigne-moi à bien compter mes jours. » Et quand une phrase te touchera, ne passe pas à la suivante trop vite. Arrête-toi. Laisse le Saint-Esprit faire son œuvre.
-
-Et surtout, ne remets pas à plus tard ce que Dieu te demandera aujourd'hui. Ce serait commettre, au moment même où tu lis, la faute contre laquelle ce livre veut te mettre en garde.
-
 Le cor va sonner. Prête l'oreille.
 
 « Aujourd'hui, si vous entendez sa voix, ne vous endurcissez pas. » (Hébreux 3.15)
