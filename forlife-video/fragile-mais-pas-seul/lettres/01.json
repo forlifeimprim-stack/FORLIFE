@@ -1,0 +1,19 @@
+{
+ "titre": "À toi qu’on n’a pas appelé",
+ "numero": 1,
+ "repliques": [
+  {"dit": "Kouadio Koffi Élisée est moniteur auprès des jeunes. Dans Fragile, mais pas seul, il t'écrit des lettres, comme un grand frère.", "ecrit": "Kouadio Koffi Elisée|est moniteur auprès des jeunes.|Dans « Fragile, mais pas seul »,|il t’écrit des lettres,|comme un grand frère.", "pause": 0.55},
+  {"dit": "Lettre numéro un : à toi qu'on n'a pas appelé.", "ecrit": "Lettre numéro un :|à toi qu’on n’a pas appelé.", "pause": 0.7},
+  {"dit": "Josué a dix huit ans. C'est le mariage du fils aîné de la maison. On appelle les frères et sœurs, un par un.", "ecrit": "Josué a dix-huit ans.|C’est le mariage|du fils aîné de la maison.|On appelle les frères et sœurs,|un par un.", "pause": 0.4},
+  {"dit": "Lui attend. Mais son nom ne vient jamais.", "ecrit": "Lui attend.|Mais son nom ne vient jamais.", "pause": 0.75},
+  {"dit": "Le soir, il écrit : même dedans, je suis dehors. Puis il efface tout.", "ecrit": "Le soir, il écrit :|« Même dedans, je suis dehors. »|Puis il efface tout.", "pause": 0.75},
+  {"dit": "Dans la Bible aussi, un garçon a été oublié : David.", "ecrit": "Dans la Bible aussi,|un garçon a été oublié : David.", "pause": 0.4},
+  {"dit": "Quand le prophète Samuel vient choisir un roi, son père dit seulement : il reste encore le plus jeune.", "ecrit": "Quand le prophète Samuel|vient choisir un roi,|son père dit seulement :|« Il reste encore le plus jeune. »", "pause": 0.5},
+  {"dit": "Mais Samuel refuse de commencer sans lui. Et c'est lui que Dieu choisit.", "ecrit": "Mais Samuel refuse|de commencer sans lui.|Et c’est lui que Dieu choisit.", "pause": 0.8},
+  {"dit": "Si on ne t'a pas appelé, toi non plus, tu n'y es pour rien.", "ecrit": "Si on ne t’a pas appelé,|toi non plus,|tu n’y es pour rien.", "pause": 0.5},
+  {"dit": "Et Dieu te dit : Je t'appelle par ton nom. Tu es à moi !", "ecrit": "Et Dieu te dit :|« Je t’appelle par ton nom :|tu es à moi ! »", "pause": 0.9},
+  {"dit": "Alors ne reste pas seul avec ça. Parle à un adulte de confiance.", "ecrit": "Alors ne reste pas seul avec ça.|Parle à un adulte de confiance.", "pause": 0.7},
+  {"dit": "Retrouve toute la lettre dans le livre Fragile, mais pas seul.", "ecrit": "Retrouve toute la lettre|dans le livre|« Fragile, mais pas seul ».", "pause": 0.45},
+  {"dit": "Et surtout, abonne-toi : une nouvelle vidéo t'attend pour chaque lettre du livre.", "ecrit": "Et surtout, abonne-toi :|une nouvelle vidéo t’attend|pour chaque lettre du livre.", "pause": 2.4}
+ ]
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><title>Fragile, mais pas seul : lettre 1</title>
+<style>
+@font-face{font-family:Fr;font-weight:800;src:url(polices/fraunces-800.ttf)}
+@font-face{font-family:Fr;font-weight:600;src:url(polices/fraunces-600.ttf)}
+@font-face{font-family:Fr;font-style:italic;src:url(polices/fraunces-400-italique.ttf)}
+@font-face{font-family:Ga;src:url(polices/garamond-400.ttf)}
+@font-face{font-family:Ga;font-weight:600;src:url(polices/garamond-600.ttf)}
+@font-face{font-family:Ga;font-style:italic;src:url(polices/garamond-400-italique.ttf)}
+:root{--nuit:#0e1526;--or:#e8a94a;--creme:#f6eedf;--encre:#2a2f40}
+*{box-sizing:border-box;margin:0}body{background:#000;overflow:hidden}
+#f{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--nuit);color:var(--creme);font-family:Ga}
+.ph,.a{position:absolute}.ph{inset:0;overflow:hidden}.ph img{position:absolute;width:100%;height:100%;object-fit:cover;transform-origin:50% 45%}
+.ph i{position:absolute;inset:0}
+#voile{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,21,38,.72) 0,rgba(14,21,38,.45) 18%,rgba(14,21,38,0) 34%,rgba(14,21,38,0) 48%,rgba(14,21,38,.82) 72%,rgba(14,21,38,.95) 100%)}
+#cap{left:80px;right:80px;top:1350px;height:200px;text-wrap:balance;display:flex;align-items:center;justify-content:center;text-align:center;font:600 68px/1.15 Fr;text-shadow:0 3px 18px rgba(0,0,0,.55)}
+.livre{filter:drop-shadow(0 40px 50px rgba(0,0,0,.6))}.livre img{display:block;width:100%;border-radius:4px 10px 10px 4px}
+.livre:after{content:"";position:absolute;left:0;top:0;bottom:0;width:26px;background:linear-gradient(90deg,rgba(255,255,255,.22),rgba(0,0,0,.25) 60%,transparent)}
+.pap{background:var(--creme);color:var(--encre);border-radius:6px;box-shadow:0 34px 70px rgba(0,0,0,.5)}
+.li{position:absolute;left:70px;right:70px;height:96px;border-bottom:3px solid rgba(42,47,64,.25)}
+</style>
+<div id="f"><div id="photos"></div><div id="voile"></div>
+
+<div id="lueur" class="a" style="inset:0;background:radial-gradient(circle at 34% 62%,rgba(255,196,96,.62),rgba(232,169,74,.2) 38%,transparent 66%);mix-blend-mode:screen"></div>
+<div id="intro" class="a" style="inset:0">
+ <div id="lv1" class="a livre" style="left:235px;top:150px;width:610px"><img src="img/couverture.jpg"></div>
+ <div id="aut" class="a" style="left:120px;top:1085px;width:840px;display:flex;gap:40px;align-items:center">
+  <img src="img/auteur.png" style="width:250px;height:250px;border-radius:50%;border:7px solid var(--or);flex:none">
+  <div><div style="font:600 58px/1.1 Fr">Kouadio Koffi<br>Elisée</div><div style="font:italic 44px/1.2 Ga;color:var(--or);margin-top:12px">Moniteur auprès des jeunes</div></div></div>
+</div>
+
+<div id="lettre" class="a pap" style="left:110px;top:430px;width:860px;height:740px;padding:100px 80px;text-align:center">
+ <div style="font:600 46px Ga;letter-spacing:.3em;color:#a8701c;padding-left:.3em">LETTRE <span id="num"></span></div>
+ <div id="tit" style="font:800 104px/1.08 Fr;margin-top:60px;text-wrap:balance"></div>
+ <svg class="a" style="left:80px;bottom:110px" width="700" height="30"><path id="trait" d="M4 18 C170 4 330 26 696 10" fill="none" stroke="#e8a94a" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1"/></svg>
+</div>
+
+<div id="perso" class="a" style="left:80px;top:170px"><div style="font:800 130px/1 Fr">Josué</div><div style="font:italic 46px Ga;color:var(--or);margin-top:14px">18 ans, personnage du livre</div></div>
+
+<div id="liste" class="a pap" style="left:150px;top:400px;width:780px;height:760px">
+ <div style="font:600 52px Fr;text-align:center;padding-top:62px">Frères et sœurs du marié</div><div id="rangs"></div></div>
+
+<div id="statut" class="a" style="left:110px;top:215px;width:860px;background:rgba(20,28,48,.97);border-radius:40px;padding:56px 60px 64px;box-shadow:0 30px 70px rgba(0,0,0,.5)">
+ <div style="font:600 40px Ga;color:var(--or)">Mon statut</div><div id="st" style="font:italic 84px/1.2 Fr;margin-top:26px;height:204px"></div></div>
+
+<div id="david" class="a" style="left:80px;top:170px"><div style="font:800 130px/1 Fr">David</div><div style="font:italic 46px Ga;margin-top:14px">oublié dans le champ, avec les brebis</div></div>
+
+<div id="reste" class="a" style="left:80px;right:80px;top:300px;text-align:center"><div style="font:italic 112px/1.14 Fr">« Il reste encore<br>le plus jeune. »</div><div style="font:600 48px Ga;margin-top:40px">1 Samuel 16:11</div></div>
+
+<div id="nom" class="a pap" style="left:150px;top:790px;width:780px;height:480px;text-align:center">
+ <div style="font:600 52px Fr;padding-top:40px">Appelé par Dieu</div>
+ <div class="a" style="left:70px;right:70px;top:140px;height:190px;border-bottom:3px solid rgba(42,47,64,.25)"><div id="ton" style="font:italic 150px/1.2 Fr;color:#b87a1e">Ton nom</div></div>
+ <div style="position:absolute;left:0;right:0;bottom:40px;font:600 44px Ga;color:#a8701c">Ésaïe 43:1</div></div>
+<div id="verset" class="a" style="left:60px;right:60px;top:1310px;text-align:center;font:italic 80px/1.2 Fr;text-shadow:0 3px 20px rgba(0,0,0,.6)"><div id="v1">« Je t’appelle par ton nom&nbsp;:</div><div id="v2" style="color:var(--or)">tu es à moi ! »</div></div>
+
+<div id="fin" class="a" style="inset:0">
+ <div id="lv2" class="a livre" style="left:290px;top:180px;width:500px"><img src="img/couverture.jpg"></div>
+ <div id="lire" class="a" style="left:60px;right:60px;top:960px;text-align:center;font:600 54px/1.25 Ga">Lis la lettre entière dans le livre</div>
+ <div id="abo" class="a" style="left:190px;top:1110px;width:700px;height:170px;border-radius:85px;background:var(--or);color:var(--nuit);display:flex;align-items:center;justify-content:center;gap:30px;font:800 86px Fr">
+  <svg width="74" height="84" viewBox="0 0 74 84" id="cl" style="transform-origin:37px 6px"><path d="M37 4a7 7 0 0 1 7 7v3c13 4 20 14 20 28v16l8 11H2l8-11V42c0-14 7-24 20-28v-3a7 7 0 0 1 7-7z" fill="#0e1526"/><path d="M26 73a11 11 0 0 0 22 0z" fill="#0e1526"/></svg>Abonne-toi</div>
+ <div id="cred" class="a" style="left:0;right:0;top:1790px;text-align:center;font:32px Ga;color:#b9b3a4">Photos : Freepik</div>
+</div>
+<div id="cap" class="a"></div></div>
+<script src="reperes.js"></script>
+<script>
+const $=i=>document.getElementById(i),R=REP.r,B=(i,k)=>R[i].blocs[k][0],DUR=REP.duree;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),o5=x=>1-Math.pow(1-cl(x),4),io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const e=(t,a,d=.6)=>o5((t-a)/d),s=(t,a,d=.35)=>1-io((t-a)/d);
+// photos : [fichier, début, cadrage, zoom début, zoom fin, teinte]
+const P=[["priere-flou",-1,"50% 40%",1.1,1.2,"rgba(14,21,38,.55)"],
+["josue",R[2].t-.25,"50% 30%",1.02,1.1,"rgba(14,21,38,.3)"],
+["mariage",B(2,1)-.2,"52% 50%",1.02,1.14,"rgba(14,21,38,.12)"],
+["fete",B(2,3)-.2,"62% 50%",1.02,1.12,"rgba(14,21,38,.32)"],
+["josue",R[3].t-.2,"50% 30%",1.02,1.12,"rgba(14,21,38,.5)"],
+["tel",R[4].t-.3,"50% 60%",1.04,1.14,"rgba(14,21,38,.15)"],
+["brebis",R[5].t-.3,"60% 60%",1.02,1.14,"rgba(14,21,38,.2)"],
+["berger",R[6].t-.2,"34% 50%",1.02,1.5,"rgba(14,21,38,.42)"],
+["lac",R[8].t-.35,"50% 45%",1.04,1.14,"rgba(14,21,38,.12)"],
+["soleil",R[9].t-.2,"70% 40%",1.02,1.12,"rgba(14,21,38,.3)"],
+["banc",R[10].t-.35,"80% 70%",1.02,1.12,"rgba(14,21,38,.15)"],
+["priere-flou",R[11].t-.35,"50% 40%",1.1,1.22,"rgba(14,21,38,.55)"]];
+$("photos").innerHTML=P.map(p=>`<div class="ph"><img src="img/${p[0]}.jpg" style="object-position:${p[2]}"><i style="background:${p[5]}"></i></div>`).join("");
+const ph=[...document.querySelectorAll(".ph")];
+$("num").textContent=REP.numero;$("tit").textContent=REP.titre;
+$("rangs").innerHTML=[0,1,2,3].map(i=>`<div class="li" style="top:${170+i*132}px;${i==3?'border-bottom-style:dashed;border-color:#b87a1e':''}">${i<3?`<svg width="640" height="96"><path class="nm" d="M10 62 q14 -44 30 -6 t34 2 t30 -8 t38 6 t34 -4 t${40+i*22} 2" fill="none" stroke="#2a2f40" stroke-width="6" stroke-linecap="round" pathLength="1" stroke-dasharray="1"/><path class="ok" d="M560 52 l22 24 l44 -56" fill="none" stroke="#b87a1e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></svg>`:'<div id="vide" style="font:italic 74px Fr;color:#b87a1e;text-align:center;line-height:96px">Josué ?</div>'}</div>`).join("");
+const nm=[...document.querySelectorAll(".nm")],ok=[...document.querySelectorAll(".ok")];
+function bloc(id,t,a,z,y=70,rot=0){const el=$(id),on=t>=a&&t<z+.35;el.style.visibility=on?"visible":"hidden";if(!on)return;const k=e(t,a,.7),q=io((t-z)/.35);el.style.opacity=Math.min(1,k*1.6)*(1-q);
+ el.style.transform=`translateY(${(1-k)*y-q*60-(t-a)*3}px) rotate(${rot*(1-k)+rot*.25}deg)`}
+const TXT="Même dedans, je suis dehors.";
+function draw(t){
+ P.forEach((p,i)=>{const n=P[i+1],a=p[1],z=n?n[1]+.6:DUR+1,on=t>=a&&t<z,el=ph[i];el.style.visibility=on?"visible":"hidden";if(!on)return;
+  const k=i?io((t-a)/.6):1,q=n?io((t-n[1])/.6):0,u=cl((t-a)/((n?n[1]+.6:DUR)-a));
+  el.style.clipPath=`inset(${(1-k)*100}% 0 0 0)`;el.firstChild.style.transform=`translateY(${(1-k)*12-q*8}%) scale(${p[3]*Math.pow(p[4]/p[3],u)})`;});
+ // livre + auteur
+ bloc("intro",t,-1,R[1].t-.3,0);
+ $("lv1").style.transform=`perspective(1800px) translateY(${(1-e(t,-.35,1))*160-t*2}px) rotateY(${-16+13*e(t,-.2,1.6)+t*.5}deg)`;
+ const ka=e(t,B(0,0)+.1,.8);$("aut").style.opacity=ka;$("aut").style.transform=`translateX(${(1-ka)*-90}px)`;
+ bloc("lettre",t,R[1].t-.15,R[2].t-.4,220,-2);$("trait").style.strokeDashoffset=1-io((t-B(1,1)-.3)/.9);
+ bloc("perso",t,R[2].t,B(2,1)-.3);
+ bloc("liste",t,B(2,3)-.1,R[4].t-.45,160,1.5);
+ for(let i=0;i<3;i++){const a=B(2,3)+.3+i*.72;nm[i].style.strokeDashoffset=1-io((t-a)/.45);ok[i].style.strokeDashoffset=1-io((t-a-.4)/.25)}
+ const v=io((t-B(3,0)-.1)/.4)*(1-io((t-B(3,1)-1)/.9));$("vide").style.opacity=v;$("vide").style.transform=`translateX(${io((t-B(3,1)-1)/.9)*120}px)`;
+ bloc("statut",t,R[4].t-.35,R[5].t+.1,90);
+ {const a=B(4,1),n=Math.floor(cl((t-a)/1.5)*TXT.length),d=Math.floor(cl((t-B(4,2)-.05)/.75)*TXT.length),c=Math.max(0,n-d);$("st").innerHTML=TXT.slice(0,c)+`<span style="border-left:5px solid #e8a94a;margin-left:6px;opacity:${(t*1.8%1)<.6||(c>0&&c<TXT.length)?1:0}"></span>`}
+ bloc("david",t,B(5,1)+.5,R[6].t-.35);
+ bloc("reste",t,B(6,3)-.1,R[7].t-.35);
+ bloc("nom",t,R[9].t+.1,R[10].t-.45,160,1.5);
+ {const k=io((t-B(9,1)-.25)/.9);$("ton").style.clipPath=`inset(-20% ${(1-k)*100}% -20% 0)`}
+ bloc("verset",t,B(9,1)-.1,R[10].t-.45,40);$("v2").style.opacity=e(t,B(9,2)-.05,.5);
+ $("lueur").style.opacity=io((t-B(7,2)+.1)/1.3)*(1-io((t-R[8].t+.35)/.5));
+ // fin
+ bloc("fin",t,R[11].t-.1,DUR+2,0);
+ $("lv2").style.transform=`perspective(1800px) translateY(${(1-e(t,R[11].t-.1,1))*200}px) rotateY(${14-12*e(t,R[11].t,1.5)-(t-R[11].t)*.5}deg)`;
+ $("lire").style.opacity=e(t,R[11].t+.4);
+ {const a=B(12,0)+.35,k=e(t,a,.6),pu=t>a+.9?Math.pow(Math.max(0,Math.sin((t-a-.9)*Math.PI*1.15)),6)*.05:0;$("abo").style.opacity=cl(k*1.5);$("abo").style.transform=`translateY(${(1-k)*90}px) scale(${1+pu})`;$("cl").style.transform=`rotate(${t>a+.6?Math.sin((t-a)*13)*14*Math.exp(-((t-a-.6)%1.74)*2.6):0}deg)`}
+ $("cred").style.opacity=.9*e(t,R[11].t+.6);
+ // sous-titres
+ let c="",ct=0,cz=0;R.forEach((r,i)=>r.blocs.forEach((b,k)=>{const z=r.blocs[k+1]?r.blocs[k+1][0]:Math.min(r.fin+.3,R[i+1]?R[i+1].t:99);
+  const cache=(i==1&&k==1)||(i==4&&k==1)||(i==6&&k==3)||(i==9&&k>0);if(t>=b[0]-.06&&t<z-.06&&!cache){c=b[1];ct=b[0]-.06;cz=z-.06}}));
+ $("cap").textContent=c.replace(/ ([:!?»])/g,"\u00a0$1").replace(/« /g,"«\u00a0");const kc=e(t,ct,.28);$("cap").style.opacity=kc;$("cap").style.transform=`translateY(${(1-kc)*26}px)`;
+}
+window.seek=draw;
+Promise.all([...document.images].map(i=>i.decode())).then(()=>Promise.all(["800 20px Fr","600 20px Fr","italic 20px Fr","20px Ga","600 20px Ga","italic 20px Ga"].map(f=>document.fonts.load(f,"éÉœ")))).then(()=>{draw(0);window.ready=true;
+ if(location.hash=="#lire"){const t0=performance.now();(function l(){draw(((performance.now()-t0)/1000)%DUR);requestAnimationFrame(l)})()}});
+</script></html>
