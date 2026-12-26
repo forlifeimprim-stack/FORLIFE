@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><title>Fragile, mais pas seul</title>
+<!-- Film des lettres 2 et suivantes : serie.html?l=02 charge reperes/02.js (instants) et scenes/02.js (images et textes). -->
+<style>
+@font-face{font-family:Fr;font-weight:800;src:url(polices/fraunces-800.ttf)}
+@font-face{font-family:Fr;font-weight:600;src:url(polices/fraunces-600.ttf)}
+@font-face{font-family:Fr;font-style:italic;src:url(polices/fraunces-400-italique.ttf)}
+@font-face{font-family:Ga;src:url(polices/garamond-400.ttf)}
+@font-face{font-family:Ga;font-weight:600;src:url(polices/garamond-600.ttf)}
+@font-face{font-family:Ga;font-style:italic;src:url(polices/garamond-400-italique.ttf)}
+:root{--nuit:#0e1526;--or:#e8a94a;--creme:#f6eedf;--encre:#2a2f40}
+*{box-sizing:border-box;margin:0}body{background:#000;overflow:hidden}
+#f{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--nuit);color:var(--creme);font-family:Ga}
+.ph,.a{position:absolute}.ph{inset:0;overflow:hidden}.ph img{position:absolute;width:100%;height:100%;object-fit:cover;transform-origin:50% 45%}
+.ph i{position:absolute;inset:0}
+#voile{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,21,38,.72) 0,rgba(14,21,38,.45) 18%,rgba(14,21,38,0) 34%,rgba(14,21,38,0) 48%,rgba(14,21,38,.82) 72%,rgba(14,21,38,.95) 100%)}
+#cap{left:80px;right:80px;top:1350px;height:200px;text-wrap:balance;display:flex;align-items:center;justify-content:center;text-align:center;font:600 68px/1.15 Fr;text-shadow:0 3px 18px rgba(0,0,0,.55)}
+.livre{filter:drop-shadow(0 40px 50px rgba(0,0,0,.6))}.livre img{display:block;width:100%;border-radius:4px 10px 10px 4px}
+.livre:after{content:"";position:absolute;left:0;top:0;bottom:0;width:26px;background:linear-gradient(90deg,rgba(255,255,255,.22),rgba(0,0,0,.25) 60%,transparent)}
+.pap{background:var(--creme);color:var(--encre);border-radius:6px;box-shadow:0 34px 70px rgba(0,0,0,.5)}
+.li{position:absolute;left:70px;right:70px;height:96px;border-bottom:3px solid rgba(42,47,64,.25)}
+.tir{inset:34px 34px 130px;overflow:hidden}.tir img{position:absolute;height:100%;left:-52px}
+.tache{position:relative;font:800 92px/1.3 Fr;width:max-content}.tache:after{content:"";position:absolute;left:0;bottom:8px;height:8px;width:calc(100%*var(--k,0));background:var(--or);border-radius:4px}
+.grand{font:800 94px/1.1 Fr}.no{font:600 46px Ga;color:var(--or);letter-spacing:.14em;margin-bottom:22px}
+.pas{display:flex;align-items:center;gap:36px;margin-top:40px;font:800 78px/1.08 Fr}.pas b{flex:none;width:104px;height:104px;border-radius:50%;background:var(--or);color:var(--nuit);display:flex;align-items:center;justify-content:center;font:800 62px Fr}
+.fl{position:absolute;inset:0;width:100%;height:100%}.epr{position:absolute;left:80px;top:470px;width:920px;height:780px;background:var(--creme);border-radius:6px;box-shadow:0 34px 70px rgba(0,0,0,.55)}
+.epr div{position:absolute;inset:28px;overflow:hidden}.ph .epr img{object-fit:cover}
+.sc{position:absolute;left:70px;right:70px;text-align:center}.it{font:italic 112px/1.14 Fr;text-shadow:0 4px 26px rgba(0,0,0,.55)}.ref{font:600 46px Ga;margin-top:38px;color:var(--creme)}
+.nomp{font:800 130px/1 Fr}.sous{text-shadow:0 2px 14px rgba(0,0,0,.8);font:italic 46px Ga;color:var(--or);margin-top:14px}
+</style>
+<div id="f"><div id="photos"></div><div id="voile"></div>
+<div id="intro" class="a" style="inset:0">
+ <div id="lv1" class="a livre" style="left:235px;top:150px;width:610px"><img src="img/couverture.jpg"></div>
+ <div id="aut" class="a" style="left:120px;top:1085px;width:840px;display:flex;gap:40px;align-items:center">
+  <img src="img/auteur.png" style="width:250px;height:250px;border-radius:50%;border:7px solid var(--or);flex:none">
+  <div><div style="font:600 58px/1.1 Fr">Kouadio Koffi<br>Elisée</div><div style="font:italic 44px/1.2 Ga;color:var(--or);margin-top:12px">Moniteur auprès des jeunes</div></div></div>
+</div>
+
+<div id="lettre" class="a pap" style="left:110px;top:430px;width:860px;height:740px;padding:100px 80px;text-align:center">
+ <div style="font:600 46px Ga;letter-spacing:.3em;color:#a8701c;padding-left:.3em">LETTRE <span id="num"></span></div>
+ <div id="tit" style="font:800 104px/1.08 Fr;margin-top:60px;text-wrap:balance"></div>
+ <svg class="a" style="left:80px;bottom:110px" width="700" height="30"><path id="trait" d="M4 18 C170 4 330 26 696 10" fill="none" stroke="#e8a94a" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1"/></svg>
+</div>
+
+<div id="scenes"></div>
+<div id="fin" class="a" style="inset:0">
+ <div id="lv2" class="a livre" style="left:290px;top:180px;width:500px"><img src="img/couverture.jpg"></div>
+ <div id="lire" class="a" style="left:60px;right:60px;top:960px;text-align:center;font:600 54px/1.25 Ga">Lis la lettre entière dans le livre</div>
+ <div id="abo" class="a" style="left:190px;top:1110px;width:700px;height:170px;border-radius:85px;background:var(--or);color:var(--nuit);display:flex;align-items:center;justify-content:center;gap:30px;font:800 86px Fr">
+  <svg width="74" height="84" viewBox="0 0 74 84" id="cl" style="transform-origin:37px 6px"><path d="M37 4a7 7 0 0 1 7 7v3c13 4 20 14 20 28v16l8 11H2l8-11V42c0-14 7-24 20-28v-3a7 7 0 0 1 7-7z" fill="#0e1526"/><path d="M26 73a11 11 0 0 0 22 0z" fill="#0e1526"/></svg>Abonne-toi</div>
+ <div id="suite" class="a" style="left:60px;right:60px;top:1370px;text-align:center"><div style="font:600 44px Ga;color:var(--or);letter-spacing:.06em">Prochaine lettre</div><div id="proch" style="font:italic 70px/1.18 Fr;margin-top:16px"></div></div>
+ <div id="cred" class="a" style="left:60px;right:60px;top:1740px;text-align:center;text-wrap:balance;font:28px/1.25 Ga;color:#b9b3a4"></div>
+</div>
+<div id="cap" class="a"></div></div>
+<script src="moteur.js"></script></html>

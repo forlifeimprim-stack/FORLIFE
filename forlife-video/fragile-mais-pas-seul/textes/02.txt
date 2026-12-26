@@ -1,0 +1,118 @@
+2 À toi qui portes la nuit tout seul
+
+auteur 01-1 0
+Kouadio Koffi Elisée@0 / est moniteur auprès des jeunes.@1.25
+
+livre 01-1 0.4 =10.4
+Il a écrit un livre :@3.19 / « Fragile, mais pas seul »,@4.45 / un livre fait de lettres,@6.45 / comme un grand frère@7.97 / écrit à quelqu’un qu’il aime.@8.87
+
+titre 1 0.24
+Voici la deuxième lettre. / Elle s’appelle : / À toi qui portes la nuit tout seul.
+
+adresse 1 0.96
+Si tu es fatigué / et que personne|ne le sait, / elle est pour toi.
+
+awa 1 0.24
+Awa a dix-neuf ans. / Elle est en terminale,|à Anyama.
+
+mere 1 0.24
+Depuis un an,|sa mère est malade. / Son père, gardien de nuit, / ne rentre que le dimanche.
+
+tient 1 0.32
+Alors, c’est Awa|qui tient la nuit.
+
+h2 1 0.4
+À deux heures, / elle donne|les comprimés.@22.45
+
+h3 1 0.4
+À trois heures, / elle aide sa mère|à se tourner.
+
+h4 1 0.24
+À quatre heures et demie, / elle est debout :@27.75 / l’eau, / la bouillie, / le petit frère à réveiller.
+
+bac 1 0.64
+Entre-temps, / elle révise son bac, / à la lumière du téléphone.
+
+pardon 1 0.64
+Une nuit, sa mère lui dit : / « Pardon, ma fille. / Je suis devenue ta charge. »
+
+pleure 1 0.8
+Awa pleure sans bruit, / la main sur la bouche.
+
+eglise 1 0.56
+À l’église, on lui reproche : / « Tu as changé. » / Personne ne sait.
+
+soir 1 0
+Un soir, elle écrit|à une amie :
+
+statut 1 1.2
+« Je suis fatiguée. » / Puis elle efface le message.
+
+david 1 0.24
+David aussi a connu|des nuits sans témoin. / Avant d’être roi, / il gardait les brebis|de son père.
+
+lion 1 0.4
+Quand un lion|emportait une brebis, / David était seul.
+
+courait 1 0.56
+Et pourtant,|il courait après le lion, / et il arrachait la brebis|de sa gueule.
+
+matin 1 0.4
+Le matin, personne|ne lui disait merci, / parce que|personne ne savait.
+
+vu 1 0.96
+Mais Dieu, lui, / avait tout vu.
+
+voila 01-3 0 =36.75
+Voilà le message de cette lettre.@35.12
+
+ingrat 2 0.32
+Ta fatigue ne fait pas|de toi un ingrat. / Elle dit seulement|combien tu portes.
+
+veille 2 0.72
+Et Dieu veille avec toi : / « Celui qui te garde|ne sommeillera point. »
+
+dormir 2 0.96
+Tu as le droit de dormir. / Pendant que tu fermes|les yeux, / lui reste éveillé.
+
+pieges 01-4 0 =2.95
+Mais attention à deux pièges.@0 / Le premier :@2.27
+
+piege1 2 0.32
+Tout porter seul,|sans rien dire, / jusqu’au jour|où l’on craque.
+
+second 01-4 0 =8.75
+Le second :@8.15
+
+piege2 2 0.64
+La fausse aide. / Celui qui propose de payer|les médicaments, / et qui attend|quelque chose en retour. / C’est un autre lion.
+
+faire 01-4 0.08 =19.6
+Alors, que faire|dès aujourd’hui ?@17.63
+
+un 2 0.32
+D’abord, nomme ton lion : / écris ce qui te pèse|vraiment.
+
+deux 2 0.32
+Ensuite, / parle à un adulte|de confiance. / Awa pourrait|dire simplement : / « Ma mère est malade, / et c’est moi qui m’en occupe|la nuit. »
+
+trois 2 0.4
+Enfin, laisse les autres|porter avec toi : / une voisine, / un camarade, / un oncle. / Tu n’es pas un poids / quand tu demandes de l’aide.
+
+victoires 2 0.72
+Et compte tes victoires : / chaque nuit traversée / est une brebis|arrachée au lion.
+
+parole 2 0.16
+Et garde cette parole|de Jésus :
+
+verset 2 1
+« Venez à moi, / vous tous qui êtes|fatigués et chargés, / et je vous donnerai du repos. »
+
+lire 01-4 0
+Lis la lettre entière@38.28 / dans le livre|« Fragile, mais pas seul ».@39.4
+
+abonne 01-4 0.16 =44.75
+Et surtout, abonne-toi@41.64 / pour ne pas manquer|les prochaines vidéos.@43
+
+suite 2 3.2
+La prochaine lettre s’adresse / à toi dont on a noyé|les rêves.

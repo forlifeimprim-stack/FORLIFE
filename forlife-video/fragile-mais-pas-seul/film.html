@@ -88,7 +88,7 @@
  <div id="cred" class="a" style="left:0;right:0;top:1790px;text-align:center;font:32px Ga;color:#b9b3a4">Photos : Freepik / Magnific</div>
 </div>
 <div id="cap" class="a"></div></div>
-<script src="reperes.js"></script>
+<script src="reperes/01.js"></script>
 <script>
 const $=i=>document.getElementById(i),R=REP.r,Q=Object.fromEntries(R.map(r=>[r.cle,r])),T=(c,k=0)=>Q[c].blocs[k][0],DUR=REP.duree;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),o5=x=>1-Math.pow(1-cl(x),4),io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};

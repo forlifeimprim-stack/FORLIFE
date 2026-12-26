@@ -1,0 +1,112 @@
+3 À toi dont on a noyé les rêves
+
+auteur 01-1 0
+Kouadio Koffi Elisée@0 / est moniteur auprès des jeunes.@1.25
+
+livre 01-1 0.5 =10.4
+Il a écrit un livre :@3.19 / « Fragile, mais pas seul »,@4.45 / un livre fait de lettres,@6.45 / comme un grand frère@7.97 / écrit à quelqu’un qu’il aime.@8.87
+
+titre 1 0.3
+Voici la troisième lettre. / Elle s’appelle : / À toi dont on a noyé les rêves.
+
+adresse 1 1.4
+Si tu as déjà caché|ce que tu aimes, / pour ne plus entendre|qu’on s’en moque, / elle est pour toi.
+
+didier 1 0.4
+Didier a dix-huit ans. / Il est en terminale,|à Bouaké.
+
+plan 1 0.6
+Son père, instituteur,|a tout prévu : / son fils sera ingénieur.
+
+coud 1 0.8
+Didier, lui, / coud. / Depuis ses treize ans, / il fait des chemises|en pagne, / et il les vend|à ses camarades.
+
+robe 1 0.6
+Le mois dernier, / il a cousu la robe / d’anniversaire|de sa cousine. / Tout le monde|a pris des photos.
+
+diner 1 0
+Au dîner, / son père n’en dit pas un mot.
+
+bulletin 1 0.8
+Il pose le doigt|sur le bulletin : / mathématiques, / huit sur vingt.@36.09
+
+machine 1 1
+« C’est ta machine|qui va te nourrir ? / Je ne veux plus la voir|avant le bac. »
+
+tait 1 1.5
+Didier se tait. / Le soir, / il se demande|s’il a jamais eu / le droit de rêver.
+
+mur 1 0.3
+David aussi|s’est heurté à un mur. / Face au géant Goliath, / quelque chose brûle en lui.
+
+frere 1 0.3
+Mais son grand frère|lui lance : / « Je connais ton orgueil. »
+
+roi 1 0.8
+Et le roi lui dit : / « Tu es un enfant. »
+
+ailleurs 1 1.2
+David ne se bat pas|avec son frère. / Il ne se laisse pas|écraser non plus. / Il se tourne ailleurs, / et il avance.
+
+elisee 1 0.4
+Elisée aussi a vu|ses rêves se noyer.
+
+pilote 1 0.3
+Il voulait être pilote, / puis journaliste.
+
+portes 1 0.6
+Les portes se sont fermées. / Pendant deux semaines, / il est resté enfermé,|en colère.
+
+releve 1 1.2
+Puis il s’est relevé, / dans une filière|qu’il n’avait pas choisie. / Et c’est elle qui l’a mené|à son métier.
+
+voila 01-3 0 =36.75
+Voilà le message de cette lettre.@35.12
+
+noyer 2 0.6
+On peut voir|son rêve se noyer, / et ne pas se noyer|avec lui.
+
+porte 2 1.4
+Cette porte, ce n’est pas toi|qui l’as fermée. / Ce qui t’appartient, / c’est le pas|que tu fais maintenant.
+
+pieges 01-4 0 =2.95
+Mais attention à deux pièges.@0 / Le premier :@2.27
+
+piege1 2 0.5
+T’enfermer, / et perdre une année de ta vie / à pleurer devant|une porte fermée.
+
+second 01-4 0 =8.75
+Le second :@8.15
+
+piege2 2 1
+Fuir : / dans le verre,|dans les paris, / dans les nuits|sur les réseaux.
+
+faire 01-4 0.1 =19.6
+Alors, que faire|dès aujourd’hui ?@17.63
+
+un 2 0.5
+Regarde ce qui reste ouvert : / une autre filière, / une formation, / un chemin plus long.
+
+deux 2 0.5
+Garde ton don vivant : / Didier peut réussir son bac, / et continuer de coudre.
+
+trois 2 0.4
+Et parle à tes parents, / au bon moment,|sans colère.
+
+aide 2 1.1
+Si c’est trop dur, / demande de l’aide / à quelqu’un|qu’ils respectent : / un oncle,@35.34 / un pasteur, / un moniteur.
+
+parole 01-4 0 =34.55
+Et garde cette parole de Dieu :@32.91
+
+verset 2 1.4
+« Ne dis pas :|Je suis un enfant. / Ne les crains point,@40.3 / car je suis avec toi. »
+
+lire 01-4 0
+Lis la lettre entière@38.28 / dans le livre|« Fragile, mais pas seul ».@39.4
+
+abonne 01-4 0.2 =44.75
+Et surtout, abonne-toi@41.64 / pour ne pas manquer|les prochaines vidéos.@43
+
+suite 2 3.2
+La prochaine lettre s’adresse / à toi qui étouffes|dans l’armure des autres.

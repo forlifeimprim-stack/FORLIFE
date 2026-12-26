@@ -1,0 +1,673 @@
+{
+ "titre": "À toi qui portes la nuit tout seul",
+ "numero": 2,
+ "repliques": [
+  {
+   "cle": "auteur",
+   "source": "01-1",
+   "plus": 0.0,
+   "blocs": [
+    [
+     0.0,
+     "Kouadio Koffi Elisée"
+    ],
+    [
+     1.25,
+     "est moniteur auprès des jeunes."
+    ]
+   ]
+  },
+  {
+   "cle": "livre",
+   "source": "01-1",
+   "plus": 0.4,
+   "fin": 10.4,
+   "blocs": [
+    [
+     3.19,
+     "Il a écrit un livre :"
+    ],
+    [
+     4.45,
+     "« Fragile, mais pas seul »,"
+    ],
+    [
+     6.45,
+     "un livre fait de lettres,"
+    ],
+    [
+     7.97,
+     "comme un grand frère"
+    ],
+    [
+     8.87,
+     "écrit à quelqu’un qu’il aime."
+    ]
+   ]
+  },
+  {
+   "cle": "titre",
+   "source": 1,
+   "plus": 0.24,
+   "blocs": [
+    [
+     0.0,
+     "Voici la deuxième lettre."
+    ],
+    [
+     1.79,
+     "Elle s’appelle :"
+    ],
+    [
+     2.85,
+     "À toi qui portes la nuit tout seul."
+    ]
+   ]
+  },
+  {
+   "cle": "adresse",
+   "source": 1,
+   "plus": 0.96,
+   "blocs": [
+    [
+     5.28,
+     "Si tu es fatigué"
+    ],
+    [
+     6.09,
+     "et que personne|ne le sait,"
+    ],
+    [
+     7.92,
+     "elle est pour toi."
+    ]
+   ]
+  },
+  {
+   "cle": "awa",
+   "source": 1,
+   "plus": 0.24,
+   "blocs": [
+    [
+     9.41,
+     "Awa a dix-neuf ans."
+    ],
+    [
+     11.07,
+     "Elle est en terminale,|à Anyama."
+    ]
+   ]
+  },
+  {
+   "cle": "mere",
+   "source": 1,
+   "plus": 0.24,
+   "blocs": [
+    [
+     13.41,
+     "Depuis un an,|sa mère est malade."
+    ],
+    [
+     15.69,
+     "Son père, gardien de nuit,"
+    ],
+    [
+     17.14,
+     "ne rentre que le dimanche."
+    ]
+   ]
+  },
+  {
+   "cle": "tient",
+   "source": 1,
+   "plus": 0.32,
+   "blocs": [
+    [
+     19.16,
+     "Alors, c’est Awa|qui tient la nuit."
+    ]
+   ]
+  },
+  {
+   "cle": "h2",
+   "source": 1,
+   "plus": 0.4,
+   "blocs": [
+    [
+     21.63,
+     "À deux heures,"
+    ],
+    [
+     22.45,
+     "elle donne|les comprimés."
+    ]
+   ]
+  },
+  {
+   "cle": "h3",
+   "source": 1,
+   "plus": 0.4,
+   "blocs": [
+    [
+     23.97,
+     "À trois heures,"
+    ],
+    [
+     24.7,
+     "elle aide sa mère|à se tourner."
+    ]
+   ]
+  },
+  {
+   "cle": "h4",
+   "source": 1,
+   "plus": 0.24,
+   "blocs": [
+    [
+     26.75,
+     "À quatre heures et demie,"
+    ],
+    [
+     27.75,
+     "elle est debout :"
+    ],
+    [
+     28.75,
+     "l’eau,"
+    ],
+    [
+     29.03,
+     "la bouillie,"
+    ],
+    [
+     29.73,
+     "le petit frère à réveiller."
+    ]
+   ]
+  },
+  {
+   "cle": "bac",
+   "source": 1,
+   "plus": 0.64,
+   "blocs": [
+    [
+     31.8,
+     "Entre-temps,"
+    ],
+    [
+     32.45,
+     "elle révise son bac,"
+    ],
+    [
+     33.49,
+     "à la lumière du téléphone."
+    ]
+   ]
+  },
+  {
+   "cle": "pardon",
+   "source": 1,
+   "plus": 0.64,
+   "blocs": [
+    [
+     35.5,
+     "Une nuit, sa mère lui dit :"
+    ],
+    [
+     37.49,
+     "« Pardon, ma fille."
+    ],
+    [
+     38.72,
+     "Je suis devenue ta charge. »"
+    ]
+   ]
+  },
+  {
+   "cle": "pleure",
+   "source": 1,
+   "plus": 0.8,
+   "blocs": [
+    [
+     40.55,
+     "Awa pleure sans bruit,"
+    ],
+    [
+     42.07,
+     "la main sur la bouche."
+    ]
+   ]
+  },
+  {
+   "cle": "eglise",
+   "source": 1,
+   "plus": 0.56,
+   "blocs": [
+    [
+     43.61,
+     "À l’église, on lui reproche :"
+    ],
+    [
+     45.5,
+     "« Tu as changé. »"
+    ],
+    [
+     46.69,
+     "Personne ne sait."
+    ]
+   ]
+  },
+  {
+   "cle": "soir",
+   "source": 1,
+   "plus": 0.0,
+   "blocs": [
+    [
+     48.06,
+     "Un soir, elle écrit|à une amie :"
+    ]
+   ]
+  },
+  {
+   "cle": "statut",
+   "source": 1,
+   "plus": 1.2,
+   "blocs": [
+    [
+     50.33,
+     "« Je suis fatiguée. »"
+    ],
+    [
+     51.69,
+     "Puis elle efface le message."
+    ]
+   ]
+  },
+  {
+   "cle": "david",
+   "source": 1,
+   "plus": 0.24,
+   "blocs": [
+    [
+     53.89,
+     "David aussi a connu|des nuits sans témoin."
+    ],
+    [
+     56.34,
+     "Avant d’être roi,"
+    ],
+    [
+     57.16,
+     "il gardait les brebis|de son père."
+    ]
+   ]
+  },
+  {
+   "cle": "lion",
+   "source": 1,
+   "plus": 0.4,
+   "blocs": [
+    [
+     59.41,
+     "Quand un lion|emportait une brebis,"
+    ],
+    [
+     61.33,
+     "David était seul."
+    ]
+   ]
+  },
+  {
+   "cle": "courait",
+   "source": 1,
+   "plus": 0.56,
+   "blocs": [
+    [
+     62.63,
+     "Et pourtant,|il courait après le lion,"
+    ],
+    [
+     64.92,
+     "et il arrachait la brebis|de sa gueule."
+    ]
+   ]
+  },
+  {
+   "cle": "matin",
+   "source": 1,
+   "plus": 0.4,
+   "blocs": [
+    [
+     67.06,
+     "Le matin, personne|ne lui disait merci,"
+    ],
+    [
+     69.55,
+     "parce que|personne ne savait."
+    ]
+   ]
+  },
+  {
+   "cle": "vu",
+   "source": 1,
+   "plus": 0.96,
+   "blocs": [
+    [
+     71.24,
+     "Mais Dieu, lui,"
+    ],
+    [
+     72.52,
+     "avait tout vu."
+    ]
+   ]
+  },
+  {
+   "cle": "voila",
+   "source": "01-3",
+   "plus": 0.0,
+   "fin": 36.75,
+   "blocs": [
+    [
+     35.12,
+     "Voilà le message de cette lettre."
+    ]
+   ]
+  },
+  {
+   "cle": "ingrat",
+   "source": 2,
+   "plus": 0.32,
+   "blocs": [
+    [
+     0.0,
+     "Ta fatigue ne fait pas|de toi un ingrat."
+    ],
+    [
+     2.69,
+     "Elle dit seulement|combien tu portes."
+    ]
+   ]
+  },
+  {
+   "cle": "veille",
+   "source": 2,
+   "plus": 0.72,
+   "blocs": [
+    [
+     4.92,
+     "Et Dieu veille avec toi :"
+    ],
+    [
+     6.65,
+     "« Celui qui te garde|ne sommeillera point. »"
+    ]
+   ]
+  },
+  {
+   "cle": "dormir",
+   "source": 2,
+   "plus": 0.96,
+   "blocs": [
+    [
+     9.31,
+     "Tu as le droit de dormir."
+    ],
+    [
+     10.93,
+     "Pendant que tu fermes|les yeux,"
+    ],
+    [
+     12.61,
+     "lui reste éveillé."
+    ]
+   ]
+  },
+  {
+   "cle": "pieges",
+   "source": "01-4",
+   "plus": 0.0,
+   "fin": 2.95,
+   "blocs": [
+    [
+     0.0,
+     "Mais attention à deux pièges."
+    ],
+    [
+     2.27,
+     "Le premier :"
+    ]
+   ]
+  },
+  {
+   "cle": "piege1",
+   "source": 2,
+   "plus": 0.32,
+   "blocs": [
+    [
+     14.27,
+     "Tout porter seul,|sans rien dire,"
+    ],
+    [
+     16.47,
+     "jusqu’au jour|où l’on craque."
+    ]
+   ]
+  },
+  {
+   "cle": "second",
+   "source": "01-4",
+   "plus": 0.0,
+   "fin": 8.75,
+   "blocs": [
+    [
+     8.15,
+     "Le second :"
+    ]
+   ]
+  },
+  {
+   "cle": "piege2",
+   "source": 2,
+   "plus": 0.64,
+   "blocs": [
+    [
+     18.57,
+     "La fausse aide."
+    ],
+    [
+     19.92,
+     "Celui qui propose de payer|les médicaments,"
+    ],
+    [
+     22.23,
+     "et qui attend|quelque chose en retour."
+    ],
+    [
+     24.23,
+     "C’est un autre lion."
+    ]
+   ]
+  },
+  {
+   "cle": "faire",
+   "source": "01-4",
+   "plus": 0.08,
+   "fin": 19.6,
+   "blocs": [
+    [
+     17.63,
+     "Alors, que faire|dès aujourd’hui ?"
+    ]
+   ]
+  },
+  {
+   "cle": "un",
+   "source": 2,
+   "plus": 0.32,
+   "blocs": [
+    [
+     25.79,
+     "D’abord, nomme ton lion :"
+    ],
+    [
+     27.56,
+     "écris ce qui te pèse|vraiment."
+    ]
+   ]
+  },
+  {
+   "cle": "deux",
+   "source": 2,
+   "plus": 0.32,
+   "blocs": [
+    [
+     29.5,
+     "Ensuite,"
+    ],
+    [
+     30.26,
+     "parle à un adulte|de confiance."
+    ],
+    [
+     32.24,
+     "Awa pourrait|dire simplement :"
+    ],
+    [
+     34.04,
+     "« Ma mère est malade,"
+    ],
+    [
+     34.94,
+     "et c’est moi qui m’en occupe|la nuit. »"
+    ]
+   ]
+  },
+  {
+   "cle": "trois",
+   "source": 2,
+   "plus": 0.4,
+   "blocs": [
+    [
+     37.09,
+     "Enfin, laisse les autres|porter avec toi :"
+    ],
+    [
+     39.93,
+     "une voisine,"
+    ],
+    [
+     40.72,
+     "un camarade,"
+    ],
+    [
+     41.5,
+     "un oncle."
+    ],
+    [
+     42.48,
+     "Tu n’es pas un poids"
+    ],
+    [
+     43.24,
+     "quand tu demandes de l’aide."
+    ]
+   ]
+  },
+  {
+   "cle": "victoires",
+   "source": 2,
+   "plus": 0.72,
+   "blocs": [
+    [
+     44.83,
+     "Et compte tes victoires :"
+    ],
+    [
+     46.39,
+     "chaque nuit traversée"
+    ],
+    [
+     47.65,
+     "est une brebis|arrachée au lion."
+    ]
+   ]
+  },
+  {
+   "cle": "parole",
+   "source": 2,
+   "plus": 0.16,
+   "blocs": [
+    [
+     49.85,
+     "Et garde cette parole|de Jésus :"
+    ]
+   ]
+  },
+  {
+   "cle": "verset",
+   "source": 2,
+   "plus": 1.0,
+   "blocs": [
+    [
+     51.83,
+     "« Venez à moi,"
+    ],
+    [
+     52.87,
+     "vous tous qui êtes|fatigués et chargés,"
+    ],
+    [
+     55.19,
+     "et je vous donnerai du repos. »"
+    ]
+   ]
+  },
+  {
+   "cle": "lire",
+   "source": "01-4",
+   "plus": 0.0,
+   "blocs": [
+    [
+     38.28,
+     "Lis la lettre entière"
+    ],
+    [
+     39.4,
+     "dans le livre|« Fragile, mais pas seul »."
+    ]
+   ]
+  },
+  {
+   "cle": "abonne",
+   "source": "01-4",
+   "plus": 0.16,
+   "fin": 44.75,
+   "blocs": [
+    [
+     41.64,
+     "Et surtout, abonne-toi"
+    ],
+    [
+     43.0,
+     "pour ne pas manquer|les prochaines vidéos."
+    ]
+   ]
+  },
+  {
+   "cle": "suite",
+   "source": 2,
+   "plus": 3.2,
+   "blocs": [
+    [
+     57.06,
+     "La prochaine lettre s’adresse"
+    ],
+    [
+     58.59,
+     "à toi dont on a noyé|les rêves."
+    ]
+   ]
+  }
+ ]
+}

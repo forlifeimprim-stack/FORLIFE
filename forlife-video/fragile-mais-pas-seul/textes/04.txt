@@ -1,0 +1,112 @@
+4 À toi qui étouffes dans l’armure des autres
+
+auteur 01-1 0
+Kouadio Koffi Elisée@0 / est moniteur auprès des jeunes.@1.25
+
+livre 01-1 0.4 =10.4
+Il a écrit un livre :@3.19 / « Fragile, mais pas seul »,@4.45 / un livre fait de lettres,@6.45 / comme un grand frère@7.97 / écrit à quelqu’un qu’il aime.@8.87
+
+titre 1 0.24
+Voici la quatrième lettre. / Elle s’appelle : / À toi qui étouffes dans l’armure des autres.
+
+adresse 1 1.1
+Si tu joues un rôle, / et que ce rôle te fatigue, / elle est pour toi.
+
+ismael 1 0.4
+Ismaël a dix-neuf ans. / Il vit à Abobo,|à onze dans trois pièces.
+
+pere 1 0.64
+Son père, ancien militaire, / veut qu’il entre|dans la police.@17.28
+
+nuit 1 0.4
+Mais la nuit,|derrière la cuisine, / Ismaël fait des gâteaux. / De vrais gâteaux à étages.@22.8
+
+lui 1 0.8
+Là, il est tranquille. / Il est lui.
+
+reseaux 1 0.72
+Sur les réseaux, / il joue un autre personnage, / avec une montre dorée. / La montre est empruntée.
+
+samedi 1 0.32
+Un samedi,|sa cousine se marie.
+
+gateau 1 0.48
+On apporte le gâteau, / et toute la salle le filme : / « Ça, c’est du travail|de professionnel ! »
+
+ouvre 1 0.24
+Ce gâteau,|c’est lui qui l’a fait. / Il ouvre la bouche.
+
+commissaire 1 0.64
+Mais son père raconte / que son fils sera bientôt|commissaire. / Alors, Ismaël se tait.
+
+applaudit 1 0.72
+On l’applaudit|pour ce qu’il n’est pas. / Et personne ne voit|ce qu’il est.
+
+soir 1 1.2
+Le soir, sur son matelas, / il pleure sans bruit.
+
+david 1 0.24
+David aussi, / on l’a habillé / avec les vêtements|d’un autre.
+
+saul 1 0.4
+Avant le combat|contre Goliath, / le roi Saül lui met|son casque et sa cuirasse.
+
+armure 1 0.72
+David essaie. Puis il dit : / « Je ne puis pas marcher|avec cette armure. » / Et il l’enlève.
+
+pierres 1 0.48
+Il reprend son bâton,|sa fronde, / et cinq pierres.
+
+force 1 1.1
+Ce qu’il a appris en secret / devient sa force.
+
+voila 01-3 0 =36.75
+Voilà le message de cette lettre.@35.12
+
+connait 2 1.2
+Dieu te connaît, / toi, sous ton armure. / Il n’a pas attendu que tu|ressembles à quelqu’un / pour te connaître.
+
+pieges 01-4 0 =2.95
+Mais attention à deux pièges.@0 / Le premier :@2.27
+
+piege1 2 0.4
+Mentir sur ta vie,|pour être applaudi. / Plus tu copies les autres, / plus le vrai toi s’éloigne.
+
+second 01-4 0 =8.75
+Le second :@8.15
+
+piege2 2 0.8
+Tout rejeter, en criant : / « Je suis comme je suis ! » / David, lui,|a parlé avec respect.
+
+faire 01-4 0.08 =19.6
+Alors, que faire|dès aujourd’hui ?@17.63
+
+un 2 0.4
+Cherche tes cinq pierres : / ce que tu fais bien, / même quand|personne ne te regarde.
+
+deux 2 0.4
+Rends ce qui n’est pas à toi : / une photo à supprimer, / un mensonge à arrêter.
+
+trois 2 0.8
+Et parle, avec respect.
+
+part 2 0.4
+Le lendemain, Ismaël a posé|une part de gâteau / devant son père : / « Papa, c’est moi|qui l’ai fait. »
+
+bravo 2 1.1
+Son père n’a pas dit bravo. / Mais il a mangé la part. / Et la semaine suivante, / il a demandé / combien coûtait|un four plus grand.
+
+parole 01-4 0 =34.55
+Et garde cette parole de Dieu :@32.91
+
+verset 2 1.1
+« Avant que je t’eusse formé|dans le ventre de ta mère, / je te connaissais. »
+
+lire 01-4 0
+Lis la lettre entière@38.28 / dans le livre|« Fragile, mais pas seul ».@39.4
+
+abonne 01-4 0.16 =44.75
+Et surtout, abonne-toi@41.64 / pour ne pas manquer|les prochaines vidéos.@43
+
+suite 2 3.2
+La prochaine lettre s’adresse / à toi qui as|un géant en face.

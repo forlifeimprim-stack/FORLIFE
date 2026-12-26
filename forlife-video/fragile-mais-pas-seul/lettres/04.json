@@ -1,0 +1,632 @@
+{
+ "titre": "À toi qui étouffes dans l’armure des autres",
+ "numero": 4,
+ "repliques": [
+  {
+   "cle": "auteur",
+   "source": "01-1",
+   "plus": 0.0,
+   "blocs": [
+    [
+     0.0,
+     "Kouadio Koffi Elisée"
+    ],
+    [
+     1.25,
+     "est moniteur auprès des jeunes."
+    ]
+   ]
+  },
+  {
+   "cle": "livre",
+   "source": "01-1",
+   "plus": 0.4,
+   "fin": 10.4,
+   "blocs": [
+    [
+     3.19,
+     "Il a écrit un livre :"
+    ],
+    [
+     4.45,
+     "« Fragile, mais pas seul »,"
+    ],
+    [
+     6.45,
+     "un livre fait de lettres,"
+    ],
+    [
+     7.97,
+     "comme un grand frère"
+    ],
+    [
+     8.87,
+     "écrit à quelqu’un qu’il aime."
+    ]
+   ]
+  },
+  {
+   "cle": "titre",
+   "source": 1,
+   "plus": 0.24,
+   "blocs": [
+    [
+     0.0,
+     "Voici la quatrième lettre."
+    ],
+    [
+     1.87,
+     "Elle s’appelle :"
+    ],
+    [
+     2.93,
+     "À toi qui étouffes dans l’armure des autres."
+    ]
+   ]
+  },
+  {
+   "cle": "adresse",
+   "source": 1,
+   "plus": 1.1,
+   "blocs": [
+    [
+     6.03,
+     "Si tu joues un rôle,"
+    ],
+    [
+     7.4,
+     "et que ce rôle te fatigue,"
+    ],
+    [
+     9.19,
+     "elle est pour toi."
+    ]
+   ]
+  },
+  {
+   "cle": "ismael",
+   "source": 1,
+   "plus": 0.4,
+   "blocs": [
+    [
+     10.75,
+     "Ismaël a dix-neuf ans."
+    ],
+    [
+     12.35,
+     "Il vit à Abobo,|à onze dans trois pièces."
+    ]
+   ]
+  },
+  {
+   "cle": "pere",
+   "source": 1,
+   "plus": 0.64,
+   "blocs": [
+    [
+     15.33,
+     "Son père, ancien militaire,"
+    ],
+    [
+     17.28,
+     "veut qu’il entre|dans la police."
+    ]
+   ]
+  },
+  {
+   "cle": "nuit",
+   "source": 1,
+   "plus": 0.4,
+   "blocs": [
+    [
+     19.1,
+     "Mais la nuit,|derrière la cuisine,"
+    ],
+    [
+     21.17,
+     "Ismaël fait des gâteaux."
+    ],
+    [
+     22.8,
+     "De vrais gâteaux à étages."
+    ]
+   ]
+  },
+  {
+   "cle": "lui",
+   "source": 1,
+   "plus": 0.8,
+   "blocs": [
+    [
+     24.72,
+     "Là, il est tranquille."
+    ],
+    [
+     26.45,
+     "Il est lui."
+    ]
+   ]
+  },
+  {
+   "cle": "reseaux",
+   "source": 1,
+   "plus": 0.72,
+   "blocs": [
+    [
+     27.75,
+     "Sur les réseaux,"
+    ],
+    [
+     28.78,
+     "il joue un autre personnage,"
+    ],
+    [
+     30.18,
+     "avec une montre dorée."
+    ],
+    [
+     31.82,
+     "La montre est empruntée."
+    ]
+   ]
+  },
+  {
+   "cle": "samedi",
+   "source": 1,
+   "plus": 0.32,
+   "blocs": [
+    [
+     33.75,
+     "Un samedi,|sa cousine se marie."
+    ]
+   ]
+  },
+  {
+   "cle": "gateau",
+   "source": 1,
+   "plus": 0.48,
+   "blocs": [
+    [
+     35.91,
+     "On apporte le gâteau,"
+    ],
+    [
+     37.1,
+     "et toute la salle le filme :"
+    ],
+    [
+     38.91,
+     "« Ça, c’est du travail|de professionnel ! »"
+    ]
+   ]
+  },
+  {
+   "cle": "ouvre",
+   "source": 1,
+   "plus": 0.24,
+   "blocs": [
+    [
+     41.59,
+     "Ce gâteau,|c’est lui qui l’a fait."
+    ],
+    [
+     43.86,
+     "Il ouvre la bouche."
+    ]
+   ]
+  },
+  {
+   "cle": "commissaire",
+   "source": 1,
+   "plus": 0.64,
+   "blocs": [
+    [
+     45.25,
+     "Mais son père raconte"
+    ],
+    [
+     46.16,
+     "que son fils sera bientôt|commissaire."
+    ],
+    [
+     48.36,
+     "Alors, Ismaël se tait."
+    ]
+   ]
+  },
+  {
+   "cle": "applaudit",
+   "source": 1,
+   "plus": 0.72,
+   "blocs": [
+    [
+     50.44,
+     "On l’applaudit|pour ce qu’il n’est pas."
+    ],
+    [
+     52.39,
+     "Et personne ne voit|ce qu’il est."
+    ]
+   ]
+  },
+  {
+   "cle": "soir",
+   "source": 1,
+   "plus": 1.2,
+   "blocs": [
+    [
+     54.52,
+     "Le soir, sur son matelas,"
+    ],
+    [
+     56.5,
+     "il pleure sans bruit."
+    ]
+   ]
+  },
+  {
+   "cle": "david",
+   "source": 1,
+   "plus": 0.24,
+   "blocs": [
+    [
+     58.21,
+     "David aussi,"
+    ],
+    [
+     59.19,
+     "on l’a habillé"
+    ],
+    [
+     59.73,
+     "avec les vêtements|d’un autre."
+    ]
+   ]
+  },
+  {
+   "cle": "saul",
+   "source": 1,
+   "plus": 0.4,
+   "blocs": [
+    [
+     61.47,
+     "Avant le combat|contre Goliath,"
+    ],
+    [
+     63.21,
+     "le roi Saül lui met|son casque et sa cuirasse."
+    ]
+   ]
+  },
+  {
+   "cle": "armure",
+   "source": 1,
+   "plus": 0.72,
+   "blocs": [
+    [
+     66.08,
+     "David essaie. Puis il dit :"
+    ],
+    [
+     68.36,
+     "« Je ne puis pas marcher|avec cette armure. »"
+    ],
+    [
+     70.47,
+     "Et il l’enlève."
+    ]
+   ]
+  },
+  {
+   "cle": "pierres",
+   "source": 1,
+   "plus": 0.48,
+   "blocs": [
+    [
+     71.62,
+     "Il reprend son bâton,|sa fronde,"
+    ],
+    [
+     73.43,
+     "et cinq pierres."
+    ]
+   ]
+  },
+  {
+   "cle": "force",
+   "source": 1,
+   "plus": 1.1,
+   "blocs": [
+    [
+     75.03,
+     "Ce qu’il a appris en secret"
+    ],
+    [
+     76.63,
+     "devient sa force."
+    ]
+   ]
+  },
+  {
+   "cle": "voila",
+   "source": "01-3",
+   "plus": 0.0,
+   "fin": 36.75,
+   "blocs": [
+    [
+     35.12,
+     "Voilà le message de cette lettre."
+    ]
+   ]
+  },
+  {
+   "cle": "connait",
+   "source": 2,
+   "plus": 1.2,
+   "blocs": [
+    [
+     0.0,
+     "Dieu te connaît,"
+    ],
+    [
+     1.32,
+     "toi, sous ton armure."
+    ],
+    [
+     3.16,
+     "Il n’a pas attendu que tu|ressembles à quelqu’un"
+    ],
+    [
+     5.1,
+     "pour te connaître."
+    ]
+   ]
+  },
+  {
+   "cle": "pieges",
+   "source": "01-4",
+   "plus": 0.0,
+   "fin": 2.95,
+   "blocs": [
+    [
+     0.0,
+     "Mais attention à deux pièges."
+    ],
+    [
+     2.27,
+     "Le premier :"
+    ]
+   ]
+  },
+  {
+   "cle": "piege1",
+   "source": 2,
+   "plus": 0.4,
+   "blocs": [
+    [
+     6.5,
+     "Mentir sur ta vie,|pour être applaudi."
+    ],
+    [
+     9.25,
+     "Plus tu copies les autres,"
+    ],
+    [
+     10.61,
+     "plus le vrai toi s’éloigne."
+    ]
+   ]
+  },
+  {
+   "cle": "second",
+   "source": "01-4",
+   "plus": 0.0,
+   "fin": 8.75,
+   "blocs": [
+    [
+     8.15,
+     "Le second :"
+    ]
+   ]
+  },
+  {
+   "cle": "piege2",
+   "source": 2,
+   "plus": 0.8,
+   "blocs": [
+    [
+     12.66,
+     "Tout rejeter, en criant :"
+    ],
+    [
+     14.1,
+     "« Je suis comme je suis ! »"
+    ],
+    [
+     15.97,
+     "David, lui,|a parlé avec respect."
+    ]
+   ]
+  },
+  {
+   "cle": "faire",
+   "source": "01-4",
+   "plus": 0.08,
+   "fin": 19.6,
+   "blocs": [
+    [
+     17.63,
+     "Alors, que faire|dès aujourd’hui ?"
+    ]
+   ]
+  },
+  {
+   "cle": "un",
+   "source": 2,
+   "plus": 0.4,
+   "blocs": [
+    [
+     18.7,
+     "Cherche tes cinq pierres :"
+    ],
+    [
+     20.27,
+     "ce que tu fais bien,"
+    ],
+    [
+     21.18,
+     "même quand|personne ne te regarde."
+    ]
+   ]
+  },
+  {
+   "cle": "deux",
+   "source": 2,
+   "plus": 0.4,
+   "blocs": [
+    [
+     23.34,
+     "Rends ce qui n’est pas à toi :"
+    ],
+    [
+     25.0,
+     "une photo à supprimer,"
+    ],
+    [
+     26.23,
+     "un mensonge à arrêter."
+    ]
+   ]
+  },
+  {
+   "cle": "trois",
+   "source": 2,
+   "plus": 0.8,
+   "blocs": [
+    [
+     27.99,
+     "Et parle, avec respect."
+    ]
+   ]
+  },
+  {
+   "cle": "part",
+   "source": 2,
+   "plus": 0.4,
+   "blocs": [
+    [
+     30.19,
+     "Le lendemain, Ismaël a posé|une part de gâteau"
+    ],
+    [
+     32.53,
+     "devant son père :"
+    ],
+    [
+     33.83,
+     "« Papa, c’est moi|qui l’ai fait. »"
+    ]
+   ]
+  },
+  {
+   "cle": "bravo",
+   "source": 2,
+   "plus": 1.1,
+   "blocs": [
+    [
+     35.69,
+     "Son père n’a pas dit bravo."
+    ],
+    [
+     37.45,
+     "Mais il a mangé la part."
+    ],
+    [
+     39.16,
+     "Et la semaine suivante,"
+    ],
+    [
+     40.36,
+     "il a demandé"
+    ],
+    [
+     40.9,
+     "combien coûtait|un four plus grand."
+    ]
+   ]
+  },
+  {
+   "cle": "parole",
+   "source": "01-4",
+   "plus": 0.0,
+   "fin": 34.55,
+   "blocs": [
+    [
+     32.91,
+     "Et garde cette parole de Dieu :"
+    ]
+   ]
+  },
+  {
+   "cle": "verset",
+   "source": 2,
+   "plus": 1.1,
+   "blocs": [
+    [
+     42.95,
+     "« Avant que je t’eusse formé|dans le ventre de ta mère,"
+    ],
+    [
+     45.55,
+     "je te connaissais. »"
+    ]
+   ]
+  },
+  {
+   "cle": "lire",
+   "source": "01-4",
+   "plus": 0.0,
+   "blocs": [
+    [
+     38.28,
+     "Lis la lettre entière"
+    ],
+    [
+     39.4,
+     "dans le livre|« Fragile, mais pas seul »."
+    ]
+   ]
+  },
+  {
+   "cle": "abonne",
+   "source": "01-4",
+   "plus": 0.16,
+   "fin": 44.75,
+   "blocs": [
+    [
+     41.64,
+     "Et surtout, abonne-toi"
+    ],
+    [
+     43.0,
+     "pour ne pas manquer|les prochaines vidéos."
+    ]
+   ]
+  },
+  {
+   "cle": "suite",
+   "source": 2,
+   "plus": 3.2,
+   "blocs": [
+    [
+     47.02,
+     "La prochaine lettre s’adresse"
+    ],
+    [
+     48.81,
+     "à toi qui as|un géant en face."
+    ]
+   ]
+  }
+ ]
+}

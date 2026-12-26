@@ -1,0 +1,664 @@
+{
+ "titre": "À toi dont on a noyé les rêves",
+ "numero": 3,
+ "repliques": [
+  {
+   "cle": "auteur",
+   "source": "01-1",
+   "plus": 0.0,
+   "blocs": [
+    [
+     0.0,
+     "Kouadio Koffi Elisée"
+    ],
+    [
+     1.25,
+     "est moniteur auprès des jeunes."
+    ]
+   ]
+  },
+  {
+   "cle": "livre",
+   "source": "01-1",
+   "plus": 0.5,
+   "fin": 10.4,
+   "blocs": [
+    [
+     3.19,
+     "Il a écrit un livre :"
+    ],
+    [
+     4.45,
+     "« Fragile, mais pas seul »,"
+    ],
+    [
+     6.45,
+     "un livre fait de lettres,"
+    ],
+    [
+     7.97,
+     "comme un grand frère"
+    ],
+    [
+     8.87,
+     "écrit à quelqu’un qu’il aime."
+    ]
+   ]
+  },
+  {
+   "cle": "titre",
+   "source": 1,
+   "plus": 0.3,
+   "blocs": [
+    [
+     0.0,
+     "Voici la troisième lettre."
+    ],
+    [
+     1.75,
+     "Elle s’appelle :"
+    ],
+    [
+     2.85,
+     "À toi dont on a noyé les rêves."
+    ]
+   ]
+  },
+  {
+   "cle": "adresse",
+   "source": 1,
+   "plus": 1.4,
+   "blocs": [
+    [
+     5.28,
+     "Si tu as déjà caché|ce que tu aimes,"
+    ],
+    [
+     7.38,
+     "pour ne plus entendre|qu’on s’en moque,"
+    ],
+    [
+     9.49,
+     "elle est pour toi."
+    ]
+   ]
+  },
+  {
+   "cle": "didier",
+   "source": 1,
+   "plus": 0.4,
+   "blocs": [
+    [
+     11.16,
+     "Didier a dix-huit ans."
+    ],
+    [
+     12.67,
+     "Il est en terminale,|à Bouaké."
+    ]
+   ]
+  },
+  {
+   "cle": "plan",
+   "source": 1,
+   "plus": 0.6,
+   "blocs": [
+    [
+     14.65,
+     "Son père, instituteur,|a tout prévu :"
+    ],
+    [
+     17.39,
+     "son fils sera ingénieur."
+    ]
+   ]
+  },
+  {
+   "cle": "coud",
+   "source": 1,
+   "plus": 0.8,
+   "blocs": [
+    [
+     19.66,
+     "Didier, lui,"
+    ],
+    [
+     20.73,
+     "coud."
+    ],
+    [
+     21.38,
+     "Depuis ses treize ans,"
+    ],
+    [
+     22.19,
+     "il fait des chemises|en pagne,"
+    ],
+    [
+     23.57,
+     "et il les vend|à ses camarades."
+    ]
+   ]
+  },
+  {
+   "cle": "robe",
+   "source": 1,
+   "plus": 0.6,
+   "blocs": [
+    [
+     25.54,
+     "Le mois dernier,"
+    ],
+    [
+     26.52,
+     "il a cousu la robe"
+    ],
+    [
+     27.51,
+     "d’anniversaire|de sa cousine."
+    ],
+    [
+     28.96,
+     "Tout le monde|a pris des photos."
+    ]
+   ]
+  },
+  {
+   "cle": "diner",
+   "source": 1,
+   "plus": 0.0,
+   "blocs": [
+    [
+     30.72,
+     "Au dîner,"
+    ],
+    [
+     31.57,
+     "son père n’en dit pas un mot."
+    ]
+   ]
+  },
+  {
+   "cle": "bulletin",
+   "source": 1,
+   "plus": 0.8,
+   "blocs": [
+    [
+     33.22,
+     "Il pose le doigt|sur le bulletin :"
+    ],
+    [
+     35.12,
+     "mathématiques,"
+    ],
+    [
+     36.09,
+     "huit sur vingt."
+    ]
+   ]
+  },
+  {
+   "cle": "machine",
+   "source": 1,
+   "plus": 1.0,
+   "blocs": [
+    [
+     37.26,
+     "« C’est ta machine|qui va te nourrir ?"
+    ],
+    [
+     38.95,
+     "Je ne veux plus la voir|avant le bac. »"
+    ]
+   ]
+  },
+  {
+   "cle": "tait",
+   "source": 1,
+   "plus": 1.5,
+   "blocs": [
+    [
+     41.04,
+     "Didier se tait."
+    ],
+    [
+     42.3,
+     "Le soir,"
+    ],
+    [
+     43.22,
+     "il se demande|s’il a jamais eu"
+    ],
+    [
+     44.56,
+     "le droit de rêver."
+    ]
+   ]
+  },
+  {
+   "cle": "mur",
+   "source": 1,
+   "plus": 0.3,
+   "blocs": [
+    [
+     46.21,
+     "David aussi|s’est heurté à un mur."
+    ],
+    [
+     48.35,
+     "Face au géant Goliath,"
+    ],
+    [
+     49.74,
+     "quelque chose brûle en lui."
+    ]
+   ]
+  },
+  {
+   "cle": "frere",
+   "source": 1,
+   "plus": 0.3,
+   "blocs": [
+    [
+     51.44,
+     "Mais son grand frère|lui lance :"
+    ],
+    [
+     52.99,
+     "« Je connais ton orgueil. »"
+    ]
+   ]
+  },
+  {
+   "cle": "roi",
+   "source": 1,
+   "plus": 0.8,
+   "blocs": [
+    [
+     54.45,
+     "Et le roi lui dit :"
+    ],
+    [
+     55.64,
+     "« Tu es un enfant. »"
+    ]
+   ]
+  },
+  {
+   "cle": "ailleurs",
+   "source": 1,
+   "plus": 1.2,
+   "blocs": [
+    [
+     57.17,
+     "David ne se bat pas|avec son frère."
+    ],
+    [
+     59.14,
+     "Il ne se laisse pas|écraser non plus."
+    ],
+    [
+     60.96,
+     "Il se tourne ailleurs,"
+    ],
+    [
+     62.29,
+     "et il avance."
+    ]
+   ]
+  },
+  {
+   "cle": "elisee",
+   "source": 1,
+   "plus": 0.4,
+   "blocs": [
+    [
+     63.55,
+     "Elisée aussi a vu|ses rêves se noyer."
+    ]
+   ]
+  },
+  {
+   "cle": "pilote",
+   "source": 1,
+   "plus": 0.3,
+   "blocs": [
+    [
+     65.86,
+     "Il voulait être pilote,"
+    ],
+    [
+     67.25,
+     "puis journaliste."
+    ]
+   ]
+  },
+  {
+   "cle": "portes",
+   "source": 1,
+   "plus": 0.6,
+   "blocs": [
+    [
+     68.52,
+     "Les portes se sont fermées."
+    ],
+    [
+     70.2,
+     "Pendant deux semaines,"
+    ],
+    [
+     71.44,
+     "il est resté enfermé,|en colère."
+    ]
+   ]
+  },
+  {
+   "cle": "releve",
+   "source": 1,
+   "plus": 1.2,
+   "blocs": [
+    [
+     73.66,
+     "Puis il s’est relevé,"
+    ],
+    [
+     74.83,
+     "dans une filière|qu’il n’avait pas choisie."
+    ],
+    [
+     76.83,
+     "Et c’est elle qui l’a mené|à son métier."
+    ]
+   ]
+  },
+  {
+   "cle": "voila",
+   "source": "01-3",
+   "plus": 0.0,
+   "fin": 36.75,
+   "blocs": [
+    [
+     35.12,
+     "Voilà le message de cette lettre."
+    ]
+   ]
+  },
+  {
+   "cle": "noyer",
+   "source": 2,
+   "plus": 0.6,
+   "blocs": [
+    [
+     0.0,
+     "On peut voir|son rêve se noyer,"
+    ],
+    [
+     2.1,
+     "et ne pas se noyer|avec lui."
+    ]
+   ]
+  },
+  {
+   "cle": "porte",
+   "source": 2,
+   "plus": 1.4,
+   "blocs": [
+    [
+     4.08,
+     "Cette porte, ce n’est pas toi|qui l’as fermée."
+    ],
+    [
+     6.66,
+     "Ce qui t’appartient,"
+    ],
+    [
+     7.81,
+     "c’est le pas|que tu fais maintenant."
+    ]
+   ]
+  },
+  {
+   "cle": "pieges",
+   "source": "01-4",
+   "plus": 0.0,
+   "fin": 2.95,
+   "blocs": [
+    [
+     0.0,
+     "Mais attention à deux pièges."
+    ],
+    [
+     2.27,
+     "Le premier :"
+    ]
+   ]
+  },
+  {
+   "cle": "piege1",
+   "source": 2,
+   "plus": 0.5,
+   "blocs": [
+    [
+     9.82,
+     "T’enfermer,"
+    ],
+    [
+     10.77,
+     "et perdre une année de ta vie"
+    ],
+    [
+     12.14,
+     "à pleurer devant|une porte fermée."
+    ]
+   ]
+  },
+  {
+   "cle": "second",
+   "source": "01-4",
+   "plus": 0.0,
+   "fin": 8.75,
+   "blocs": [
+    [
+     8.15,
+     "Le second :"
+    ]
+   ]
+  },
+  {
+   "cle": "piege2",
+   "source": 2,
+   "plus": 1.0,
+   "blocs": [
+    [
+     14.47,
+     "Fuir :"
+    ],
+    [
+     15.43,
+     "dans le verre,|dans les paris,"
+    ],
+    [
+     17.32,
+     "dans les nuits|sur les réseaux."
+    ]
+   ]
+  },
+  {
+   "cle": "faire",
+   "source": "01-4",
+   "plus": 0.1,
+   "fin": 19.6,
+   "blocs": [
+    [
+     17.63,
+     "Alors, que faire|dès aujourd’hui ?"
+    ]
+   ]
+  },
+  {
+   "cle": "un",
+   "source": 2,
+   "plus": 0.5,
+   "blocs": [
+    [
+     18.97,
+     "Regarde ce qui reste ouvert :"
+    ],
+    [
+     20.66,
+     "une autre filière,"
+    ],
+    [
+     21.69,
+     "une formation,"
+    ],
+    [
+     22.85,
+     "un chemin plus long."
+    ]
+   ]
+  },
+  {
+   "cle": "deux",
+   "source": 2,
+   "plus": 0.5,
+   "blocs": [
+    [
+     24.13,
+     "Garde ton don vivant :"
+    ],
+    [
+     25.79,
+     "Didier peut réussir son bac,"
+    ],
+    [
+     27.51,
+     "et continuer de coudre."
+    ]
+   ]
+  },
+  {
+   "cle": "trois",
+   "source": 2,
+   "plus": 0.4,
+   "blocs": [
+    [
+     29.04,
+     "Et parle à tes parents,"
+    ],
+    [
+     30.27,
+     "au bon moment,|sans colère."
+    ]
+   ]
+  },
+  {
+   "cle": "aide",
+   "source": 2,
+   "plus": 1.1,
+   "blocs": [
+    [
+     32.23,
+     "Si c’est trop dur,"
+    ],
+    [
+     32.95,
+     "demande de l’aide"
+    ],
+    [
+     33.73,
+     "à quelqu’un|qu’ils respectent :"
+    ],
+    [
+     35.34,
+     "un oncle,"
+    ],
+    [
+     35.86,
+     "un pasteur,"
+    ],
+    [
+     36.95,
+     "un moniteur."
+    ]
+   ]
+  },
+  {
+   "cle": "parole",
+   "source": "01-4",
+   "plus": 0.0,
+   "fin": 34.55,
+   "blocs": [
+    [
+     32.91,
+     "Et garde cette parole de Dieu :"
+    ]
+   ]
+  },
+  {
+   "cle": "verset",
+   "source": 2,
+   "plus": 1.4,
+   "blocs": [
+    [
+     38.06,
+     "« Ne dis pas :|Je suis un enfant."
+    ],
+    [
+     40.3,
+     "Ne les crains point,"
+    ],
+    [
+     41.39,
+     "car je suis avec toi. »"
+    ]
+   ]
+  },
+  {
+   "cle": "lire",
+   "source": "01-4",
+   "plus": 0.0,
+   "blocs": [
+    [
+     38.28,
+     "Lis la lettre entière"
+    ],
+    [
+     39.4,
+     "dans le livre|« Fragile, mais pas seul »."
+    ]
+   ]
+  },
+  {
+   "cle": "abonne",
+   "source": "01-4",
+   "plus": 0.2,
+   "fin": 44.75,
+   "blocs": [
+    [
+     41.64,
+     "Et surtout, abonne-toi"
+    ],
+    [
+     43.0,
+     "pour ne pas manquer|les prochaines vidéos."
+    ]
+   ]
+  },
+  {
+   "cle": "suite",
+   "source": 2,
+   "plus": 3.2,
+   "blocs": [
+    [
+     43.07,
+     "La prochaine lettre s’adresse"
+    ],
+    [
+     44.58,
+     "à toi qui étouffes|dans l’armure des autres."
+    ]
+   ]
+  }
+ ]
+}
