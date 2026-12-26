@@ -1,13 +1,14 @@
-// Imprime l'HTML composé en PDF A5 avec numéros de page (Playwright Node préinstallé).
+// Imprime une liste de pages HTML en PDF A5 (Playwright Node préinstallé).
+// node imprimer.js travaux.json   où travaux.json = [[uri, sortie.pdf], ...]
 const { chromium } = require('playwright');
+const fs = require('fs');
 (async () => {
-  const [uri, out] = process.argv.slice(2);
   const b = await chromium.launch();
   const pg = await b.newPage();
-  await pg.goto(uri);
-  await pg.waitForTimeout(800);
-  await pg.pdf({ path: out, width: '148mm', height: '210mm', printBackground: true,
-    preferCSSPageSize: true, displayHeaderFooter: true, headerTemplate: '<span></span>',
-    footerTemplate: '<div style="width:100%;text-align:center;font-size:8pt;color:#6b1a22;font-family:serif"><span class="pageNumber"></span></div>' });
+  for (const [uri, out] of JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))) {
+    await pg.goto(uri);
+    await pg.evaluate(() => document.fonts.ready);
+    await pg.pdf({ path: out, printBackground: true, preferCSSPageSize: true });
+  }
   await b.close();
 })();
