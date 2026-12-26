@@ -3,14 +3,16 @@
 Usage (depuis le dossier du livre) : NODE_PATH=$(npm root -g) python3 fabrication/composer.py
 Sorties : sortie/fidele-jusqu-a-la-mort.pdf et .docx
 """
-import glob, re, subprocess, html
+import glob, html, os, re, subprocess
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 LIVRE = ICI.parent
-MANUSCRIT = sorted(glob.glob(str(LIVRE / "manuscrit" / "*.md")))
+# EXTRAIT=chemin.md NOM=nom : compose un seul chapitre, sans pages liminaires
+EXTRAIT = os.environ.get("EXTRAIT")
+MANUSCRIT = [EXTRAIT] if EXTRAIT else sorted(glob.glob(str(LIVRE / "manuscrit" / "*.md")))
 POLICES = ICI / "polices"
-NOM = "fidele-jusqu-a-la-mort"
+NOM = os.environ.get("NOM", "fidele-jusqu-a-la-mort")
 TITRE = "Fidèle jusqu’à la mort"
 SOUS_TITRE = "Ce que le Roi des rois attend de toi"
 AUTEUR = "Kouadio Koffi Elisée"
@@ -124,7 +126,7 @@ DEBUT = f"""<section class="titre"><div class="aut">{AUTEUR}</div>
 def main():
     corps = "\n".join(fragment(f, i) for i, f in enumerate(MANUSCRIT))
     page = f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>{TITRE}</title>
-<style>{CSS}</style></head><body>{DEBUT}{corps}</body></html>"""
+<style>{CSS}</style></head><body>{"" if EXTRAIT else DEBUT}{corps}</body></html>"""
     sortie = LIVRE / "sortie"; sortie.mkdir(exist_ok=True)
     h = ICI / "interieur.html"; h.write_text(page, encoding="utf-8")
     pdf = sortie / f"{NOM}.pdf"
