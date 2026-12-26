@@ -59,6 +59,8 @@ On l’a brûlé le jour même.
 
 Je pense souvent à ces soixante années entre la lecture et le bûcher. Je ne crois pas qu’on devienne Polycarpe d’un seul coup, dans un stade. Ce qu’il a dit ce jour-là en public, il l’avait vécu des milliers de matins sans public : en priant quand il n’en avait pas envie, en servant des gens qui oubliaient de dire merci, en ouvrant les Écritures à la lueur d’une lampe, en refusant de petites choses que tout le monde acceptait. Le feu a montré ce qui était déjà là depuis longtemps.
 
+Si j’ose en parler, c’est que j’ai grandi près d’un homme de cette espèce. Personne ne l’a conduit au stade. Son père l’a renié devant tout le village parce qu’il avait choisi Christ, et il n’a pas plié. Il se lève encore à quatre heures trente pour prier avec les siens. C’est mon père. Je te raconterai son histoire plus loin, et tu comprendras alors d’où vient ce livre.
+
 ### Pourquoi ce livre
 
 Voilà ce que je voudrais chercher avec toi. Qu’attend de nous le Roi des rois ? Je ne parle pas de ce que nous attendons de lui, la liste est prête, elle est longue, et nous la lui relisons tous les soirs.

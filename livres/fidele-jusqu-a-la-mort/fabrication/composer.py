@@ -119,6 +119,7 @@ DEBUT = f"""<section class="titre"><div class="aut">{AUTEUR}</div>
 <section class="mentions"><p>© {AUTEUR}, 2026. Tous droits réservés.</p>
 <p>Sauf mention contraire, les citations bibliques sont tirées de la Bible Louis Segond (1910).</p>
 <p>ISBN : à venir.</p></section>
+<section class="exergue"><p>À mon père,<br>KOUADIO KOUAKOU SAMUEL,</p><p>fidèle au Seigneur en tout.</p></section>
 <section class="exergue"><p>« Sois fidèle jusqu’à la mort, et je te donnerai la couronne de vie. »<span class="src">Apocalypse 2.10</span></p></section>
 <section class="sommaire"><h1>Sommaire</h1><ul>{sommaire()}</ul></section>"""
 
@@ -133,7 +134,8 @@ def main():
     subprocess.run(["node", str(ICI / "imprimer.js"), h.as_uri(), str(pdf)], check=True)
     meta = LIVRE / "fabrication" / "meta.yaml"
     meta.write_text(f'---\ntitle: "{TITRE}"\nsubtitle: "{SOUS_TITRE}"\nauthor: "{AUTEUR}"\nlang: fr\n---\n', encoding="utf-8")
-    subprocess.run(["pandoc", str(meta), *MANUSCRIT, "--toc", "--toc-depth=2", "-o", str(sortie / f"{NOM}.docx")], check=True)
+    dedicace = [] if EXTRAIT else [str(ICI / "dedicace.md")]
+    subprocess.run(["pandoc", str(meta), *dedicace, *MANUSCRIT, "--toc", "--toc-depth=2", "-o", str(sortie / f"{NOM}.docx")], check=True)
     print("OK", pdf)
 
 

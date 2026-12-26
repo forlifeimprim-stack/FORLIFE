@@ -1,6 +1,7 @@
 *Sous-titre proposé : Ce que le Roi des rois attend de toi*
 
-Plan, version 1, 26 décembre 2026
+Plan, version 2, 26 décembre 2026, avec le témoignage de Kouadio Kouakou
+Samuel
 
 # Le livre en une phrase
 
@@ -21,6 +22,17 @@ Polycarpe, évêque de cette même ville, est sommé de renier Christ. Sa
 réponse a traversé les siècles : « Il y a quatre-vingt-six ans que je le
 sers et il ne m'a pas fait de mal ; comment puis-je blasphémer mon roi
 et mon Sauveur ? » Smyrne ouvre le livre, Polycarpe le referme.
+
+# Le témoin de chez nous : Kouadio Kouakou Samuel
+
+Le père de l'auteur a été renié par son propre père, devant tout le
+village, à cause de sa conversion. Il y a perdu ses droits de fils et
+ses études, arrêtées en CM2. Il n'a accepté aucune compromission. Chaque
+matin à 4 h 30, et le soir avant le coucher, il prie avec sa famille.
+Avant de mourir, son père s'est converti, et il a voulu que ce soit lui
+qui brûle ses fétiches et prie avec lui. Ses enfants sont aujourd'hui
+engagés. Il est annoncé dès l'introduction, il revient au chapitre 12
+par la prière de famille, et le chapitre 20 lui est consacré.
 
 # Le fil rouge : les dépêches de l'ambassadeur
 
@@ -87,7 +99,7 @@ besoin de ce mot : fidèle.
 > **Dépêche.** L'ambassadeur vient d'arriver. Il promet de ne vivre que
 > pour son Roi. Il a même souligné « que ».
 
-**1. « Un homme fidèle, qui le trouvera ? »** *(Proverbes 20.6)*\
+**1. « Un homme fidèle, qui le trouvera ? »** *(Proverbes 20.6)*\
 Tout le monde proclame sa bonté ; le Roi, lui, cherche la fidélité.
 Portrait souriant de nos grandes déclarations et de nos petites
 disparitions.
@@ -95,7 +107,7 @@ disparitions.
 **2. « Comme la nuée du matin »** *(Osée 6.4)*\
 La piété de saison : brûlante au camp de jeunes, tiède en semaine,
 introuvable au mois d'août. Le cri d'un Dieu blessé qui demande : que te
-ferai-je ?
+ferai-je ?
 
 **3. « Il demeure fidèle »** *(2 Timothée 2.11-13 ; Lamentations
 3.22-23)*\
@@ -138,7 +150,7 @@ Samson se lève « comme les autres fois ». Le drame du serviteur qui
 garde les gestes, la voix et la réputation quand la présence est partie.
 Le chapitre le plus grave du livre.
 
-**9. « Comment ferais-je un aussi grand mal ? »** *(Genèse 39.7-12 ;
+**9. « Comment ferais-je un aussi grand mal ? »** *(Genèse 39.7-12 ;
 Matthieu 23.25-28)*\
 Joseph seul dans la maison, sans témoin. La fidélité du secret :
 l'écran, l'argent, le corps. Se laver le dedans de la coupe. Et comment
@@ -161,8 +173,8 @@ d'actualité.
 
 **12. « La bonne part »** *(Luc 10.38-42 ; Jérémie 15.16)*\
 Marthe sert le Seigneur au point de ne plus l'entendre. Marie s'assoit.
-La prière et l'écoute avant l'œuvre. Ce chapitre ouvre la porte du
-service.
+La prière et l'écoute avant l'œuvre. La prière de famille à 4 h 30. Ce
+chapitre ouvre la porte du service.
 
 ## Cinquième partie : Fidèle dans le service
 
@@ -178,10 +190,12 @@ Corinthiens 4.1-5)*\
 Balayer la salle, arriver à l'heure, rendre la monnaie, tenir parole. Le
 Royaume se joue là où personne n'applaudit.
 
-**15. « Démas m'a abandonné »** *(2 Timothée 4.9-18 ; Galates 6.9)*\
-Il avait bien commencé. L'usure, les blessures d'Église, l'amour du
-siècle présent. À ses côtés, Luc, qui est resté. Un mot de consolation
-pour ceux qui servent fatigués.
+**15. « Démas m'a abandonné »** *(2 Timothée 4.9-18 ; 2 Corinthiens
+11.23-28)*\
+Démas avait bien commencé. L'usure, les blessures d'Église, l'amour du
+siècle présent. Face à lui, Paul : les coups, les naufrages, la faim, et
+cette phrase, « tous m'ont abandonné ». Et Luc, qui est resté. Un mot de
+consolation pour ceux qui servent fatigués.
 
 ## Sixième partie : Fidèle comme ambassadeur du Royaume
 
@@ -216,16 +230,23 @@ Et nous qui répondons : « Me voici, envoie mon frère. »
 Dieu peut nous délivrer ; et s'il ne le fait pas, nous ne plierons pas.
 La foi qui ne met pas de condition au Roi.
 
-**20. « Ils n'ont pas aimé leur vie »** *(Apocalypse 12.11 ; Actes
-7.54-60)*\
-Étienne, Polycarpe, et les croyants qui paient aujourd'hui encore leur
-fidélité de leur vie. Et mourir à soi chaque jour, quand personne ne
-nous menace.
+**20. « Celui qui aime son père plus que moi »** *(Matthieu 10.32-39 ;
+Psaume 27.10)*\
+Le témoignage de mon père. (Chapitre rédigé.)
 
-**21. « Ceux qui cherchent ta face »** *(Juges 2.10 ; Psaume 24.3-10)*\
+**21. « Ils n'ont pas aimé leur vie »** *(Apocalypse 12.11 ; Actes
+7.54-60 ; 12.1-2 ; 20.24)*\
+Étienne, Jacques, les apôtres, Paul, Polycarpe. Martin Luther King,
+menacé au téléphone en janvier 1956, sa maison visée par une bombe trois
+jours plus tard, et qui a continué jusqu'à son assassinat en 1968. Les
+croyants qui paient aujourd'hui encore leur fidélité de leur vie. Et
+mourir à soi chaque jour, quand personne ne nous menace.
+
+**22. « Ceux qui cherchent ta face »** *(Juges 2.10 ; Psaume 24.3-10)*\
 Une génération peut s'élever qui ne connaît pas l'Éternel ; une autre
 peut chercher sa face. Appel à vivre pour satisfaire le Roi des rois, et
-lui seul. Le sommet du livre.
+lui seul. Ce qu'un père fidèle peut faire naître après lui. Le sommet du
+livre.
 
 ## Conclusion : « C'est bien, bon et fidèle serviteur »
 
@@ -235,7 +256,7 @@ vie attend. Prière de consécration.
 
 # Longueur et lecteur
 
-Une introduction, 21 chapitres et une conclusion, soit environ 45 000
+Une introduction, 22 chapitres et une conclusion, soit environ 45 000
 mots et 180 pages au format de tes autres livres. Le lecteur est le
 croyant, jeune ou adulte, engagé ou refroidi. Il est tutoyé, et les
 scènes se passent chez nous, en Côte d'Ivoire.
@@ -249,21 +270,10 @@ comme Laodicée ou les dix vierges, ne sont pas repris ici.
 
 # Bible et lectures d'appui
 
-Je propose la **Louis Segond 1910** : sa langue solennelle convient au
-ton prophétique, elle est libre de droits, et j'ai pu vérifier dans son
-texte les versets cités dans ce plan.
+**Louis Segond 1910**, choix de l'auteur.
 
 Lectures d'appui, à citer brièvement et en note, éditions et pages à
 vérifier avant publication : le Martyre de Polycarpe ; Thomas a Kempis,
 L'Imitation de Jésus-Christ ; Frère Laurent, La Pratique de la présence
 de Dieu ; J. C. Ryle, sur la sainteté ; Andrew Murray, sur l'abandon à
 Dieu ; Dietrich Bonhoeffer, Vivre en disciple, sur la grâce qui coûte.
-
-# À décider avec toi
-
--   Le titre : j'ai lu « Fidèle jusqu'à la **mort** », d'après
-    Apocalypse 2.10.
-
--   La Bible : Louis Segond 1910, ou une autre version ?
-
--   Le fil rouge des dépêches de l'ambassadeur : on le garde ?
