@@ -67,7 +67,7 @@ Voilà ce que je voudrais chercher avec toi. Qu’attend de nous le Roi des rois
 
 Nous passerons par cinq lieux où la fidélité se vérifie : l’autel, où l’on se donne ; la chambre, où l’on se garde pur ; le livre ouvert, où l’on écoute ; le champ, où l’on sert ; et l’ambassade, car le croyant représente ici-bas un Royaume dont il porte le nom. Avant d’y entrer, il faudra regarder en face notre infidélité, puis, plus longuement encore, la fidélité de Dieu, sans laquelle tout le reste ne serait qu’un poids de plus sur tes épaules.
 
-Un personnage nous accompagnera. C’est un ambassadeur. Son Roi l’a envoyé dans un pays lointain, et il écrit régulièrement au palais. Tu trouveras une de ses dépêches au début de chaque partie. Je l’ai inventé, il n’a jamais existé, et je te demande pardon d’avance si tu as l’impression de le connaître.
+Un personnage nous accompagnera. C’est un ambassadeur. Son Roi l’a envoyé dans un pays lointain, et il écrit régulièrement au palais. Tu trouveras une de ses dépêches au début de chaque partie. Je te demande pardon d’avance si tu as l’impression de le connaître.
 
 Il arrivera que ce livre se moque. Les prophètes le faisaient. Élie, sur le Carmel, suggérait aux prêtres de Baal de crier plus fort, leur dieu étant peut-être en voyage (1 Rois 18.27). La moquerie peut réveiller quand le reproche n’est plus entendu. Mais je ne ris de personne depuis un balcon. Quand j’écrirai « nous », je me compterai dedans, et plus d’une page de ce livre m’a d’abord été adressée.
 

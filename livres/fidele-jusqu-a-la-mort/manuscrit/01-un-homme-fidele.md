@@ -29,7 +29,7 @@ Votre ambassadeur, fidèle jusqu’à la mort.
 > « Beaucoup de gens proclament leur bonté ; mais un homme fidèle, qui le trouvera ? »\
 > (Proverbes 20.6)
 
-Il faut que je te présente frère Gédéon. Je l’ai inventé lui aussi, mais il a déjà prié dans ton Église.
+Il faut que je te présente frère Gédéon. Tu l’as sûrement déjà croisé à l’église.
 
 Frère Gédéon est l’homme des réunions d’organisation. Quand le pasteur demande qui peut venir samedi à six heures pour nettoyer la salle avant la convention, sa main monte la première. Il ne se contente pas de lever la main, il se lève tout entier. « Pasteur, même à cinq heures, je suis là ! » L’assemblée applaudit. Une maman dit : « Que Dieu nous donne beaucoup de Gédéon. » Il se rassoit, ému par lui-même.
 
