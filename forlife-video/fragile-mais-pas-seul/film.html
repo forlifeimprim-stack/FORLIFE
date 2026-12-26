@@ -17,6 +17,10 @@
 .livre:after{content:"";position:absolute;left:0;top:0;bottom:0;width:26px;background:linear-gradient(90deg,rgba(255,255,255,.22),rgba(0,0,0,.25) 60%,transparent)}
 .pap{background:var(--creme);color:var(--encre);border-radius:6px;box-shadow:0 34px 70px rgba(0,0,0,.5)}
 .li{position:absolute;left:70px;right:70px;height:96px;border-bottom:3px solid rgba(42,47,64,.25)}
+.tir{inset:34px 34px 130px;overflow:hidden}.tir img{position:absolute;height:100%;left:-52px}
+.tache{position:relative;font:800 92px/1.3 Fr;width:max-content}.tache:after{content:"";position:absolute;left:0;bottom:8px;height:8px;width:calc(100%*var(--k,0));background:var(--or);border-radius:4px}
+.grand{font:800 94px/1.1 Fr}.no{font:600 46px Ga;color:var(--or);letter-spacing:.14em;margin-bottom:22px}
+.pas{display:flex;align-items:center;gap:36px;margin-top:40px;font:800 78px/1.08 Fr}.pas b{flex:none;width:104px;height:104px;border-radius:50%;background:var(--or);color:var(--nuit);display:flex;align-items:center;justify-content:center;font:800 62px Fr}
 </style>
 <div id="f"><div id="photos"></div><div id="voile"></div>
 
@@ -44,7 +48,30 @@
 
 <div id="david" class="a" style="left:80px;top:170px"><div style="font:800 130px/1 Fr">David</div><div style="font:italic 46px Ga;margin-top:14px">oublié dans le champ, avec les brebis</div></div>
 
-<div id="reste" class="a" style="left:80px;right:80px;top:300px;text-align:center"><div style="font:italic 112px/1.14 Fr">« Il reste encore<br>le plus jeune. »</div><div style="font:600 48px Ga;margin-top:40px">1 Samuel 16:11</div></div>
+<div id="reste" class="a" style="left:80px;right:80px;top:300px;text-align:center"><div style="font:italic 112px/1.14 Fr">« Il reste encore<br>le plus jeune. »</div><div style="font:600 48px Ga;margin-top:40px">D’après 1 Samuel 16:11</div></div>
+
+<div id="dehors" class="a" style="left:70px;right:70px;top:300px;text-align:center"><div style="font:italic 118px/1.12 Fr">« l’enfant<br>de dehors »</div></div>
+
+<div id="tirage" class="a" style="left:70px;top:430px;width:940px;height:800px">
+ <div id="tg" class="a pap" style="inset:0;clip-path:inset(-60px 355px -80px -60px)"><div class="a tir"><img src="img/famille.jpg"></div></div>
+ <div id="td" class="a pap" style="inset:0;clip-path:inset(-60px -60px -80px 585px)"><div class="a tir"><img src="img/famille.jpg"></div></div>
+ <svg class="a" style="left:0;top:-50px" width="940" height="900"><path id="coupe" d="M585 0 V900" stroke="#e8a94a" stroke-width="8" stroke-dasharray="26 18"/></svg></div>
+
+<div id="matin" class="a" style="left:80px;right:80px;top:190px"><div style="font:italic 50px Ga;color:var(--or)">Josué, debout depuis 4 h</div>
+ <div class="tache">Les bâches</div><div class="tache">Les chaises</div><div class="tache">Les glacières</div></div>
+
+<div id="manque" class="a" style="left:70px;right:70px;top:300px;text-align:center;font:italic 124px/1.14 Fr">« Il manque<br>Josué. »</div>
+
+<div id="fils" class="a" style="left:0;right:0;top:330px;height:760px"></div>
+
+<div id="coeur" class="a" style="left:70px;right:70px;top:270px;text-align:center"><div id="c1" style="font:italic 88px/1.16 Fr">« L’homme regarde<br>à ce qui frappe<br>les yeux,</div><div id="c2" style="font:italic 100px/1.14 Fr;color:var(--or);margin-top:44px">mais l’Éternel<br>regarde au cœur. »</div><div id="c3" style="font:600 48px Ga;margin-top:46px">1 Samuel 16:7</div></div>
+
+<div id="rien" class="a" style="left:70px;right:70px;top:170px;text-align:center;font:800 124px/1.08 Fr">Tu n’y es<br>pour rien.</div>
+<div id="pg1" class="a grand" style="left:80px;top:180px;right:80px"><div class="no">Piège 1</div>Se faire remarquer<br>à tout prix</div>
+<div id="pg2" class="a grand" style="left:80px;top:180px;right:80px"><div class="no">Piège 2</div>Laisser la rancune<br>s’installer</div>
+
+<div id="faire" class="a" style="left:80px;right:60px;top:170px"><div style="font:italic 56px Ga;color:var(--or)">Dès aujourd’hui</div>
+ <div class="pas"><b>1</b><span>Ne te compare plus</span></div><div class="pas"><b>2</b><span>Reste fidèle</span></div><div class="pas"><b>3</b><span>Parle à un adulte<br>de confiance</span></div></div>
 
 <div id="nom" class="a pap" style="left:150px;top:790px;width:780px;height:480px;text-align:center">
  <div style="font:600 52px Fr;padding-top:40px">Appelé par Dieu</div>
@@ -57,66 +84,101 @@
  <div id="lire" class="a" style="left:60px;right:60px;top:960px;text-align:center;font:600 54px/1.25 Ga">Lis la lettre entière dans le livre</div>
  <div id="abo" class="a" style="left:190px;top:1110px;width:700px;height:170px;border-radius:85px;background:var(--or);color:var(--nuit);display:flex;align-items:center;justify-content:center;gap:30px;font:800 86px Fr">
   <svg width="74" height="84" viewBox="0 0 74 84" id="cl" style="transform-origin:37px 6px"><path d="M37 4a7 7 0 0 1 7 7v3c13 4 20 14 20 28v16l8 11H2l8-11V42c0-14 7-24 20-28v-3a7 7 0 0 1 7-7z" fill="#0e1526"/><path d="M26 73a11 11 0 0 0 22 0z" fill="#0e1526"/></svg>Abonne-toi</div>
- <div id="cred" class="a" style="left:0;right:0;top:1790px;text-align:center;font:32px Ga;color:#b9b3a4">Photos : Freepik</div>
+ <div id="suite" class="a" style="left:60px;right:60px;top:1370px;text-align:center"><div style="font:600 44px Ga;color:var(--or);letter-spacing:.06em">Prochaine lettre</div><div style="font:italic 70px/1.18 Fr;margin-top:16px">À toi qui portes la nuit<br>tout seul</div></div>
+ <div id="cred" class="a" style="left:0;right:0;top:1790px;text-align:center;font:32px Ga;color:#b9b3a4">Photos : Freepik / Magnific</div>
 </div>
 <div id="cap" class="a"></div></div>
 <script src="reperes.js"></script>
 <script>
-const $=i=>document.getElementById(i),R=REP.r,B=(i,k)=>R[i].blocs[k][0],DUR=REP.duree;
+const $=i=>document.getElementById(i),R=REP.r,Q=Object.fromEntries(R.map(r=>[r.cle,r])),T=(c,k=0)=>Q[c].blocs[k][0],DUR=REP.duree;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),o5=x=>1-Math.pow(1-cl(x),4),io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
-const e=(t,a,d=.6)=>o5((t-a)/d),s=(t,a,d=.35)=>1-io((t-a)/d);
+const e=(t,a,d=.6)=>o5((t-a)/d);
 // photos : [fichier, début, cadrage, zoom début, zoom fin, teinte]
-const P=[["priere-flou",-1,"50% 40%",1.1,1.2,"rgba(14,21,38,.55)"],
-["josue",R[2].t-.25,"50% 30%",1.02,1.1,"rgba(14,21,38,.3)"],
-["mariage",B(2,1)-.2,"52% 50%",1.02,1.14,"rgba(14,21,38,.12)"],
-["fete",B(2,3)-.2,"62% 50%",1.02,1.12,"rgba(14,21,38,.32)"],
-["josue",R[3].t-.2,"50% 30%",1.02,1.12,"rgba(14,21,38,.5)"],
-["tel",R[4].t-.3,"50% 60%",1.04,1.14,"rgba(14,21,38,.15)"],
-["brebis",R[5].t-.3,"60% 60%",1.02,1.14,"rgba(14,21,38,.2)"],
-["berger",R[6].t-.2,"34% 50%",1.02,1.5,"rgba(14,21,38,.42)"],
-["lac",R[8].t-.35,"50% 45%",1.04,1.14,"rgba(14,21,38,.12)"],
-["soleil",R[9].t-.2,"70% 40%",1.02,1.12,"rgba(14,21,38,.3)"],
-["banc",R[10].t-.35,"80% 70%",1.02,1.12,"rgba(14,21,38,.15)"],
-["priere-flou",R[11].t-.35,"50% 40%",1.1,1.22,"rgba(14,21,38,.55)"]];
+const N=k=>`rgba(14,21,38,${k})`;
+const P=[["priere-flou",-1,"50% 40%",1.1,1.25,N(.55)],
+["trottoir",T("adresse")-.35,"50% 40%",1.02,1.12,N(.2)],
+["josue",T("josue")-.35,"50% 30%",1.02,1.1,N(.28)],
+["josue",T("dehors",1)-.25,"50% 20%",1.25,1.36,N(.5)],
+["banc",T("ecole")-.3,"80% 70%",1.02,1.1,N(.25)],
+["priere-flou",T("photo")-.3,"50% 40%",1.1,1.2,N(.6)],
+["mariage",T("mariage")-.35,"52% 50%",1.02,1.14,N(.12)],
+["tambours",T("travail")-.3,"70% 50%",1.02,1.12,N(.45)],
+["fete",T("micro")-.3,"62% 50%",1.02,1.14,N(.32)],
+["josue",T("manque")-.3,"50% 30%",1.02,1.12,N(.5)],
+["tel",T("soir")-.35,"50% 60%",1.04,1.18,N(.15)],
+["arbre",T("bethleem")-.4,"46% 50%",1.02,1.14,N(.1)],
+["berger",T("samuel")-.3,"34% 50%",1.02,1.1,N(.72)],
+["brebis",T("reste")-.3,"60% 60%",1.02,1.18,N(.2)],
+["berger",T("refuse")-.3,"34% 50%",1.02,1.5,N(.32)],
+["arbre",T("message")-.4,"74% 50%",1.02,1.14,N(.3)],
+["lac",T("valeur")-.35,"50% 45%",1.04,1.14,N(.16)],
+["tel",T("piege1")-.4,"50% 40%",1.2,1.32,N(.6)],
+["front",T("piege2")-.3,"45% 40%",1.02,1.16,N(.25)],
+["lac",T("faute",1)-.3,"20% 45%",1.12,1.2,N(.2)],
+["trottoir",T("faire")-.35,"50% 40%",1.02,1.16,N(.42)],
+["ecoute",T("trois")-.3,"52% 50%",1.02,1.12,N(.36)],
+["soleil",T("verset")-.35,"70% 40%",1.02,1.12,N(.3)],
+["priere-flou",T("lire")-.35,"50% 40%",1.1,1.22,N(.55)]];
 $("photos").innerHTML=P.map(p=>`<div class="ph"><img src="img/${p[0]}.jpg" style="object-position:${p[2]}"><i style="background:${p[5]}"></i></div>`).join("");
 const ph=[...document.querySelectorAll(".ph")];
 $("num").textContent=REP.numero;$("tit").textContent=REP.titre;
 $("rangs").innerHTML=[0,1,2,3].map(i=>`<div class="li" style="top:${170+i*132}px;${i==3?'border-bottom-style:dashed;border-color:#b87a1e':''}">${i<3?`<svg width="640" height="96"><path class="nm" d="M10 62 q14 -44 30 -6 t34 2 t30 -8 t38 6 t34 -4 t${40+i*22} 2" fill="none" stroke="#2a2f40" stroke-width="6" stroke-linecap="round" pathLength="1" stroke-dasharray="1"/><path class="ok" d="M560 52 l22 24 l44 -56" fill="none" stroke="#b87a1e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></svg>`:'<div id="vide" style="font:italic 74px Fr;color:#b87a1e;text-align:center;line-height:96px">Josué ?</div>'}</div>`).join("");
-const nm=[...document.querySelectorAll(".nm")],ok=[...document.querySelectorAll(".ok")];
+// les sept fils présentés à Samuel, puis la place vide du huitième
+$("fils").innerHTML=`<svg width="1080" height="760">${[0,1,2,3,4,5,6,7].map(i=>{const x=165+(i%4)*250,y=20+(i>>2)*370;return `<g class="fi" transform="translate(${x} ${y})"><circle cx="0" cy="62" r="52"/><path d="M-88 290 V240 A88 100 0 0 1 88 240 V290 Z"/></g>`}).join("")}</svg>`;
+const nm=[...document.querySelectorAll(".nm")],ok=[...document.querySelectorAll(".ok")],fi=[...document.querySelectorAll(".fi")],ta=[...document.querySelectorAll(".tache")],pas=[...document.querySelectorAll(".pas")];
 function bloc(id,t,a,z,y=70,rot=0){const el=$(id),on=t>=a&&t<z+.35;el.style.visibility=on?"visible":"hidden";if(!on)return;const k=e(t,a,.7),q=io((t-z)/.35);el.style.opacity=Math.min(1,k*1.6)*(1-q);
  el.style.transform=`translateY(${(1-k)*y-q*60-(t-a)*3}px) rotate(${rot*(1-k)+rot*.25}deg)`}
+function monte(el,t,a,x=0){const k=e(t,a,.7);el.style.opacity=cl(k*1.5);el.style.transform=`translate(${(1-k)*x}px,${x?0:(1-k)*50}px)`}
 const TXT="Même dedans, je suis dehors.";
+// blocs déjà écrits en grand à l'écran : pas de sous-titre en double
+const MUET={titre:[2],dehors:[1],manque:[1],statut:[0],message:[1,2],valeur:[1],verset:[1,2],suite:[0,1],lire:[0,1]};
 function draw(t){
  P.forEach((p,i)=>{const n=P[i+1],a=p[1],z=n?n[1]+.6:DUR+1,on=t>=a&&t<z,el=ph[i];el.style.visibility=on?"visible":"hidden";if(!on)return;
   const k=i?io((t-a)/.6):1,q=n?io((t-n[1])/.6):0,u=cl((t-a)/((n?n[1]+.6:DUR)-a));
   el.style.clipPath=`inset(${(1-k)*100}% 0 0 0)`;el.firstChild.style.transform=`translateY(${(1-k)*12-q*8}%) scale(${p[3]*Math.pow(p[4]/p[3],u)})`;});
- // livre + auteur
- bloc("intro",t,-1,R[1].t-.3,0);
- $("lv1").style.transform=`perspective(1800px) translateY(${(1-e(t,-.35,1))*160-t*2}px) rotateY(${-16+13*e(t,-.2,1.6)+t*.5}deg)`;
- const ka=e(t,B(0,0)+.1,.8);$("aut").style.opacity=ka;$("aut").style.transform=`translateX(${(1-ka)*-90}px)`;
- bloc("lettre",t,R[1].t-.15,R[2].t-.4,220,-2);$("trait").style.strokeDashoffset=1-io((t-B(1,1)-.3)/.9);
- bloc("perso",t,R[2].t,B(2,1)-.3);
- bloc("liste",t,B(2,3)-.1,R[4].t-.45,160,1.5);
- for(let i=0;i<3;i++){const a=B(2,3)+.3+i*.72;nm[i].style.strokeDashoffset=1-io((t-a)/.45);ok[i].style.strokeDashoffset=1-io((t-a-.4)/.25)}
- const v=io((t-B(3,0)-.1)/.4)*(1-io((t-B(3,1)-1)/.9));$("vide").style.opacity=v;$("vide").style.transform=`translateX(${io((t-B(3,1)-1)/.9)*120}px)`;
- bloc("statut",t,R[4].t-.35,R[5].t+.1,90);
- {const a=B(4,1),n=Math.floor(cl((t-a)/1.5)*TXT.length),d=Math.floor(cl((t-B(4,2)-.05)/.75)*TXT.length),c=Math.max(0,n-d);$("st").innerHTML=TXT.slice(0,c)+`<span style="border-left:5px solid #e8a94a;margin-left:6px;opacity:${(t*1.8%1)<.6||(c>0&&c<TXT.length)?1:0}"></span>`}
- bloc("david",t,B(5,1)+.5,R[6].t-.35);
- bloc("reste",t,B(6,3)-.1,R[7].t-.35);
- bloc("nom",t,R[9].t+.1,R[10].t-.45,160,1.5);
- {const k=io((t-B(9,1)-.25)/.9);$("ton").style.clipPath=`inset(-20% ${(1-k)*100}% -20% 0)`}
- bloc("verset",t,B(9,1)-.1,R[10].t-.45,40);$("v2").style.opacity=e(t,B(9,2)-.05,.5);
- $("lueur").style.opacity=io((t-B(7,2)+.1)/1.3)*(1-io((t-R[8].t+.35)/.5));
+ // présentation de l'auteur et du livre
+ bloc("intro",t,-1,T("titre",1)-.45,0);
+ $("lv1").style.transform=`perspective(1800px) translateY(${(1-e(t,-.35,1))*160-t*1.5}px) rotateY(${-14+11*e(t,-.2,1.6)+Math.sin(t*.45)*5}deg)`;
+ const ka=e(t,T("auteur")+.1,.8);$("aut").style.opacity=ka;$("aut").style.transform=`translateX(${(1-ka)*-90}px)`;
+ bloc("lettre",t,T("titre",1)-.2,T("adresse")-.45,220,-2);$("trait").style.strokeDashoffset=1-io((t-T("titre",2)-.3)/.9);
+ // Josué
+ bloc("perso",t,T("josue"),T("dehors")-.2);
+ bloc("dehors",t,T("dehors",1)-.1,T("ecole")-.4);
+ bloc("tirage",t,T("photo")-.15,T("mariage")-.5,200,-3);
+ {const c=T("photo",2),k=io((t-c)/.7),g=io((t-c-1.05)/1.2);$("coupe").style.clipPath=`inset(0 0 ${(1-k)*100}% 0)`;$("coupe").style.opacity=1-g;$("td").style.transform=`translate(${g*70}px,${g*46}px) rotate(${g*5}deg)`;$("tg").style.transform=`translateX(${-g*22}px)`}
+ bloc("matin",t,T("travail")-.35,T("micro")-.45);
+ ta.forEach((x,i)=>{const a=T("travail",i);monte(x,t,a-.1,-70);x.style.setProperty("--k",io((t-a-.35)/.5))});
+ bloc("liste",t,T("micro",1)-.1,T("manque")-.45,160,1.5);
+ [T("noms"),T("noms",1),T("noms",1)+.8].forEach((a,i)=>{nm[i].style.strokeDashoffset=1-io((t-a)/.45);ok[i].style.strokeDashoffset=1-io((t-a-.4)/.25)});
+ {const z=T("noms",3)+1.4,v=io((t-T("noms",2)-.1)/.4)*(1-io((t-z)/1));$("vide").style.opacity=v;$("vide").style.transform=`translateX(${io((t-z)/1)*120}px)`}
+ bloc("manque",t,T("manque",1)-.1,T("soir")-.5);
+ bloc("statut",t,T("statut")-.5,T("bethleem")-.5,90);
+ {const a=T("statut"),n=Math.floor(cl((t-a)/1.6)*TXT.length),d=Math.floor(cl((t-T("statut",1)-.05)/.85)*TXT.length),c=Math.max(0,n-d);$("st").innerHTML=TXT.slice(0,c)+`<span style="border-left:5px solid #e8a94a;margin-left:6px;opacity:${(t*1.8%1)<.6||(c>0&&c<TXT.length)?1:0}"></span>`}
+ // David
+ bloc("fils",t,T("samuel",1)-.3,T("reste")-.4,60);
+ fi.forEach((g,i)=>{const a=i<7?T("sept")+i*.2:T("sept",1)+.35,k=e(t,a,.5),q=i<7?io((t-T("sept",1)-i*.07)/.5):0;g.style.opacity=k*(1-q*.72);g.style.fill=i<7?"#f6eedf":"none";if(i==7){g.style.stroke="#e8a94a";g.style.strokeWidth=7;g.style.strokeDasharray="18 14"}});
+ bloc("reste",t,T("reste",1)-.1,T("david")-.4);
+ bloc("david",t,T("david")-.1,T("refuse")-.4);
+ $("lueur").style.opacity=io((t-T("arrive")+.1)/2.6)*(1-io((t-T("message")+.4)/.5));
+ // le message
+ bloc("coeur",t,T("message",1)-.15,T("valeur")-.45);monte($("c2"),t,T("message",2)-.1);$("c3").style.opacity=e(t,T("message",2)+.5);
+ bloc("rien",t,T("valeur",1)-.1,T("piege1")-.5);
+ bloc("pg1",t,T("piege1",1)-.05,T("piege2")-.4);bloc("pg2",t,T("piege2")-.05,T("faute")-.4);
+ bloc("faire",t,T("faire")-.05,T("verset")-.5);pas.forEach((x,i)=>{monte(x,t,T(["un","deux","trois"][i],i==2?1:0)-.1,-80)});
+ {const k=io((t-T("trois")+.3)/.6);pas[0].style.opacity*=1-k;pas[1].style.opacity*=1-k;pas[2].style.marginTop=40-288*k+"px"}   // l’étape 3 remonte : le visage reste visible
+ bloc("nom",t,T("verset")+.1,T("lire")-.45,160,1.5);
+ {const k=io((t-T("verset",1)-.35)/.9);$("ton").style.clipPath=`inset(-20% ${(1-k)*100}% -20% 0)`}
+ bloc("verset",t,T("verset",1)-.1,T("lire")-.45,40);$("v2").style.opacity=e(t,T("verset",2)-.05,.5);
  // fin
- bloc("fin",t,R[11].t-.1,DUR+2,0);
- $("lv2").style.transform=`perspective(1800px) translateY(${(1-e(t,R[11].t-.1,1))*200}px) rotateY(${14-12*e(t,R[11].t,1.5)-(t-R[11].t)*.5}deg)`;
- $("lire").style.opacity=e(t,R[11].t+.4);
- {const a=B(12,0)+.35,k=e(t,a,.6),pu=t>a+.9?Math.pow(Math.max(0,Math.sin((t-a-.9)*Math.PI*1.15)),6)*.05:0;$("abo").style.opacity=cl(k*1.5);$("abo").style.transform=`translateY(${(1-k)*90}px) scale(${1+pu})`;$("cl").style.transform=`rotate(${t>a+.6?Math.sin((t-a)*13)*14*Math.exp(-((t-a-.6)%1.74)*2.6):0}deg)`}
- $("cred").style.opacity=.9*e(t,R[11].t+.6);
+ const F=T("lire");bloc("fin",t,F-.1,DUR+2,0);
+ $("lv2").style.transform=`perspective(1800px) translateY(${(1-e(t,F-.1,1))*200}px) rotateY(${Math.sin((t-F)*.5+2.2)*8}deg)`;
+ $("lire").style.opacity=e(t,F+.4);
+ {const a=T("abonne")+.35,k=e(t,a,.6),pu=t>a+.9?Math.pow(Math.max(0,Math.sin((t-a-.9)*Math.PI*1.15)),6)*.05:0;$("abo").style.opacity=cl(k*1.5);$("abo").style.transform=`translateY(${(1-k)*90}px) scale(${1+pu})`;$("cl").style.transform=`rotate(${t>a+.6?Math.sin((t-a)*13)*14*Math.exp(-((t-a-.6)%1.74)*2.6):0}deg)`}
+ monte($("suite"),t,T("suite")-.05);$("cred").style.opacity=.9*e(t,F+.6);
  // sous-titres
- let c="",ct=0,cz=0;R.forEach((r,i)=>r.blocs.forEach((b,k)=>{const z=r.blocs[k+1]?r.blocs[k+1][0]:Math.min(r.fin+.3,R[i+1]?R[i+1].t:99);
-  const cache=(i==1&&k==1)||(i==4&&k==1)||(i==6&&k==3)||(i==9&&k>0);if(t>=b[0]-.06&&t<z-.06&&!cache){c=b[1];ct=b[0]-.06;cz=z-.06}}));
- $("cap").textContent=c.replace(/ ([:!?»])/g,"\u00a0$1").replace(/« /g,"«\u00a0");const kc=e(t,ct,.28);$("cap").style.opacity=kc;$("cap").style.transform=`translateY(${(1-kc)*26}px)`;
+ let c="",ct=0;R.forEach((r,i)=>r.blocs.forEach((b,k)=>{const z=r.blocs[k+1]?r.blocs[k+1][0]:Math.min(r.fin+.3,R[i+1]?R[i+1].t:999);
+  if(t>=b[0]-.06&&t<z-.06&&!(MUET[r.cle]||[]).includes(k)){c=b[1];ct=b[0]-.06}}));
+ $("cap").innerHTML=c.replace("|","<br>").replace(/ ([:!?»])/g,"\u00a0$1").replace(/« /g,"«\u00a0");const kc=e(t,ct,.28);$("cap").style.opacity=kc;$("cap").style.transform=`translateY(${(1-kc)*26}px)`;
 }
 window.seek=draw;
 Promise.all([...document.images].map(i=>i.decode())).then(()=>Promise.all(["800 20px Fr","600 20px Fr","italic 20px Fr","20px Ga","600 20px Ga","italic 20px Ga"].map(f=>document.fonts.load(f,"éÉœ")))).then(()=>{draw(0);window.ready=true;
