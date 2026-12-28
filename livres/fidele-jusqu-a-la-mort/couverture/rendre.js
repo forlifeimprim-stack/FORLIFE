@@ -5,11 +5,10 @@ const path = require('path');
 const fs = require('fs');
 const DOS = 11; // mm, provisoire : à recalculer avec l'imprimeur selon le papier et le nombre de pages
 
-const plat1 = x => `<div class="abs p1" style="left:${x}mm;top:0"><img src="images/homme-a-genoux.jpg" alt="">
- <div class="abs teinte"></div><div class="abs voile"></div>
- <div class="t aut" style="top:9mm">Kouadio Koffi Elisée</div>
- <div class="t titre" style="top:86mm">Fidèle<br>jusqu’à la mort</div>
- <div class="t ss" style="top:194mm">Ce que le Roi des rois attend de toi</div></div>`;
+const plat1 = x => `<div class="abs p1" style="left:${x}mm;top:0"><img src="images/homme-visage-leve.jpg" alt="">
+ <div class="abs lueur"></div><div class="abs voile"></div>
+ <div class="abs titre txt">Fidèle<br>jusqu’à<br>la mort</div><div class="abs filet txt"></div>
+ <div class="abs ss txt">Ce que le Roi des rois attend de toi</div><div class="abs aut txt">Kouadio Koffi Elisée</div></div>`;
 
 const plat4 = x => `<div class="abs p4" style="left:${x}mm;top:0">
  <div class="abs haut"><img src="images/couronne.jpg" alt="" style="width:150mm;left:-23.5mm;top:-38mm"></div>
@@ -31,7 +30,7 @@ const page = (l, corps) => `<!doctype html><html lang="fr"><head><meta charset="
 
 (async () => {
   const b = await chromium.launch();
-  const pg = await b.newPage({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 3 });
+  const pg = await b.newPage({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 3.5 });
   for (const [nom, l, corps] of [['plat1', 148, plat1(0)], ['plat4', 148, plat4(0)],
     ['couverture-complete', 296 + DOS, plat4(0) + dos(148) + plat1(148 + DOS)]]) {
     const h = path.join(__dirname, nom + '.html');
@@ -40,6 +39,10 @@ const page = (l, corps) => `<!doctype html><html lang="fr"><head><meta charset="
     await pg.evaluate(() => document.fonts.ready);
     await pg.locator('.feuille').screenshot({ path: path.join(__dirname, nom + '.png') });
     await pg.pdf({ path: path.join(__dirname, nom + '.pdf'), preferCSSPageSize: true, printBackground: true, pageRanges: '1' });
+    if (nom === 'plat1') { // fond seul (photo teintée, sans texte), utilisé dans Canva
+      await pg.addStyleTag({ content: '.txt { visibility: hidden }' });
+      await pg.locator('.feuille').screenshot({ path: path.join(__dirname, 'images/fond-plat1.jpg'), type: 'jpeg', quality: 95 });
+    }
     fs.unlinkSync(h);
   }
   await b.close();

@@ -25,6 +25,7 @@ AUTEUR = "Kouadio Koffi Elisée"
 VIOLET, CUIVRE, ENCRE, GRIS = "#432360", "#ad5a2b", "#232028", "#5b5266"
 
 CSS = f"""
+@font-face {{ font-family: Cinzel; font-weight: 700; src: url('{POLICES}/cinzel-700.woff2'); }}
 @font-face {{ font-family: Fraunces; font-weight: 600; src: url('{POLICES}/fraunces-600.ttf'); }}
 @font-face {{ font-family: Fraunces; font-weight: 800; src: url('{POLICES}/fraunces-800.ttf'); }}
 @font-face {{ font-family: Fraunces; font-weight: 400; font-style: italic; src: url('{POLICES}/fraunces-400-italique.ttf'); }}
@@ -66,10 +67,10 @@ a {{ color: inherit; text-decoration: none; }}
 .footnotes hr {{ border: 0; border-top: 0.3mm solid {CUIVRE}; width: 25mm; margin: 0 0 3mm 0; }}
 .footnotes ol {{ padding-left: 5mm; margin: 0; }}
 .footnote-back {{ display: none; }}
-.faux {{ padding-top: 52mm; text-align: center; font-family: Fraunces; font-weight: 600; font-size: 15pt; color: {VIOLET}; }}
+.faux {{ padding-top: 52mm; text-align: center; font-family: Cinzel; font-weight: 700; text-transform: uppercase; font-size: 14pt; color: {VIOLET}; }}
 .titre {{ text-align: center; padding-top: 14mm; hyphens: none; }}
 .titre .aut {{ font-weight: 600; font-size: 12pt; letter-spacing: 0.22em; text-transform: uppercase; color: {GRIS}; }}
-.titre .grand {{ font-family: Fraunces; font-weight: 800; font-size: 34pt; line-height: 1.08; color: {VIOLET}; margin: 34mm 0 8mm 0; }}
+.titre .grand {{ font-family: Cinzel; font-weight: 700; text-transform: uppercase; font-size: 32pt; line-height: 1.2; color: {VIOLET}; margin: 34mm 0 8mm 0; }}
 .titre .filet {{ width: 18mm; border-top: 0.4mm solid {CUIVRE}; margin: 0 auto 7mm; }}
 .titre .ss {{ font-family: Fraunces; font-style: italic; color: {CUIVRE}; font-size: 13pt; }}
 .mentions {{ padding-top: 108mm; font-size: 8.8pt; line-height: 1.45; color: {GRIS}; text-align: left; hyphens: none; }}
