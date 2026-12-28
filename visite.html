@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Visitez Forlife Com, agence de communication à Bingerville</title>
+  <meta name="description" content="Entrez dans l'agence Forlife Com à Bingerville : création graphique, impression, textile, enseignes, studio photo et vidéo. Faites défiler pour visiter, puis demandez un devis gratuit.">
+  <link rel="canonical" href="https://forlifecom.ci/visite.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CI">
+  <meta property="og:title" content="Visitez l'agence Forlife Com">
+  <meta property="og:description" content="Poussez la porte de l'agence de communication de Bingerville.">
+  <meta property="og:url" content="https://forlifecom.ci/visite.html">
+  <meta property="og:image" content="https://forlifecom.ci/assets/visite/poster.jpg">
+  <meta name="theme-color" content="#1d120d">
+  <link rel="icon" href="assets/visite/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/visite/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/visite.css">
+  <script type="importmap">{"imports":{"three":"./js/vendor/three/three.module.min.js"}}</script>
+</head>
+<body>
+<a class="evitement" href="#services">Passer la visite</a>
+
+<header class="nav" id="nav">
+  <a class="marque" href="index.html" aria-label="Forlife Com, accueil du site">
+    <svg viewBox="30 55 159 180" aria-hidden="true"><path d="m59.23,55.5h112.07c9.44,0,17.09,7.65,17.09,17.09 0,16.06-13.02,29.08-29.08,29.08H47.23c-9.44,0-17.09-7.64-17.1-17.08 0-16.06,13.02-29.08,29.08-29.08Z"/><path d="m56.23,121.44h62.72c7.29,0,13.2,5.91,13.2,13.2v8.65c0,12.41-10.06,22.47-22.47,22.47h-62.69c-7.29,0-13.2-5.91-13.2-13.2v-8.65c0-12.4,10.04-22.45,22.44-22.47Z"/><circle cx="59.24" cy="209.06" r="25.45"/></svg>
+    <span>Forlife Com</span>
+  </a>
+  <nav aria-label="Navigation principale">
+    <a href="#services">Services</a>
+    <a href="realisations.html">Réalisations</a>
+    <a href="#infos">Nous trouver</a>
+  </nav>
+  <a class="bouton petit" href="#demande">Devis gratuit</a>
+</header>
+
+<main>
+  <section class="parcours" id="parcours" aria-label="Visite de l'agence">
+    <div class="scene" id="scene">
+      <canvas id="toile" aria-hidden="true"></canvas>
+      <div class="voile" aria-hidden="true"></div>
+
+      <div class="textes">
+        <article class="etape" data-etape="0">
+          <h1>Entrez chez Forlife&nbsp;Com</h1>
+          <p>L'agence de communication des PME, écoles et communautés de Bingerville. Faites défiler pour pousser la porte.</p>
+        </article>
+        <article class="etape" data-etape="1">
+          <h2>On commence par dessiner</h2>
+          <p>Logo, charte graphique, affiche, brochure, menu. Chaque projet part de votre activité et des gens que vous voulez toucher.</p>
+        </article>
+        <article class="etape" data-etape="2">
+          <h2>Ensuite, on imprime</h2>
+          <p>Affiches, bâches, carnets et cartes de visite sur papier. Tee-shirts, polos et casquettes avec notre imprimante DTF A2.</p>
+        </article>
+        <article class="etape" data-etape="3">
+          <h2>Votre nom se voit de loin</h2>
+          <p>Roll-up, plaques et vitrines pour la rue. Mugs, stylos et casquettes pour ceux qui repartent avec.</p>
+        </article>
+        <article class="etape" data-etape="4">
+          <h2>Silence, on tourne</h2>
+          <p>Produits, portraits, mariages, films d'entreprise. Nous filmons en Sony FX30, et en drone quand il faut prendre de la hauteur.</p>
+        </article>
+        <article class="etape" data-etape="5">
+          <h2>À vous. Quel est votre projet&nbsp;?</h2>
+          <p>Le devis est gratuit et nous répondons sous 24&nbsp;h.</p>
+          <div class="actions">
+            <a class="bouton" data-wa href="https://wa.me/2250585801856" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+            <a class="bouton contour" href="#demande">Préparer ma demande</a>
+          </div>
+        </article>
+      </div>
+
+      <nav class="plan" id="plan" aria-label="Aller à une pièce">
+        <button type="button" data-vers="0"><span>La rue</span></button>
+        <button type="button" data-vers="1"><span>Création</span></button>
+        <button type="button" data-vers="2"><span>Impression</span></button>
+        <button type="button" data-vers="3"><span>Enseignes</span></button>
+        <button type="button" data-vers="4"><span>Studio</span></button>
+        <button type="button" data-vers="5"><span>Accueil</span></button>
+      </nav>
+      <p class="astuce" id="astuce">Touchez une réalisation pour la voir de près</p>
+      <div class="chargement" id="chargement" role="progressbar" aria-label="Ouverture de l'agence"><i></i></div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Ce que nous faisons pour vous</h2>
+    <ul>
+      <li><h3>Création graphique</h3><p>Identité visuelle, logo, affiches, livres et dépliants.</p><button type="button" data-vers="1">Voir la pièce</button></li>
+      <li><h3>Impression et textile</h3><p>Bâches, flyers, cartes de visite, tee-shirts et polos.</p><button type="button" data-vers="2">Voir la pièce</button></li>
+      <li><h3>Enseignes et objets</h3><p>Roll-up, plaques, vinyles, mugs, stylos et casquettes.</p><button type="button" data-vers="3">Voir la pièce</button></li>
+      <li><h3>Photo et vidéo</h3><p>Shooting produit, film d'entreprise, drone, photobooth 360°.</p><button type="button" data-vers="4">Voir la pièce</button></li>
+      <li><h3>Réseaux sociaux et publicité</h3><p>Gestion de vos pages Facebook et Instagram, campagnes Meta Ads.</p><a href="services.html">En savoir plus</a></li>
+      <li><h3>Événements</h3><p>Fêtes d'école, mariages, paroisses : invitations, tee-shirts, décor.</p><a href="services.html">En savoir plus</a></li>
+      <li><h3>Formation</h3><p>Ateliers pratiques de communication digitale, de 2 h à une journée.</p><a href="services.html">En savoir plus</a></li>
+    </ul>
+  </section>
+
+  <section class="demande" id="demande">
+    <div>
+      <h2>Préparez votre demande</h2>
+      <p>Remplissez ce que vous savez déjà. Le message s'écrit tout seul et s'ouvre dans WhatsApp, où vous pourrez le relire avant de l'envoyer.</p>
+      <blockquote id="apercu" aria-live="polite"></blockquote>
+    </div>
+    <form id="formulaire">
+      <fieldset>
+        <legend>Il vous faut</legend>
+        <div class="puces">
+          <label><input type="checkbox" name="besoin" value="un logo ou une charte"><span>Logo, charte</span></label>
+          <label><input type="checkbox" name="besoin" value="des affiches ou flyers"><span>Affiches, flyers</span></label>
+          <label><input type="checkbox" name="besoin" value="des tee-shirts"><span>Tee-shirts</span></label>
+          <label><input type="checkbox" name="besoin" value="une enseigne ou un roll-up"><span>Enseigne, roll-up</span></label>
+          <label><input type="checkbox" name="besoin" value="des objets personnalisés"><span>Objets</span></label>
+          <label><input type="checkbox" name="besoin" value="des photos ou une vidéo"><span>Photo, vidéo</span></label>
+          <label><input type="checkbox" name="besoin" value="la gestion de mes réseaux sociaux"><span>Réseaux sociaux</span></label>
+          <label><input type="checkbox" name="besoin" value="une formation"><span>Formation</span></label>
+        </div>
+      </fieldset>
+      <label>Votre nom ou votre structure<input type="text" name="nom" autocomplete="organization" maxlength="80"></label>
+      <label>Pour quand&nbsp;?<input type="text" name="delai" placeholder="Exemple : avant le 15 mars" maxlength="60"></label>
+      <label>Quelques détails<textarea name="details" rows="3" maxlength="500" placeholder="Quantité, format, couleurs, lieu"></textarea></label>
+      <button class="bouton" type="submit">Ouvrir dans WhatsApp</button>
+    </form>
+  </section>
+
+  <section class="infos" id="infos">
+    <h2>Passez nous voir</h2>
+    <dl>
+      <div><dt>Adresse</dt><dd>À la montée de la colline du Collège Saint Cyrille, Bingerville<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Coll%C3%A8ge+Saint+Cyrille+Bingerville" target="_blank" rel="noopener">Ouvrir dans Google Maps</a></dd></div>
+      <div><dt>Horaires</dt><dd>Lundi à vendredi, 8 h à 18 h<br>Samedi, 8 h à 14 h</dd></div>
+      <div><dt>Téléphone</dt><dd><a href="tel:+2250585801856">05 85 80 18 56</a><br><a href="tel:+2250749567082">07 49 56 70 82</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:forlifeimprim@gmail.com">forlifeimprim@gmail.com</a></dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Forlife Com, Bingerville, Côte d'Ivoire</p>
+  <p><a href="index.html">Site principal</a> <a href="https://www.facebook.com/share/1DEbv4dxNr/" target="_blank" rel="noopener">Facebook</a> <a href="https://www.instagram.com/forlife_imprim" target="_blank" rel="noopener">Instagram</a></p>
+</footer>
+
+<dialog id="fiche" aria-labelledby="fiche-titre">
+  <img id="fiche-image" alt="">
+  <div>
+    <h2 id="fiche-titre"></h2>
+    <p id="fiche-texte"></p>
+    <a class="bouton" id="fiche-lien" target="_blank" rel="noopener">Demander la même chose</a>
+    <button type="button" class="fermer" id="fiche-fermer">Fermer</button>
+  </div>
+</dialog>
+<script type="module" src="js/visite.js"></script>
+</body>
+</html>
