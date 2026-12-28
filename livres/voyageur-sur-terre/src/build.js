@@ -1,13 +1,14 @@
 const fs=require('fs'),path=require('path');const {chromium}=require('playwright');
 const R=path.join(__dirname,'..');const b64=(p)=>fs.readFileSync(p).toString('base64');
 const font=(n,f,w)=>`@font-face{font-family:'${n}';font-weight:${w};src:url(data:font/woff2;base64,${b64(R+'/node_modules/@fontsource/'+f)}) format('woff2')}`;
-const img=k=>`data:image/jpeg;base64,${b64(R+'/img/'+k+'.jpg')}`;
+const MODE=process.argv[2]||'album';
+const img=k=>{for(const [d,e,t] of [['hd','jpg','jpeg'],['img','jpg','jpeg'],['img','png','png']]){const f=`${R}/${d}/${k}.${e}`;if(fs.existsSync(f))return `data:image/${t};base64,${b64(f)}`}return ''};
 // case : image, largeur mm, cadrage, bulles [x%,y%,largeur mm,texte,ciblex%,cibley%,type]
-const P=JSON.parse(fs.readFileSync(R+'/src/planches.json'));
-const cas=(c)=>`<div class="case" style="width:${c.w}mm;height:${c.h||87}mm"><img src="${img(c.img)}" style="object-position:${c.pos||'50% 50%'}">${(c.b||[]).map(b=>b[6]==='recit'?`<div class="recit" style="left:${b[0]}%;top:${b[1]}%;width:${b[2]}mm">${b[3]}</div>`:`<div class="bulle ${b[6]||''}" data-tx="${b[4]}" data-ty="${b[5]}" style="left:${b[0]}%;top:${b[1]}%;width:${b[2]}mm">${b[3]}</div>`).join('')}</div>`;
-const planche=(p,i)=>`<section class="page planche">${p.map(r=>`<div class="rang">${r.map(cas).join('')}</div>`).join('')}<div class="folio">${i+1}</div></section>`;
+const P=JSON.parse(fs.readFileSync(R+'/src/planches.json')).slice(0,MODE==='dossier'?3:99);
+const cas=(c)=>`<div class="case" style="width:${c.w}mm;height:${c.h||87}mm">${img(c.img)?`<img src="${img(c.img)}" style="object-position:${c.pos||'50% 50%'}">`:`<div class="vide">${c.img}</div>`}${(c.b||[]).map(b=>b[6]==='recit'?`<div class="recit" style="left:${b[0]}%;top:${b[1]}%;width:${b[2]}mm">${b[3]}</div>`:`<div class="bulle ${b[6]||''}" data-tx="${b[4]}" data-ty="${b[5]}" style="left:${b[0]}%;top:${b[1]}%;width:${b[2]}mm">${b[3]}</div>`).join('')}</div>`;
+const planche=(p,i)=>`<section class="page planche">${p.map(r=>`<div class="rang">${r.map(cas).join('')}</div>`).join('')}<div class="folio">${i+(MODE==='album'?4:1)}</div></section>`;
 const css=[font('CN','comic-neue/files/comic-neue-latin-700-normal.woff2',700),font('CN','comic-neue/files/comic-neue-latin-400-normal.woff2',400),font('BG','bangers/files/bangers-latin-400-normal.woff2',400)].join('')+fs.readFileSync(R+'/src/style.css','utf8');
-const textes=fs.readFileSync(R+'/src/dossier.html','utf8').replace(/\{\{(\w+)\}\}/g,(_,k)=>img(k));
+const textes=fs.readFileSync(R+'/src/'+MODE+'.html','utf8').replace(/\{\{(\w+)\}\}/g,(_,k)=>img(k));
 const [avant,apres]=textes.split('<!--PLANCHES-->');
 const typo=h=>h.replace(/>[^<]+</g,t=>t.replace(/'/g,'’').replace(/ ([?!:;»]+)/g,'\u00a0$1').replace(/« /g,'«\u00a0'));
 const html=`<!doctype html><html lang="fr"><meta charset="utf-8"><title>Voyageur sur terre</title><style>${css}</style><body>${typo(avant+P.map(planche).join('')+apres)}</body></html>`;
@@ -20,4 +21,4 @@ const mk=(z,st)=>{const v=document.createElementNS(NS,'svg');v.setAttribute('cla
 document.querySelectorAll('.case').forEach(c=>c.querySelectorAll('.bulle,.recit').forEach(e=>{if(e.offsetLeft<0||e.offsetTop<0||e.offsetLeft+e.offsetWidth>c.clientWidth+1||e.offsetTop+e.offsetHeight>c.clientHeight+1)console.log('DEBORDE',e.textContent)}));
 document.querySelectorAll('.page').forEach((p,i)=>{if(p.scrollHeight>p.clientHeight+1)console.log('PAGE TROP PLEINE',i+1,p.scrollHeight,p.clientHeight)})});
 fs.mkdirSync(R+'/out',{recursive:true});const ps=await pg.$$('.page');for(let i=0;i<ps.length;i++)await ps[i].screenshot({path:`${R}/out/page-${i+1}.png`});
-await pg.pdf({path:R+'/out/dossier.pdf',width:'210mm',height:'297mm',printBackground:true});await b.close()})();
+await pg.pdf({path:R+'/out/'+MODE+'.pdf',width:'210mm',height:'297mm',printBackground:true});await b.close()})();

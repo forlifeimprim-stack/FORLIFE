@@ -17,3 +17,10 @@ p{margin:0 0 2.6mm}.txt{padding:15mm 17mm}
 .pers{width:100%;border:2px solid #2a1a12;margin-bottom:5mm;display:block}.g{display:grid;grid-template-columns:1fr 1fr;gap:1mm 9mm}.g h3{margin-top:3mm}
 table{border-collapse:collapse;width:100%}td{vertical-align:top;padding:2.6mm 3mm;border-top:1.5px solid #e4cf9f;font-size:12.3pt;line-height:1.36}td:first-child{font-family:BG;color:#d9541e;font-size:14pt;width:25mm;white-space:nowrap}td b{color:#1f6b3a}
 .enc{background:#ffe9a6;border-left:5px solid #1f6b3a;padding:4mm 5mm;margin:4mm 0}.enc p:last-child{margin:0}
+.titre{text-align:center;padding-top:24mm;background:#ffd84d}.titre .nom{font-size:17pt;font-weight:700}.titre h1{font-size:70pt;line-height:.95;color:#1f6b3a;margin:8mm 0}.titre p{font-size:15pt}.rond{width:120mm;height:120mm;border-radius:50%;overflow:hidden;border:4px solid #2a1a12;margin:6mm auto 10mm}.rond img{width:100%;height:100%;object-fit:cover}
+.mentions .dedi{margin-top:55mm;text-align:center;font-size:18pt}.mentions .bas{position:absolute;bottom:20mm;left:17mm;right:17mm;font-size:10.5pt}
+.jour{background:#fff;border:2px solid #2a1a12;border-radius:14px;padding:5mm 6mm;margin:6mm 0;font-size:15pt}.jour h3{margin:0 0 1mm;font-size:19pt}.jour p{margin:0}
+.dessine{border:3px dashed #1f6b3a;border-radius:14px;height:92mm;padding:4mm 6mm;margin-top:7mm}.dessine h3{margin:0}
+.priere{text-align:center;font-size:17pt;line-height:1.55;background:#2b1a4d;color:#fff}.priere h2{color:#ffd84d;margin:14mm 0 10mm}.priere p{margin-bottom:7mm}
+.auteur img{width:62mm;height:62mm;object-fit:cover;border-radius:50%;border:3px solid #2a1a12;margin:6mm 0;background:#ffd84d}.auteur p{font-size:15pt}
+.vide{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#eadfc6}
