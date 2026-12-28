@@ -1,0 +1,19 @@
+@page{size:210mm 297mm;margin:0}*{box-sizing:border-box}body{margin:0;font-family:CN;color:#2a1a12;font-size:13pt;line-height:1.42}
+.page{width:210mm;height:297mm;padding:10mm;position:relative;overflow:hidden;break-after:page;background:#fffaf0}
+.rang{display:flex;gap:4mm;margin-bottom:4mm}
+.case{position:relative;overflow:hidden;border:2px solid #2a1a12;border-radius:2px;flex:none}
+.case img{width:100%;height:100%;object-fit:cover;display:block}
+.bulle{position:absolute;z-index:3;background:#fff;border:2px solid #2a1a12;border-radius:18px;padding:5px 10px;font-weight:700;font-size:12.5pt;line-height:1.16;text-align:center;z-index:5;text-wrap:balance}
+.bulle.cri{font-family:BG;font-weight:400;font-size:21pt;line-height:1.05;color:#c8371b;letter-spacing:.5px}
+.recit{text-wrap:balance;position:absolute;z-index:3;background:#ffd84d;border:2px solid #2a1a12;padding:4px 9px;font-weight:700;font-size:12pt;line-height:1.18}
+.recit small,.bulle small{font-size:9.5pt;font-weight:400;display:block}
+.q{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.folio{position:absolute;bottom:4mm;left:0;right:0;text-align:center;font-family:BG;font-size:12pt;color:#1f6b3a}
+h1,h2,h3{font-family:BG;font-weight:400;letter-spacing:.6px;margin:0}
+h2{font-size:30pt;color:#1f6b3a;line-height:1.05;margin-bottom:4mm}h3{font-size:16pt;color:#d9541e;margin:5mm 0 1mm}
+p{margin:0 0 2.6mm}.txt{padding:15mm 17mm}
+.couv{padding:0;background:#2b1a4d;color:#fff}.couv .im{height:172mm;background-size:cover;background-position:50% 100%;border-bottom:6px solid #ffd84d}
+.couv h1{font-size:67pt;line-height:.95;color:#ffd84d;text-align:center;margin-top:13mm}.couv p{text-align:center;font-size:14pt}.couv .st{font-size:18pt;font-weight:700;margin-top:5mm}
+.pers{width:100%;border:2px solid #2a1a12;margin-bottom:5mm;display:block}.g{display:grid;grid-template-columns:1fr 1fr;gap:1mm 9mm}.g h3{margin-top:3mm}
+table{border-collapse:collapse;width:100%}td{vertical-align:top;padding:2.6mm 3mm;border-top:1.5px solid #e4cf9f;font-size:12.3pt;line-height:1.36}td:first-child{font-family:BG;color:#d9541e;font-size:14pt;width:25mm;white-space:nowrap}td b{color:#1f6b3a}
+.enc{background:#ffe9a6;border-left:5px solid #1f6b3a;padding:4mm 5mm;margin:4mm 0}.enc p:last-child{margin:0}

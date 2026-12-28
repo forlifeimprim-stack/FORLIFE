@@ -1,0 +1,304 @@
+[
+ [
+  [
+   {
+    "img": "p1a",
+    "w": 190,
+    "pos": "50% 100%",
+    "b": [
+     [
+      2,
+      4,
+      66,
+      "Palmékro, un dimanche matin. Tout le village va au culte. Même les poules sont en retard.",
+      0,
+      0,
+      "recit"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "img": "p1b",
+    "w": 112,
+    "b": [
+     [
+      4,
+      4,
+      62,
+      "« …reconnaissant qu'ils étaient étrangers et voyageurs sur la terre. »<small>Hébreux 11.13</small>",
+      70,
+      20
+     ]
+    ]
+   },
+   {
+    "img": "p1c",
+    "w": 74,
+    "pos": "50% 0%",
+    "b": [
+     [
+      10,
+      3,
+      58,
+      "Voyageur ?!<br>MOI ?!",
+      50,
+      26,
+      "cri"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "img": "p1d",
+    "w": 74,
+    "pos": "50% 60%",
+    "b": [
+     [
+      13,
+      3,
+      54,
+      "Et personne ne m'a prévenu ! Ma valise n'est même pas prête !",
+      44,
+      37
+     ]
+    ]
+   },
+   {
+    "img": "p1e",
+    "w": 112,
+    "b": [
+     [
+      3,
+      3,
+      50,
+      "Ballon, marmite, coq… J'oublie quelque chose ?",
+      31,
+      27
+     ],
+     [
+      54,
+      4,
+      28,
+      "Oui.<br>La maison.",
+      79,
+      30
+     ]
+    ]
+   }
+  ]
+ ],
+ [
+  [
+   {
+    "img": "p2a",
+    "w": 190,
+    "b": [
+     [
+      2,
+      4,
+      48,
+      "Une heure et douze pauses plus tard, à la gare routière…",
+      0,
+      0,
+      "recit"
+     ],
+     [
+      68,
+      4,
+      42,
+      "Moi, je voyage léger : une mangue.",
+      72,
+      47
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "img": "p2b",
+    "w": 112,
+    "b": [
+     [
+      3,
+      3,
+      50,
+      "Un billet pour le ciel, s'il vous plaît. Côté fenêtre.",
+      26,
+      29
+     ],
+     [
+      35,
+      31,
+      24,
+      "Le ciel… aller simple ?",
+      61,
+      33
+     ]
+    ]
+   },
+   {
+    "img": "p2c",
+    "w": 74,
+    "b": [
+     [
+      4,
+      3,
+      66,
+      "Ciel ! Ciel ! Ciel ! Il reste deux places !",
+      50,
+      30,
+      "cri"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "img": "p2d",
+    "w": 74,
+    "b": [
+     [
+      4,
+      3,
+      66,
+      "Mon petit, mon gbaka ne monte déjà pas la côte de Palmékro. Alors le ciel…",
+      70,
+      38
+     ]
+    ]
+   },
+   {
+    "img": "p2e",
+    "w": 112,
+    "b": [
+     [
+      2,
+      3,
+      41,
+      "Nanan, je vais rater mon voyage !",
+      33,
+      34
+     ],
+     [
+      70,
+      8,
+      31,
+      "Tu es déjà en route, Yao. Viens, je te montre.",
+      63,
+      20
+     ]
+    ],
+    "pos": "50% 0%"
+   }
+  ]
+ ],
+ [
+  [
+   {
+    "img": "p3a",
+    "w": 190,
+    "b": [
+     [
+      4,
+      10,
+      42,
+      "Yao, je te présente un grand voyageur.",
+      36,
+      45
+     ],
+     [
+      66,
+      20,
+      40,
+      "Lui ?! Nanan… c'est un arbre.",
+      54,
+      61
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "img": "p3b",
+    "w": 74,
+    "b": [
+     [
+      3,
+      3,
+      50,
+      "Justement. Les pieds dans la terre, la tête vers le ciel.",
+      0,
+      30
+     ],
+     [
+      12,
+      76,
+      60,
+      "« Les justes croissent comme le palmier. »<small>Psaume 92.12</small>",
+      0,
+      0,
+      "recit"
+     ]
+    ],
+    "pos": "50% 20%"
+   },
+   {
+    "img": "p3c",
+    "w": 112,
+    "b": [
+     [
+      27,
+      3,
+      34,
+      "Ça y est ?<br>J'ai poussé ?",
+      34,
+      29
+     ],
+     [
+      38,
+      45,
+      24,
+      "Non. Et moi, j'ai déjà un fruit !",
+      58,
+      33
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "img": "p3d",
+    "w": 190,
+    "b": [
+     [
+      2,
+      4,
+      48,
+      "Et au bout du voyage, Nanan, il y a qui ?",
+      37,
+      42
+     ],
+     [
+      70,
+      4,
+      50,
+      "Jésus, qui nous attend. Et chaque jour, on s'approche de lui.",
+      62,
+      33
+     ],
+     [
+      2,
+      55,
+      41,
+      "Alors… <span style='white-space:nowrap'>qu'est-ce</span> que je mets dans ma valise ?",
+      36,
+      62
+     ]
+    ]
+   }
+  ]
+ ]
+]
