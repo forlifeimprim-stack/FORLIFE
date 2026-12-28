@@ -26,8 +26,8 @@ const CLES = [
   [3.1,  1.2, 2.3, -3.2, 4.9, 1.5,     { vx: -4, vy: 5.2, vz: 1.35 }],
   [3.7, -1.2, 3.3,  3.4, 4.9, 1.2,     { vx: 3.6, vy: 4.4, vz: 1.2 }],
   [4.4,  0, 7.2,    .2, 14, 1.6],
-  [5.0, -1.3, 9.7,  3.4, 12.3, 1.35,   { vx: 3.7, vy: 12.6, vz: 1.35 }],
-  [5.5, -1.3, 10.1, 3.4, 12.4, 1.35,   { vx: 3.7, vy: 12.2, vz: 1.35 }],
+  [5.0, -1.3, 9.7,  3.4, 12.0, 1.3,   { vx: 3.7, vy: 12.6, vz: 1.35 }],
+  [5.5, -1.3, 10.0, 3.4, 12.0, 1.3,   { vx: 3.7, vy: 12.2, vz: 1.35 }],
   [6.1,  1.3, 10.5, -3.2, 11.3, 1.3,   { vx: -3.2, vy: 10.8, vz: 1.3 }],
   [6.8,  0, 14.6,   0, 21, 1.6],
   [7.4,  1.2, 16.4, -3.3, 18.6, 1.0,   { vx: -3.4, vy: 17.6, vz: 1.0 }],
@@ -100,7 +100,7 @@ const MATIERES = {
   brun: '#3A241A', brun2: '#2A1A12', orange: '#E8761F', creme: '#EFE6DA', blanc: '#F4F1EC', noir: '#171412', gris: '#8C8680',
   bois: '#B07A4A', latte: '#9A6238', plafond: '#30201A', plafondc: '#E8DFD3', vert: '#3E5B36', terre: '#A65A35',
   jaune: '#E7B23C', bleu: '#2C5C8A', rouge: '#B8382C', cyc: '#F2F0ED',
-  lum: ['#FFE2BC', 9], lumo: ['#FF8A2B', 1.4], enseigne: ['#FFF3E2', 1.6], enseigneo: ['#FF7A1C', 1.15], soft: ['#FFF6EA', 14], globe: ['#FFD39A', 16], ecran: ['#FFFFFF', .6],
+  lum: ['#FFE2BC', 9], lumo: ['#FF8A2B', 1.4], enseigne: ['#FFF3E2', 1.6], enseigneo: ['#F2741A', .78], soft: ['#FFF6EA', 14], globe: ['#FFD39A', 16], ecran: ['#FFFFFF', .6],
 };
 // Courbe « Neutral » de Khronos, ombres un peu relevées : contrairement à AgX, elle garde l'orange de la marque.
 THREE.ShaderChunk.tonemapping_pars_fragment = THREE.ShaderChunk.tonemapping_pars_fragment.replace(
@@ -151,6 +151,8 @@ async function ouvrirAgence() {
       if (cache[nom]) return cache[nom];
       const def = MATIERES[nom], eclaire = Array.isArray(def);
       const m = new THREE.MeshBasicMaterial({ color: eclaire ? def[0] : def, side: nom === 'vert' ? THREE.DoubleSide : THREE.FrontSide });
+      // vues par la tranche, les lattes du comptoir perçaient le logo posé devant elles
+      if (nom === 'latte') { m.polygonOffset = true; m.polygonOffsetFactor = 4; m.polygonOffsetUnits = 40; }
       if (eclaire) m.color.multiplyScalar(def[1]);
       else { m.lightMap = lumiere; m.lightMapIntensity = K_LUMIERE * Math.PI; }
       if (nom === 'bois') m.map = bois;
@@ -205,7 +207,7 @@ function poserSol(lumiere, petit) {
           vec3 rue=vec3(.115,.105,.11)*(.8+.4*fin.g)*(1.-.45*joint);
           vec3 v=cameraPosition-vP; float d=length(v), c=v.y/d;
           float fres=pow(1.-c,4.);
-          float flaque=smoothstep(.42,.62,gros.r);
+          float flaque=smoothstep(.3,.75,gros.r*.6+texture2D(bruit,vP.zx*.013).g*.4);
           float r=mix(.05+.42*fres, mix(.05,.16,flaque)+mix(.28,.62,flaque)*fres, dehors);
           vec2 u=vR.xy/vR.w+(fin.ba-.5)*.0015; float flou=mix(3.2,1.2,flaque*dehors); vec2 e=vec2(.004,.011)*flou/3.2;
           vec3 m=(texture2D(tDiffuse,u,flou).rgb*2.+texture2D(tDiffuse,u+e*vec2(.8,1.),flou).rgb+texture2D(tDiffuse,u+e*vec2(-.8,-1.),flou).rgb+texture2D(tDiffuse,u+e*vec2(-.5,2.),flou).rgb+texture2D(tDiffuse,u+e*vec2(.5,-2.),flou).rgb)/6.;
