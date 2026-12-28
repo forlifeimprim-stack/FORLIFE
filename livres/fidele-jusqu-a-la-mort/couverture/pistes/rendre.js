@@ -39,6 +39,16 @@ const page = c => `<!doctype html><html lang="fr"><head><meta charset="utf-8"><l
     await pg.goto('file://' + h);
     await pg.evaluate(() => document.fonts.ready);
     await pg.locator('.f').screenshot({ path: path.join(__dirname, n + '.png') });
+    // PDF à importer dans Canva : fond aplati en une image, textes modifiables par-dessus
+    const fond = path.join(__dirname, n + '-fond.png');
+    await pg.addStyleTag({ content: '.f .abs { visibility: hidden }' });
+    await pg.locator('.f').screenshot({ path: fond });
+    const textes = c.replace(/<img[^>]*>/, `<img src="${n}-fond.png" style="filter:none;top:0;height:210mm">`).replace(/<div class="(teinte|lisse|voile|lueur)"><\/div>/g, '');
+    fs.writeFileSync(h, page(textes));
+    await pg.goto('file://' + h);
+    await pg.evaluate(() => document.fonts.ready);
+    await pg.pdf({ path: path.join(__dirname, n + '-canva.pdf'), preferCSSPageSize: true, printBackground: true, pageRanges: '1' });
+    fs.unlinkSync(fond);
     fs.unlinkSync(h);
   }
   await b.close();
