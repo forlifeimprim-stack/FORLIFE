@@ -9,3 +9,7 @@ Photos Freepik gratuites, non générées par IA (filtre « IA exclue »). Créd
 ÉTAT : photos haute définition en place depuis le 27/12/2026 (300 ppp ou plus au format imprimé).
 
 Dos : 11 mm, provisoire (184 pages intérieures), à recalculer avec l'imprimeur selon le papier.
+
+Autres propositions de 1re (28/12/2026, dossier `pistes/`), photos Freepik gratuites, non IA, haute définition :
+- `images/homme-visage-leve.jpg` : « Portrait young handsome man », Freepik n° 12976243 (proposition B).
+- `images/couronne-epines.jpg` : « Still life of crown of thorns », Freepik n° 25212013 (proposition C).
