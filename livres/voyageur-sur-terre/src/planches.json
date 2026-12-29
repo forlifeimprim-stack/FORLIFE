@@ -318,20 +318,20 @@
       "recit"
      ],
      [
-      14,
-      16,
-      50,
+      25,
+      22,
+      46,
       "Mais tout sert, Nanan !",
-      12,
-      28
+      23,
+      38
      ],
      [
-      50,
+      79,
       3,
-      58,
+      38,
       "Première règle du voyageur : on emporte seulement ce qui sert.",
-      73,
-      25
+      77,
+      30
      ]
     ]
    }
@@ -375,12 +375,12 @@
       "recit"
      ],
      [
-      30,
+      6,
       24,
       46,
       "Cocorico… pfff !",
-      55,
-      45
+      74,
+      42
      ]
     ]
    }
@@ -454,19 +454,19 @@
      [
       2,
       4,
-      50,
+      34,
       "Deux semaines plus tôt…",
       0,
       0,
       "recit"
      ],
      [
-      24,
-      4,
+      37,
+      5,
       38,
       "Mon ballon !",
-      22,
-      38
+      35,
+      34
      ],
      [
       60,
@@ -486,12 +486,12 @@
     "pos": "50% 50%",
     "b": [
      [
-      3,
-      3,
-      72,
+      2,
+      2,
+      98,
       "Une rancune, c'est plus lourd qu'une marmite. Et en plus, ça ne cuit rien.",
-      32,
-      35
+      33,
+      34
      ]
     ]
    },
@@ -546,16 +546,16 @@
     "b": [
      [
       3,
-      3,
-      38,
+      2,
+      48,
       "Bonjour Kouakou !",
-      22,
-      35
+      32,
+      36
      ],
      [
-      48,
-      3,
-      52,
+      51,
+      2,
+      50,
       "Au secours ! Il vient se venger !",
       68,
       32
@@ -569,11 +569,11 @@
     "b": [
      [
       5,
-      3,
-      62,
+      2,
+      64,
       "Il n'y a personne ! Euh… cot cot ?",
-      50,
-      38
+      56,
+      50
      ]
     ]
    }
@@ -586,18 +586,18 @@
     "b": [
      [
       2,
-      4,
-      58,
+      2,
+      82,
       "Sors, Kouakou. Je viens faire la paix.",
-      40,
-      42
+      26,
+      34
      ],
      [
-      42,
-      4,
-      60,
+      34,
+      20,
+      46,
       "Une poule avec des lunettes. On aura tout vu.",
-      58,
+      30,
       34
      ]
     ]
@@ -612,17 +612,17 @@
     "pos": "50% 50%",
     "b": [
      [
-      3,
-      3,
-      48,
+      2,
+      2,
+      54,
       "Kouakou, je te pardonne pour le ballon.",
       28,
       35
      ],
      [
       56,
-      3,
-      42,
+      2,
+      46,
       "C'est quoi, le piège ?",
       74,
       35
@@ -639,16 +639,16 @@
       2,
       66,
       "Pardon pour le ballon ! Et pour ton goûter de lundi !",
-      38,
-      34
+      46,
+      52
      ],
      [
-      45,
-      80,
+      14,
+      85,
       36,
       "Quel goûter ?!",
-      60,
-      58
+      1,
+      93
      ]
     ]
    }
@@ -686,9 +686,9 @@
     "pos": "50% 50%",
     "b": [
      [
-      2,
+      1.5,
       4,
-      52,
+      46,
       "Nanan ! Elle ne pèse plus rien !",
       24,
       38
@@ -789,7 +789,7 @@
      [
       2,
       4,
-      66,
+      48,
       "Dans la tête de Yao, le voyage d'Abraham ressemble à ça.",
       0,
       0,
@@ -816,20 +816,20 @@
       "recit"
      ],
      [
-      64,
+      66,
       4,
       46,
       "On arrive quand ?",
-      70,
+      75,
       38
      ],
      [
-      24,
-      6,
-      44,
+      37,
+      20,
+      40,
       "Bientôt, Sara !",
-      42,
-      50
+      35,
+      42
      ]
     ]
    }
@@ -854,8 +854,8 @@
       16,
       48,
       "On arrive QUAND ?",
-      50,
-      38
+      44,
+      56
      ]
     ]
    },
@@ -919,12 +919,12 @@
       42
      ],
      [
+      68,
+      5,
       56,
-      4,
-      76,
       "Il cherchait mieux : la maison que Dieu prépare. Nous aussi, Yao.",
-      62,
-      38
+      66,
+      36
      ]
     ]
    }
@@ -964,8 +964,8 @@
       3,
       64,
       "Saluer de loin… Moi aussi, je peux faire ça.",
-      45,
-      40
+      50,
+      50
      ]
     ]
    }
