@@ -19,3 +19,16 @@ bash voixoff/forlife_voixoff.sh texte.txt sortie.mp3 0.98   # plus posé (contes
 - Avant une longue production, envoyer d'abord un extrait court à l'utilisateur pour validation.
 - Réglages figés (ne pas modifier sans accord) : Supertonic 3 voix 9, 16 étapes, kNN-VC topk 4,
   empreinte spectrale sans recalage de hauteur, mastering -16 LUFS. Détails dans `voixoff/README.md`.
+
+## Voix off des vidéos publicitaires : voix féminine Piper
+
+Pour toute vidéo **publicitaire** (spots, statuts WhatsApp, Reels), utiliser la voix féminine choisie par
+Elisée le 16/12/2026, pas la voix clonée :
+
+```bash
+bash voixoff/pub/forlife_voix_pub.sh texte.txt dossier_sortie/   # une ligne = une phrase
+```
+
+- Pubs courtes : 15 à 25 s (40 s maximum). Débit ni trop rapide ni trop lent (0.93 par défaut).
+- Mots difficiles réécrits dans `voixoff/pub/lexique.tsv` ; nombres et numéros en toutes lettres.
+- Mixage final à -14 LUFS, musique baissée sous la voix. Détails dans `voixoff/pub/README.md`.
