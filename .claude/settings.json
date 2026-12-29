@@ -6,10 +6,18 @@
         "repo": "affaan-m/ECC",
         "ref": "v2.2.3"
       }
+    },
+    "motionsites": {
+      "source": {
+        "source": "github",
+        "repo": "Motionsites-AI/claude-skill",
+        "ref": "v3.2.0"
+      }
     }
   },
   "enabledPlugins": {
-    "ecc@ecc": true
+    "ecc@ecc": true,
+    "motionsites-web-builder@motionsites": true
   },
   "env": {
     "ECC_HOOK_PROFILE": "minimal"
