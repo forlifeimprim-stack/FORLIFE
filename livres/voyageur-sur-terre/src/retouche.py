@@ -28,11 +28,24 @@ def p8d():
     im=o('p8d');v=im.crop((683,289,786,399)).resize((147,108));im.paste(v,(796,294))
     ImageDraw.Draw(im).rectangle((830,402,875,410),fill=im.getpixel((900,408)))
     return decale(im,rond(313,484,15),34,f=1)
+def p12c():
+    import cv2,numpy as np
+    im=o('p12c');a=np.asarray(im);r,g,b=[a[...,i].astype(int) for i in range(3)]
+    rouge=((r>120)&(r>g*2.75)&(r>b*2.6)).astype('uint8');z=np.zeros_like(rouge)
+    for x0,y0,x1,y1 in [(300,340,560,680),(305,640,450,830),(310,790,400,985),(500,850,550,915),(600,850,665,930)]: z[y0:y1,x0:x1]=1
+    for x0,y0,x1,y1 in [(180,280,330,720),(560,430,760,725)]: z[y0:y1,x0:x1]=1
+    vol=((r>100)&(r>g*1.75)).astype('uint8');v=np.zeros_like(vol)
+    for x0,y0,x1,y1 in [(180,280,322,705),(575,430,665,705),(660,430,760,620)]: v[y0:y1,x0:x1]=1
+    vol=cv2.dilate(cv2.morphologyEx(vol*v,cv2.MORPH_OPEN,np.ones((3,3),'uint8')),np.ones((15,15),'uint8'))
+    k=np.ones((7,7),'uint8');m=vol|cv2.dilate(cv2.morphologyEx(rouge*z,cv2.MORPH_CLOSE,k),k)
+    return Image.fromarray(cv2.inpaint(a.copy(),m,4,cv2.INPAINT_TELEA))
+def p15b(): return decale(o('p15b'),[(610,560),(640,540),(718,540),(718,650),(655,690),(626,672),(606,640)],0,135)
+def p15d(): return decale(decale(o('p15d'),rond(605,182,72),130,f=8),rond(748,176,72),255,f=8)
 def zone(k,b,mir=False):
     im=o(k).crop(b);return ImageOps.mirror(im) if mir else im
-Z={'p5e':('p5d',(745,30,1260,635)),'p6c':('p6d',(745,95,1255,695)),
+Z={'p11d':('p11d',(34,34,1246,926)),'p13a':('p13a',(34,34,1246,926)),'p15a':('p15a',(45,40,1235,920)),'p13e':('p13d',(770,230,1230,770)),'p14c':('p13d',(150,110,670,722)),'p11c':('p11c',(4,185,1042,660)),'p5e':('p5d',(745,30,1260,635)),'p6c':('p6d',(745,95,1255,695)),
    'p9b':('p9a',(830,60,1270,577)),'p10c':('p10b',(180,215,700,827),True)}
-F={'p7b':lambda:p7c().crop((585,60,945,483)),'p5a':p5a,'p7c':p7c,'p8b':p8b,'p8d':p8d,'p8a':lambda:o('p6a'),'p10a':lambda:ImageOps.mirror(o('p6a'))}
+F={'p12c':p12c,'p15b':p15b,'p15d':p15d,'p11e':lambda:p7c().crop((960,60,1400,578)),'p7b':lambda:p7c().crop((585,60,945,483)),'p5a':p5a,'p7c':p7c,'p8b':p8b,'p8d':p8d,'p8a':lambda:o('p6a'),'p10a':lambda:ImageOps.mirror(o('p6a'))}
 if __name__=='__main__':
     L=sys.argv[1:] or [k[5:-4] for k in map(lambda f:'orig/'+f,os.listdir('orig')) if k[5:6]=='p']+list(Z)+list(F)
     for k in sorted(set(L)):
