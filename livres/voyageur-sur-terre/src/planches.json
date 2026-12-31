@@ -1481,8 +1481,8 @@
       3,
       60,
       "Et tu y vas en gbaka ou à dos de chèvre ?",
-      48,
-      35
+      34,
+      42
      ]
     ]
    },
@@ -1510,11 +1510,11 @@
     "pos": "50% 50%",
     "b": [
      [
-      2,
-      4,
-      50,
+      1,
+      3,
+      34,
       "Qui a cassé le canari ?",
-      20,
+      25,
       38
      ],
      [
@@ -1660,7 +1660,7 @@
       4,
       78,
       "Le vent l'a plié, il ne l'a pas arraché. Regarde ses racines.",
-      60,
+      73,
       38
      ]
     ]
@@ -1681,12 +1681,12 @@
       42
      ],
      [
-      56,
+      70,
       4,
-      78,
+      54,
       "Alors relève-toi et va dire la vérité. Jésus ne lâche pas ses voyageurs.",
-      62,
-      36
+      67,
+      38
      ]
     ]
    }
@@ -1700,20 +1700,20 @@
     "pos": "50% 50%",
     "b": [
      [
-      3,
-      3,
-      62,
+      2,
+      2,
+      58,
       "C'est moi qui ai cassé le canari. Pas Bagage.",
       38,
       38
      ],
      [
-      62,
-      14,
-      38,
+      56,
+      2,
+      46,
       "Merci, Yao. Il faut du courage.",
-      78,
-      36
+      70,
+      32
      ]
     ]
    },
@@ -1749,12 +1749,12 @@
       44
      ],
      [
-      52,
-      4,
-      88,
+      35,
+      3,
+      62,
       "Mamie est arrivée avant nous. Elle est avec Jésus, et nous la reverrons.",
-      60,
-      34
+      69,
+      36
      ]
     ]
    }
@@ -1766,28 +1766,28 @@
     "pos": "50% 50%",
     "b": [
      [
-      2,
-      4,
-      44,
-      "Alors on y va tout de suite ?",
+      1,
+      3,
       28,
-      44
+      "Alors on y va tout de suite ?",
+      24,
+      42
      ],
      [
-      42,
-      4,
-      72,
+      31,
+      3,
+      56,
       "Non, ma chérie. C'est Jésus qui choisit l'heure. Ici, il a encore besoin de nous.",
-      54,
-      38
+      63,
+      36
      ],
      [
-      74,
-      52,
-      42,
+      78,
+      4,
+      38,
       "Et à midi, il y a du foutou.",
-      70,
-      60
+      73,
+      34
      ]
     ]
    }
@@ -1823,7 +1823,7 @@
       3,
       64,
       "Cette fois, elle ne repart plus. On va dormir où ?",
-      35,
+      25,
       38
      ]
     ]
@@ -1854,7 +1854,7 @@
       2,
       4,
       92,
-      "Cette nuit-là, la maison de Nanan était plus chargée qu'un gbaka. Yao a donné sa natte.",
+      "Cette nuit-là, la maison de Nanan était plus chargée qu'un gbaka. Yao a donné son oreiller.",
       0,
       0,
       "recit"
@@ -1871,11 +1871,11 @@
     "pos": "50% 50%",
     "b": [
      [
-      2,
-      4,
-      66,
+      31,
+      3,
+      60,
       "Vous voyez bien que la marmite servait !",
-      34,
+      24,
       42
      ]
     ]
@@ -1928,12 +1928,12 @@
     "pos": "50% 50%",
     "b": [
      [
-      54,
-      4,
+      36,
+      3,
       84,
       "Il reste de la place pour tous ceux qui veulent. Et Jésus a déjà payé.",
-      50,
-      38
+      38,
+      42
      ]
     ]
    }

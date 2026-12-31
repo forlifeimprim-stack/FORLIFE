@@ -41,11 +41,24 @@ def p12c():
     return Image.fromarray(cv2.inpaint(a.copy(),m,4,cv2.INPAINT_TELEA))
 def p15b(): return decale(o('p15b'),[(610,560),(640,540),(718,540),(718,650),(655,690),(626,672),(606,640)],0,135)
 def p15d(): return decale(decale(o('p15d'),rond(605,182,72),130,f=8),rond(748,176,72),255,f=8)
+def p18c(): return decale(o('p18c'),[(921,434),(963,434),(990,672),(938,672)],48,f=2)
+def p21d():
+    import cv2,numpy as np
+    a=np.asarray(o('p21d')).copy();h,w=a.shape[:2];m=((a[...,2]>85)&(a[...,1]>95)).astype('uint8')
+    z=np.zeros((h,w),'uint8');z[318:347,452:485]=1;z[312:336,496:517]=1
+    oeil=np.zeros((h,w),'uint8')
+    for c,r in [((475,326),(9,8)),((508,322),(8,9))]: cv2.ellipse(oeil,c,r,0,0,360,1,-1)
+    m=cv2.dilate(m*z,np.ones((3,3),'uint8'))*(1-oeil)*z
+    r=cv2.inpaint(a,m,4,cv2.INPAINT_TELEA)
+    cv2.ellipse(r,(475,326),(9,8),0,20,230,(40,18,12),1,cv2.LINE_AA);cv2.ellipse(r,(508,322),(8,9),0,20,230,(40,18,12),1,cv2.LINE_AA)
+    return Image.fromarray(r)
+def p16a(): return decale(o('p16a'),[(812,377),(844,377),(844,395),(812,395)],0,-20,f=1)
+def p20a(): return decale(o('p20a'),rond(484,514,12),-24,f=1)
 def zone(k,b,mir=False):
     im=o(k).crop(b);return ImageOps.mirror(im) if mir else im
-Z={'p11d':('p11d',(34,34,1246,926)),'p13a':('p13a',(34,34,1246,926)),'p15a':('p15a',(45,40,1235,920)),'p13e':('p13d',(770,230,1230,770)),'p14c':('p13d',(150,110,670,722)),'p11c':('p11c',(4,185,1042,660)),'p5e':('p5d',(745,30,1260,635)),'p6c':('p6d',(745,95,1255,695)),
+Z={'p19d':('p19d',(30,30,1372,676)),'p17a':('p16d',(960,180,1290,568)),'p21c':('p21d',(760,235,1040,565)),'p11d':('p11d',(34,34,1246,926)),'p13a':('p13a',(34,34,1246,926)),'p15a':('p15a',(45,40,1235,920)),'p13e':('p13d',(770,230,1230,770)),'p14c':('p13d',(150,110,670,722)),'p11c':('p11c',(4,185,1042,660)),'p5e':('p5d',(745,30,1260,635)),'p6c':('p6d',(745,95,1255,695)),
    'p9b':('p9a',(830,60,1270,577)),'p10c':('p10b',(180,215,700,827),True)}
-F={'p12c':p12c,'p15b':p15b,'p15d':p15d,'p11e':lambda:p7c().crop((960,60,1400,578)),'p7b':lambda:p7c().crop((585,60,945,483)),'p5a':p5a,'p7c':p7c,'p8b':p8b,'p8d':p8d,'p8a':lambda:o('p6a'),'p10a':lambda:ImageOps.mirror(o('p6a'))}
+F={'p16a':p16a,'p20a':p20a,'p16b':lambda:p16a().crop((640,20,1350,572)),'p18c':p18c,'p21d':p21d,'p12c':p12c,'p15b':p15b,'p15d':p15d,'p11e':lambda:p7c().crop((960,60,1400,578)),'p7b':lambda:p7c().crop((585,60,945,483)),'p5a':p5a,'p7c':p7c,'p8b':p8b,'p8d':p8d,'p8a':lambda:o('p6a'),'p10a':lambda:ImageOps.mirror(o('p6a'))}
 if __name__=='__main__':
     L=sys.argv[1:] or [k[5:-4] for k in map(lambda f:'orig/'+f,os.listdir('orig')) if k[5:6]=='p']+list(Z)+list(F)
     for k in sorted(set(L)):
