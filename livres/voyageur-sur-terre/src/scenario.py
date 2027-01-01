@@ -43,8 +43,8 @@ S=[
  [('d',W,'',[[1,3,34,"Qui a cassé le canari ?",25,38],[56,4,58,"C'est… c'est Bagage !",62,42]])]],
 [17,[('a',N,'',[[26,4,34,"Bê ?!",50,36,C]]),('b',M,'',[[3,3,78,"Bagage est attaché au piquet. Et ce soir-là, Yao n'a pas salué le ciel.",0,0,R]])],
  [('c',W,'',[[58,5,56,"CRRRAAAC !",40,40,C]])],
- [('d',W,'',[[2,4,58,"Le palmier ! Il va tomber !",36,42],[62,4,58,"Et Bagage est resté dehors !",62,44]])]],
-[18,[('a',M,'',[[3,3,66,"Pardon, Bagage ! C'était pas toi. C'était moi.",42,38]]),('b',N,'',[[26,4,36,"Slurp.",52,36]])],
+ [('d',W,'',[[35,4,42,"Tout le monde est rentré ?",32,26],[60,4,72,"Bagage est resté dehors ! Et le palmier va tomber !",74,42]])]],
+[18,[('a',M,'',[[2,2,42,"Pardon, Bagage ! C'était pas toi. C'était moi.",46,38]]),('b',N,'',[[26,4,36,"Slurp.",54,38]])],
  [('c',W,'',[[2,4,40,"Il est debout !",44,46],[56,4,78,"Le vent l'a plié, il ne l'a pas arraché. Regarde ses racines.",73,38]])],
  [('d',W,'',[[2,4,58,"Hier, j'ai menti. Je n'ai pas poussé du tout.",36,42],[70,4,54,"Alors relève-toi et va dire la vérité. Jésus ne lâche pas ses voyageurs.",67,38]])]],
 [19,[('a',M,'',[[2,2,58,"C'est moi qui ai cassé le canari. Pas Bagage.",38,38],[56,2,46,"Merci, Yao. Il faut du courage.",70,32]]),('b',N,'',[[4,3,62,"Bagage a reçu des excuses officielles.",0,0,R]])],
@@ -57,12 +57,12 @@ S=[
  [('b',M,'',[[3,3,48,"Petit, tu voulais vraiment aller au ciel ?",30,38],[56,3,44,"J'y vais toujours. Vous venez ?",74,44]]),('c',N,'',[[5,3,62,"Et… il reste des places ?",50,36]])],
  [('d',W,'',[[36,3,84,"Il reste de la place pour tous ceux qui veulent. Et Jésus a déjà payé.",38,42]])]],
 [22,[('a',W,'',[[2,4,76,"Avant de repartir, chacun plante une graine de palmier.",0,0,R]])],
- [('b',M,'',[[3,3,34,"Ça pousse ?",28,42],[52,3,46,"Amenan, ça fait deux minutes.",70,38]]),('c',N,'',[[5,3,62,"Elle démarre ! ALLÉLUIA !",50,38,C]])],
- [('d',W,'',[[2,4,92,"Ciel ! Ciel ! Ciel ! C'est déjà payé !",36,40,C]])]],
+ [('b',M,'',[[3,14,32,"Ça pousse ?",34,36],[35,3,30,"Amenan, ça fait deux minutes.",67,26]]),('c',N,'',[[5,3,62,"Elle démarre ! ALLÉLUIA !",66,42,C]])],
+ [('d',W,'',[[2,4,92,"Ciel ! Ciel ! Ciel ! C'est déjà payé !",74,38,C]])]],
 [23,[('a',W,'',[[2,4,78,"Les pluies passent. Les graines poussent. Yao aussi.",0,0,R]])],
- [('b',N,'',[[5,3,62,"Cette fois, oui. Tu as pris une demi-banane !",50,34]]),('c',M,'',[[3,3,92,"Un pardon, un bonjour, un merci, une vérité, une porte ouverte…",45,40]])],
- [('d',W,'',[[2,4,48,"Alors, elle est prête, ta valise ?",32,38],[54,4,82,"Oui. Mais je ne la ferme pas. Il reste de la place pour demain.",60,42]])]],
-[24,[('a',W,'',[[4,3,120,"Bonjour Jésus !<br>C'est peut-être aujourd'hui !",45,40,C],[52,88,84,"Et sinon… je pousse encore un peu.",50,75]])]],
+ [('b',N,'',[[5,3,62,"Cette fois, oui. Tu as pris une demi-banane !",68,30]]),('c',M,'',[[3,3,92,"Un pardon, un bonjour, un merci, une vérité, une porte ouverte…",61,32]])],
+ [('d',W,'',[[2,4,42,"Alors, elle est prête, ta valise ?",27,30],[52,4,86,"Oui. Mais je ne la ferme pas. Il reste de la place pour demain.",64,38]])]],
+[24,[('a',W,'',[[4,3,120,"Bonjour Jésus !<br>C'est peut-être aujourd'hui !",50,42,C],[52,88,84,"Et sinon… je pousse encore un peu.",56,80]])]],
 ]
 import json
 def main():

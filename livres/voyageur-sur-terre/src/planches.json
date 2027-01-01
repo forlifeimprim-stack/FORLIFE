@@ -54,7 +54,7 @@
    {
     "img": "p1d",
     "w": 74,
-    "pos": "50% 60%",
+    "pos": "50% 30%",
     "b": [
      [
       13,
@@ -62,7 +62,7 @@
       54,
       "Et personne ne m'a prévenu ! Ma valise n'est même pas prête !",
       44,
-      37
+      40
      ]
     ]
    },
@@ -75,16 +75,16 @@
       3,
       50,
       "Ballon, marmite, coq… J'oublie quelque chose ?",
-      31,
-      27
+      25,
+      31
      ],
      [
-      54,
-      4,
+      46,
+      27,
       28,
       "Oui.<br>La maison.",
-      79,
-      30
+      78,
+      40
      ]
     ]
    }
@@ -278,24 +278,24 @@
       4,
       48,
       "Et au bout du voyage, Nanan, il y a qui ?",
-      37,
-      42
+      32,
+      36
      ],
      [
       70,
       4,
       50,
       "Jésus, qui nous attend. Et chaque jour, on s'approche de lui.",
-      62,
-      33
+      64,
+      26
      ],
      [
       2,
       55,
       41,
       "Alors… <span style='white-space:nowrap'>qu'est-ce</span> que je mets dans ma valise ?",
-      36,
-      62
+      31,
+      42
      ]
     ]
    }
@@ -1589,20 +1589,20 @@
     "pos": "50% 50%",
     "b": [
      [
-      2,
+      35,
       4,
-      58,
-      "Le palmier ! Il va tomber !",
-      36,
-      42
+      42,
+      "Tout le monde est rentré ?",
+      32,
+      26
      ],
      [
-      62,
+      60,
       4,
-      58,
-      "Et Bagage est resté dehors !",
-      62,
-      44
+      72,
+      "Bagage est resté dehors ! Et le palmier va tomber !",
+      74,
+      42
      ]
     ]
    }
@@ -1616,11 +1616,11 @@
     "pos": "50% 50%",
     "b": [
      [
-      3,
-      3,
-      66,
-      "Pardon, Bagage ! C'était pas toi. C'était moi.",
+      2,
+      2,
       42,
+      "Pardon, Bagage ! C'était pas toi. C'était moi.",
+      46,
       38
      ]
     ]
@@ -1635,8 +1635,8 @@
       4,
       36,
       "Slurp.",
-      52,
-      36
+      54,
+      38
      ]
     ]
    }
@@ -1966,19 +1966,19 @@
     "b": [
      [
       3,
-      3,
-      34,
+      14,
+      32,
       "Ça pousse ?",
-      28,
-      42
+      34,
+      36
      ],
      [
-      52,
+      35,
       3,
-      46,
+      30,
       "Amenan, ça fait deux minutes.",
-      70,
-      38
+      67,
+      26
      ]
     ]
    },
@@ -1992,8 +1992,8 @@
       3,
       62,
       "Elle démarre ! ALLÉLUIA !",
-      50,
-      38,
+      66,
+      42,
       "cri"
      ]
     ]
@@ -2010,8 +2010,8 @@
       4,
       92,
       "Ciel ! Ciel ! Ciel ! C'est déjà payé !",
-      36,
-      40,
+      74,
+      38,
       "cri"
      ]
     ]
@@ -2048,8 +2048,8 @@
       3,
       62,
       "Cette fois, oui. Tu as pris une demi-banane !",
-      50,
-      34
+      68,
+      30
      ]
     ]
    },
@@ -2063,8 +2063,8 @@
       3,
       92,
       "Un pardon, un bonjour, un merci, une vérité, une porte ouverte…",
-      45,
-      40
+      61,
+      32
      ]
     ]
    }
@@ -2078,18 +2078,18 @@
      [
       2,
       4,
-      48,
+      42,
       "Alors, elle est prête, ta valise ?",
-      32,
-      38
+      27,
+      30
      ],
      [
-      54,
+      52,
       4,
-      82,
+      86,
       "Oui. Mais je ne la ferme pas. Il reste de la place pour demain.",
-      60,
-      42
+      64,
+      38
      ]
     ]
    }
@@ -2107,8 +2107,8 @@
       3,
       120,
       "Bonjour Jésus !<br>C'est peut-être aujourd'hui !",
-      45,
-      40,
+      50,
+      42,
       "cri"
      ],
      [
@@ -2116,8 +2116,8 @@
       88,
       84,
       "Et sinon… je pousse encore un peu.",
-      50,
-      75
+      56,
+      80
      ]
     ],
     "h": 265
